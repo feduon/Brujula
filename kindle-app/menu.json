@@ -1,0 +1,11 @@
+{
+  "items": [
+    {
+      "name": "Brújula — Periódico Diario",
+      "priority": 1,
+      "action": "/mnt/us/extensions/brujula/launch.sh",
+      "exitmenu": false,
+      "status": false
+    }
+  ]
+}

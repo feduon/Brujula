@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>BRÚJULA — Simulador Kindle de Escritorio</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 24px;
+      background: #141414;
+      color: #f3f3f3;
+      font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      min-height: 100vh;
+    }
+    .sim-toolbar {
+      width: 100%;
+      max-width: 1120px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 12px 18px;
+      margin-bottom: 22px;
+      background: #1f1f1f;
+      border: 1px solid #353535;
+      border-radius: 12px;
+    }
+    .sim-brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .sim-brand strong {
+      letter-spacing: 0.14em;
+      font-size: 15px;
+    }
+    .sim-brand span {
+      color: #a4a4a4;
+      font-size: 13px;
+    }
+    .sim-controls {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+    }
+    .sim-btn {
+      padding: 8px 14px;
+      border-radius: 8px;
+      border: 1px solid #4a4a4a;
+      background: #2b2b2b;
+      color: #f5f5f5;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .sim-btn.active {
+      background: #ffffff;
+      color: #000000;
+      border-color: #ffffff;
+    }
+    .kindle-bezel {
+      background: #1b1b1b;
+      padding: 28px 26px 52px 26px;
+      border-radius: 26px;
+      border: 2px solid #343434;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.65);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+    .kindle-screen-frame {
+      background: #ffffff;
+      border: 3px solid #0b0b0b;
+      overflow: hidden;
+      transition: width 0.2s ease, height 0.2s ease;
+    }
+    .kindle-screen-frame.eink-filter iframe {
+      filter: grayscale(100%) contrast(1.18) brightness(0.97);
+    }
+    iframe#kindle-iframe {
+      display: block;
+      border: 0;
+      width: 100%;
+      height: 100%;
+      background: #ffffff;
+    }
+    .kindle-chin {
+      margin-top: 18px;
+      font-family: Georgia, serif;
+      letter-spacing: 0.25em;
+      font-size: 13px;
+      color: #6b6b6b;
+      text-transform: lowercase;
+      user-select: none;
+    }
+    .sim-note {
+      margin-top: 16px;
+      font-size: 12px;
+      color: #8f8f8f;
+      text-align: center;
+      max-width: 720px;
+      line-height: 1.5;
+    }
+    .sim-note code {
+      color: #d8d8d8;
+      background: #242424;
+      padding: 2px 6px;
+      border-radius: 4px;
+    }
+  </style>
+</head>
+<body>
+  <div class="sim-toolbar">
+    <div class="sim-brand">
+      <strong>BRÚJULA · SIMULADOR E-INK</strong>
+      <span id="res-label">600 × 800 (Kindle PW1/PW2)</span>
+    </div>
+    <div class="sim-controls">
+      <button id="btn-600" class="sim-btn active" type="button">600 × 800</button>
+      <button id="btn-1072" class="sim-btn" type="button">1072 × 1448 (Escala 0.65x)</button>
+      <button id="btn-1072-raw" class="sim-btn" type="button">1072 × 1448 (1:1)</button>
+      <button id="btn-eink" class="sim-btn active" type="button">Filtro E-Ink ON</button>
+      <button id="btn-reload" class="sim-btn" type="button">Recargar JSON (--mock)</button>
+    </div>
+  </div>
+
+  <div class="kindle-bezel">
+    <div id="screen-frame" class="kindle-screen-frame eink-filter" style="width: 600px; height: 800px;">
+      <iframe id="kindle-iframe" src="index.html" title="Simulador Brújula Kindle"></iframe>
+    </div>
+    <div class="kindle-chin">kindle</div>
+  </div>
+
+  <p class="sim-note">
+    Para recargar la edición de prueba sin restricciones CORS de <code>file://</code>, sirve la raíz del repo con:
+    <code>python3 -m http.server 8090</code> y abre <code>http://localhost:8090/kindle-app/preview.html</code>.
+    Usa las flechas <code>&larr;</code> / <code>&rarr;</code> para paginar como en el Kindle.
+  </p>
+
+  <script>
+    (function () {
+      var frame = document.getElementById("screen-frame");
+      var iframe = document.getElementById("kindle-iframe");
+      var label = document.getElementById("res-label");
+      var b600 = document.getElementById("btn-600");
+      var b1072 = document.getElementById("btn-1072");
+      var b1072Raw = document.getElementById("btn-1072-raw");
+      var bEink = document.getElementById("btn-eink");
+      var bReload = document.getElementById("btn-reload");
+      var einkOn = true;
+
+      function clearSizeBtns() {
+        b600.className = "sim-btn";
+        b1072.className = "sim-btn";
+        b1072Raw.className = "sim-btn";
+      }
+
+      function setViewport(w, h, scale, text, activeBtn) {
+        clearSizeBtns();
+        activeBtn.className = "sim-btn active";
+        label.textContent = text;
+        frame.style.width = w + "px";
+        frame.style.height = h + "px";
+        iframe.style.width = "100%";
+        iframe.style.height = "100%";
+        iframe.style.transform = "none";
+        frame.style.zoom = scale === 1 ? "1" : String(scale);
+      }
+
+      b600.onclick = function () {
+        setViewport(600, 800, 1, "600 × 800 (Kindle PW1/PW2)", b600);
+      };
+      b1072.onclick = function () {
+        setViewport(1072, 1448, 0.65, "1072 × 1448 (Paperwhite/Oasis ajustado)", b1072);
+      };
+      b1072Raw.onclick = function () {
+        setViewport(1072, 1448, 1, "1072 × 1448 (Nativo 1:1)", b1072Raw);
+      };
+      bEink.onclick = function () {
+        einkOn = !einkOn;
+        bEink.className = "sim-btn" + (einkOn ? " active" : "");
+        bEink.textContent = einkOn ? "Filtro E-Ink ON" : "Filtro E-Ink OFF";
+        frame.className = "kindle-screen-frame" + (einkOn ? " eink-filter" : "");
+      };
+      bReload.onclick = function () {
+        try {
+          iframe.contentWindow.postMessage("brujula:reload", "*");
+        } catch (e) {
+          iframe.src = "index.html?_ts=" + Date.now();
+        }
+      };
+    })();
+  </script>
+</body>
+</html>

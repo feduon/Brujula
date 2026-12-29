@@ -1,0 +1,904 @@
+/* BRÚJULA — Editorial Apple x Prensa Clásica para E-Ink (WebKit Mesquite compatible) */
+/* Paleta estricta: #FFFFFF y #000000 puros. Sin sombras, degradados, animaciones ni flexbox/grid. */
+
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background-color: #FFFFFF;
+  color: #000000;
+  -webkit-text-size-adjust: 100%;
+}
+
+body.font-serif {
+  font-family: "Bookerly", "Caecilia", Georgia, "Times New Roman", serif;
+}
+
+body.font-sans {
+  font-family: "Amazon Ember", -apple-system, "Helvetica Neue", Arial, sans-serif;
+}
+
+body.size-sm { font-size: 16px; }
+body.size-md { font-size: 19px; }
+body.size-lg { font-size: 22px; }
+body.size-xl { font-size: 25px; }
+
+.is-hidden {
+  display: none !important;
+}
+
+/* Botones Pill E-Ink: mínimo 44px de tacto cómodo */
+.pill-btn {
+  display: inline-block;
+  min-height: 44px;
+  padding: 10px 16px;
+  border: 1.5px solid #000000;
+  border-radius: 22px;
+  background-color: #FFFFFF;
+  color: #000000;
+  font-family: "Amazon Ember", -apple-system, "Helvetica Neue", Arial, sans-serif;
+  font-size: 13px;
+  font-weight: bold;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  line-height: 20px;
+  text-align: center;
+  cursor: pointer;
+  vertical-align: middle;
+}
+
+.pill-btn.is-active,
+.pill-solid {
+  background-color: #000000;
+  color: #FFFFFF;
+}
+
+.pill-compact {
+  padding: 9px 12px;
+  font-size: 12px;
+  letter-spacing: 0.06em;
+}
+
+/* Barra superior fija */
+.top-bar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 40;
+  background-color: #FFFFFF;
+  border-bottom: 2px solid #000000;
+}
+
+.top-bar-row {
+  display: table;
+  width: 100%;
+  padding: 6px 12px;
+}
+
+.top-bar-left,
+.top-bar-center,
+.top-bar-right {
+  display: table-cell;
+  vertical-align: middle;
+}
+
+.top-bar-left {
+  text-align: left;
+  white-space: nowrap;
+}
+
+.top-bar-center {
+  text-align: center;
+  white-space: nowrap;
+}
+
+.top-bar-right {
+  text-align: right;
+  white-space: nowrap;
+}
+
+.top-bar-left .pill-btn,
+.top-bar-right .pill-btn {
+  margin-right: 4px;
+}
+
+.top-bar-right .pill-btn:last-child {
+  margin-right: 0;
+}
+
+/* Selector segmentado Prisa / Café */
+.seg-group {
+  display: inline-block;
+  border: 1.5px solid #000000;
+  border-radius: 22px;
+  overflow: hidden;
+  vertical-align: middle;
+}
+
+.seg-btn {
+  display: inline-block;
+  min-height: 41px;
+  padding: 8px 13px;
+  border: 0;
+  background-color: #FFFFFF;
+  color: #000000;
+  font-family: "Amazon Ember", -apple-system, "Helvetica Neue", Arial, sans-serif;
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.seg-btn.is-active {
+  background-color: #000000;
+  color: #FFFFFF;
+}
+
+/* Panel tipográfico Aa */
+.aa-panel {
+  border-top: 1px solid #000000;
+  background-color: #FFFFFF;
+  padding: 8px 14px;
+  text-align: center;
+}
+
+.aa-label {
+  font-family: "Amazon Ember", -apple-system, "Helvetica Neue", Arial, sans-serif;
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 0.1em;
+  margin-right: 6px;
+}
+
+.aa-sep {
+  margin: 0 8px;
+}
+
+/* Barra de progreso ultrafina (3px) */
+.progress-rail {
+  width: 100%;
+  height: 4px;
+  border-top: 1px solid #000000;
+  background-color: #FFFFFF;
+}
+
+.progress-fill {
+  height: 3px;
+  width: 0%;
+  background-color: #000000;
+}
+
+/* Banner de aviso discreto */
+.status-banner {
+  margin: 66px 24px 0 24px;
+  padding: 10px 14px;
+  border: 1.5px solid #000000;
+  font-family: "Amazon Ember", -apple-system, "Helvetica Neue", Arial, sans-serif;
+  font-size: 13px;
+  letter-spacing: 0.04em;
+  background-color: #FFFFFF;
+}
+
+/* Contenedor editorial principal con proporciones suizas y aire lateral */
+.app-shell {
+  max-width: 780px;
+  margin: 0 auto;
+  padding: 76px 28px 92px 28px;
+}
+
+@media screen and (max-width: 640px) {
+  .app-shell {
+    padding: 72px 18px 88px 18px;
+  }
+  .pill-compact {
+    padding: 8px 9px;
+    font-size: 11px;
+  }
+  .seg-btn {
+    padding: 8px 9px;
+    font-size: 11px;
+  }
+}
+
+/* Cabecera icónica (Masthead) */
+.masthead {
+  border-top: 2px solid #000000;
+  padding-top: 3px;
+  margin-bottom: 24px;
+}
+
+.masthead-inner {
+  border-top: 1px solid #000000;
+  padding: 26px 0 12px 0;
+  text-align: center;
+}
+
+.masthead-title {
+  margin: 0;
+  font-family: "Bookerly", "Caecilia", Georgia, "Times New Roman", serif;
+  font-size: 2.8em;
+  font-weight: bold;
+  letter-spacing: 0.16em;
+  line-height: 1.05;
+}
+
+.masthead-tagline {
+  margin: 8px 0 0 0;
+  font-family: "Amazon Ember", -apple-system, "Helvetica Neue", Arial, sans-serif;
+  font-size: 11px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.masthead-meta {
+  margin-top: 16px;
+  padding: 9px 4px;
+  border-top: 1px solid #000000;
+  border-bottom: 2px solid #000000;
+  font-family: "Amazon Ember", -apple-system, "Helvetica Neue", Arial, sans-serif;
+  font-size: 11px;
+  font-weight: bold;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  line-height: 1.5;
+}
+
+.edition-deck {
+  text-align: center;
+  margin: 0 0 24px 0;
+}
+
+.edition-deck-title {
+  font-size: 1.25em;
+  font-style: italic;
+  line-height: 1.4;
+  margin: 0 0 16px 0;
+}
+
+.edition-actions {
+  text-align: center;
+}
+
+.edition-actions .pill-btn {
+  margin: 4px 6px;
+}
+
+/* Módulos impresos estilo Monocle / The Economist */
+.editorial-box {
+  border: 1px solid #000000;
+  padding: 18px 20px;
+  margin: 22px 0;
+  background-color: #FFFFFF;
+}
+
+.editorial-box-thick {
+  border: 2px solid #000000;
+}
+
+.box-tag {
+  display: inline-block;
+  background-color: #000000;
+  color: #FFFFFF;
+  font-family: "Amazon Ember", -apple-system, "Helvetica Neue", Arial, sans-serif;
+  font-size: 11px;
+  font-weight: bold;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+  padding: 4px 10px;
+  margin-bottom: 12px;
+}
+
+.briefing-list {
+  margin: 0;
+  padding-left: 20px;
+}
+
+.briefing-list li {
+  margin-bottom: 10px;
+  line-height: 1.52;
+  padding-bottom: 8px;
+  border-bottom: 1px dotted #000000;
+}
+
+.briefing-list li:last-child {
+  margin-bottom: 0;
+  padding-bottom: 0;
+  border-bottom: 0;
+}
+
+/* El Dato del Día (Tufte layout) */
+.stat-hero-row {
+  display: table;
+  width: 100%;
+  margin-bottom: 12px;
+}
+
+.stat-hero-num {
+  display: table-cell;
+  width: 34%;
+  vertical-align: top;
+  padding-right: 16px;
+}
+
+.stat-hero-desc {
+  display: table-cell;
+  width: 66%;
+  vertical-align: top;
+}
+
+@media screen and (max-width: 640px) {
+  .stat-hero-row,
+  .stat-hero-num,
+  .stat-hero-desc {
+    display: block;
+    width: 100%;
+    padding-right: 0;
+  }
+  .stat-hero-num {
+    margin-bottom: 8px;
+  }
+}
+
+.stat-big-value {
+  font-size: 2.35em;
+  font-weight: bold;
+  letter-spacing: -0.02em;
+  line-height: 1.05;
+}
+
+.stat-unit {
+  font-size: 0.52em;
+  letter-spacing: 0.04em;
+  margin-left: 3px;
+}
+
+.stat-label {
+  font-weight: bold;
+  font-size: 1.05em;
+  margin: 0 0 6px 0;
+  line-height: 1.3;
+}
+
+.stat-context {
+  font-size: 0.92em;
+  line-height: 1.5;
+  margin: 0;
+}
+
+.stat-chart-wrap {
+  margin: 14px 0 8px 0;
+  border-top: 1px solid #000000;
+  padding-top: 10px;
+}
+
+.stat-source {
+  font-family: "Amazon Ember", -apple-system, "Helvetica Neue", Arial, sans-serif;
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  margin: 6px 0 0 0;
+}
+
+/* Secciones numeradas en Portada */
+.section-block {
+  margin-top: 34px;
+}
+
+.section-header {
+  border-top: 2px solid #000000;
+  border-bottom: 1px solid #000000;
+  padding: 8px 0;
+  margin-bottom: 14px;
+  font-family: "Amazon Ember", -apple-system, "Helvetica Neue", Arial, sans-serif;
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.story-card {
+  border-bottom: 1px solid #000000;
+  padding: 18px 0;
+  cursor: pointer;
+}
+
+.story-card:last-child {
+  border-bottom: 2px solid #000000;
+}
+
+.kicker-line {
+  font-family: "Amazon Ember", -apple-system, "Helvetica Neue", Arial, sans-serif;
+  font-size: 11px;
+  font-weight: bold;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  margin-bottom: 8px;
+  line-height: 1.5;
+}
+
+.inline-badge {
+  display: inline-block;
+  border: 1px solid #000000;
+  padding: 2px 7px;
+  font-family: "Amazon Ember", -apple-system, "Helvetica Neue", Arial, sans-serif;
+  font-size: 10px;
+  font-weight: bold;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  margin-right: 6px;
+  margin-bottom: 4px;
+  vertical-align: middle;
+}
+
+.inline-badge-solid {
+  background-color: #000000;
+  color: #FFFFFF;
+}
+
+.card-headline {
+  margin: 4px 0 8px 0;
+  font-size: 1.32em;
+  font-weight: bold;
+  letter-spacing: -0.02em;
+  line-height: 1.22;
+}
+
+.card-subheadline {
+  margin: 0 0 12px 0;
+  font-size: 0.94em;
+  line-height: 1.48;
+}
+
+.card-footer-row {
+  display: table;
+  width: 100%;
+  margin-top: 8px;
+}
+
+.card-footer-left {
+  display: table-cell;
+  vertical-align: middle;
+  width: 58%;
+}
+
+.card-footer-right {
+  display: table-cell;
+  vertical-align: middle;
+  text-align: right;
+  width: 42%;
+}
+
+.read-link {
+  font-family: "Amazon Ember", -apple-system, "Helvetica Neue", Arial, sans-serif;
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+/* Vista Artículo / Dossier */
+.article-section-tag {
+  border-top: 2px solid #000000;
+  border-bottom: 1px solid #000000;
+  padding: 7px 0;
+  margin-bottom: 18px;
+  font-family: "Amazon Ember", -apple-system, "Helvetica Neue", Arial, sans-serif;
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+}
+
+.article-headline {
+  margin: 8px 0 12px 0;
+  font-size: 1.85em;
+  font-weight: bold;
+  letter-spacing: -0.02em;
+  line-height: 1.15;
+}
+
+.article-subheadline {
+  margin: 0 0 16px 0;
+  font-size: 1.08em;
+  font-style: italic;
+  line-height: 1.42;
+}
+
+.article-meta-bar {
+  border-top: 1px solid #000000;
+  border-bottom: 1px solid #000000;
+  padding: 8px 0;
+  margin-bottom: 20px;
+  font-family: "Amazon Ember", -apple-system, "Helvetica Neue", Arial, sans-serif;
+  font-size: 11px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.chapter-bar {
+  margin-bottom: 14px;
+}
+
+.chapter-bar .pill-btn {
+  margin-left: 4px;
+}
+
+.prose-block p {
+  margin: 0 0 16px 0;
+  line-height: 1.58;
+  text-align: left;
+}
+
+/* Letra capitular sobria en Dossier y Portada */
+.drop-cap-prose p:first-child::first-letter {
+  float: left;
+  font-family: "Bookerly", "Caecilia", Georgia, "Times New Roman", serif;
+  font-size: 3.35em;
+  line-height: 0.85;
+  padding-top: 4px;
+  padding-right: 10px;
+  padding-bottom: 2px;
+  font-weight: bold;
+}
+
+.subchapter-title {
+  margin: 26px 0 10px 0;
+  font-size: 1.25em;
+  font-weight: bold;
+  letter-spacing: -0.01em;
+  line-height: 1.25;
+  border-bottom: 1px solid #000000;
+  padding-bottom: 4px;
+}
+
+.article-subheading {
+  margin: 24px 0 10px 0;
+  font-family: "Amazon Ember", -apple-system, "Helvetica Neue", Arial, sans-serif;
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+}
+
+/* Pull-quote con filete vertical grueso */
+.pull-quote {
+  border-left: 3px solid #000000;
+  margin: 24px 0;
+  padding: 6px 0 6px 18px;
+  font-family: "Bookerly", "Caecilia", Georgia, "Times New Roman", serif;
+  font-style: italic;
+  font-size: 1.22em;
+  line-height: 1.42;
+}
+
+/* Cajas Detector de Humo y Traductor Diplomático */
+.module-table {
+  display: table;
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.module-col {
+  display: table-cell;
+  width: 50%;
+  vertical-align: top;
+  padding-top: 4px;
+}
+
+.module-col-left {
+  padding-right: 14px;
+  border-right: 1px solid #000000;
+}
+
+.module-col-right {
+  padding-left: 14px;
+}
+
+@media screen and (max-width: 640px) {
+  .module-table,
+  .module-col {
+    display: block;
+    width: 100%;
+  }
+  .module-col-left {
+    padding-right: 0;
+    border-right: 0;
+    border-bottom: 1px solid #000000;
+    padding-bottom: 10px;
+    margin-bottom: 10px;
+  }
+  .module-col-right {
+    padding-left: 0;
+  }
+}
+
+.module-field-label {
+  font-family: "Amazon Ember", -apple-system, "Helvetica Neue", Arial, sans-serif;
+  font-size: 10px;
+  font-weight: bold;
+  letter-spacing: 0.11em;
+  text-transform: uppercase;
+  margin-bottom: 4px;
+}
+
+.module-field-text {
+  margin: 0;
+  font-size: 0.94em;
+  line-height: 1.48;
+}
+
+/* Tablas editoriales (Cronología, Actores, Perspectivas) */
+.editorial-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 14px 0 22px 0;
+  font-size: 0.9em;
+}
+
+.editorial-table th,
+.editorial-table td {
+  border: 1px solid #000000;
+  padding: 9px 10px;
+  text-align: left;
+  vertical-align: top;
+  line-height: 1.42;
+}
+
+.editorial-table th {
+  font-family: "Amazon Ember", -apple-system, "Helvetica Neue", Arial, sans-serif;
+  font-size: 11px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  border-bottom: 2px solid #000000;
+}
+
+/* Doble Brújula SVG */
+.compass-legend {
+  font-family: "Amazon Ember", -apple-system, "Helvetica Neue", Arial, sans-serif;
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  margin: 8px 0 12px 0;
+  line-height: 1.6;
+}
+
+.legend-swatch {
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  border: 1.5px solid #000000;
+  vertical-align: middle;
+  margin-right: 4px;
+}
+
+.swatch-left {
+  background-color: #000000;
+}
+
+.swatch-right {
+  background-color: #FFFFFF;
+}
+
+.geo-compare {
+  border-top: 1px solid #000000;
+  border-bottom: 1px solid #000000;
+  padding: 10px 0;
+  margin: 12px 0;
+  font-size: 0.92em;
+  line-height: 1.46;
+}
+
+.source-list {
+  margin: 8px 0 14px 0;
+  padding-left: 18px;
+  font-size: 0.86em;
+  line-height: 1.5;
+}
+
+.bridge-actions {
+  margin-top: 10px;
+}
+
+.bridge-actions .pill-btn {
+  margin-right: 8px;
+  margin-bottom: 6px;
+}
+
+/* Bloque de Feedback al final del artículo */
+.feedback-box {
+  border-top: 2px solid #000000;
+  border-bottom: 2px solid #000000;
+  padding: 18px 0;
+  margin: 28px 0 16px 0;
+  text-align: center;
+}
+
+.feedback-prompt {
+  font-family: "Amazon Ember", -apple-system, "Helvetica Neue", Arial, sans-serif;
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  margin: 0 0 12px 0;
+}
+
+.feedback-box .pill-btn {
+  margin: 4px 8px;
+}
+
+/* Barra inferior fija de paginación */
+.bottom-bar {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  z-index: 40;
+  background-color: #FFFFFF;
+  border-top: 2px solid #000000;
+}
+
+.bottom-bar-row {
+  display: table;
+  width: 100%;
+  padding: 8px 14px;
+}
+
+.bottom-cell {
+  display: table-cell;
+  vertical-align: middle;
+}
+
+.bottom-left {
+  width: 32%;
+  text-align: left;
+}
+
+.bottom-center {
+  width: 36%;
+  text-align: center;
+}
+
+.bottom-right {
+  width: 32%;
+  text-align: right;
+}
+
+.page-indicator-btn {
+  min-height: 44px;
+  padding: 8px 10px;
+  border: 0;
+  background-color: #FFFFFF;
+  color: #000000;
+  font-family: "Amazon Ember", -apple-system, "Helvetica Neue", Arial, sans-serif;
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+/* Modales E-Ink nítidos (sin animaciones ni sombras) */
+.modal-backdrop {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 80;
+  background-color: #FFFFFF;
+  padding: 18px;
+  overflow-y: auto;
+}
+
+.modal-box {
+  max-width: 700px;
+  margin: 0 auto;
+  border: 2px solid #000000;
+  background-color: #FFFFFF;
+  padding: 18px 20px;
+}
+
+.modal-header {
+  display: table;
+  width: 100%;
+  border-bottom: 2px solid #000000;
+  padding-bottom: 10px;
+  margin-bottom: 16px;
+}
+
+.modal-title {
+  display: table-cell;
+  vertical-align: middle;
+  font-family: "Amazon Ember", -apple-system, "Helvetica Neue", Arial, sans-serif;
+  font-size: 13px;
+  font-weight: bold;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+}
+
+.modal-header .pill-btn {
+  float: right;
+}
+
+.modal-body {
+  font-size: 0.96em;
+  line-height: 1.52;
+}
+
+.qr-tabs {
+  margin-bottom: 14px;
+}
+
+.qr-tabs .pill-btn {
+  margin-right: 6px;
+  margin-bottom: 6px;
+}
+
+.qr-stage {
+  border: 1px solid #000000;
+  padding: 16px;
+  text-align: center;
+  margin-bottom: 12px;
+}
+
+.qr-url {
+  word-break: break-all;
+  font-family: "Amazon Ember", -apple-system, "Helvetica Neue", Arial, sans-serif;
+  font-size: 12px;
+  margin-top: 10px;
+}
+
+.index-item {
+  display: block;
+  width: 100%;
+  text-align: left;
+  padding: 12px 6px;
+  border: 0;
+  border-bottom: 1px solid #000000;
+  background-color: #FFFFFF;
+  color: #000000;
+  font-family: "Bookerly", "Caecilia", Georgia, "Times New Roman", serif;
+  font-size: 1em;
+  cursor: pointer;
+}
+
+.index-item.is-current {
+  border-left: 4px solid #000000;
+  padding-left: 12px;
+  font-weight: bold;
+}
+
+.settings-field {
+  margin-bottom: 16px;
+}
+
+.settings-label {
+  display: block;
+  font-family: "Amazon Ember", -apple-system, "Helvetica Neue", Arial, sans-serif;
+  font-size: 11px;
+  font-weight: bold;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  margin-bottom: 6px;
+}
+
+.settings-input {
+  width: 100%;
+  min-height: 44px;
+  padding: 10px 12px;
+  border: 1.5px solid #000000;
+  background-color: #FFFFFF;
+  color: #000000;
+  font-family: "Amazon Ember", -apple-system, "Helvetica Neue", Arial, sans-serif;
+  font-size: 14px;
+}
+
+.settings-help {
+  font-size: 0.85em;
+  margin: 5px 0 0 0;
+}

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<widget xmlns="http://www.w3.org/ns/widgets"
+        xmlns:kindle="http://kindle.amazon.com/ns/widget-extensions"
+        id="com.brujula.app"
+        version="1.0.0"
+        viewmodes="application">
+  <name>Brújula</name>
+  <description>Periódico geopolítico diario de edición completa optimizado para E-Ink.</description>
+  <content src="index.html"/>
+  <icon src="icon.png"/>
+  <access origin="*" subdomains="true"/>
+  <kindle:chrome>
+    <kindle:asset key="configureSearchBar" value="none"/>
+  </kindle:chrome>
+  <kindle:gestures>
+    <kindle:param name="tap" value="yes"/>
+    <kindle:param name="drag" value="yes"/>
+    <kindle:param name="pinchzoom" value="no"/>
+  </kindle:gestures>
+</widget>

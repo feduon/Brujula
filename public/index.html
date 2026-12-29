@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>BRÚJULA — Edición Diaria para Kindle y KOReader</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 40px 24px;
+      background: #ffffff;
+      color: #000000;
+      font-family: Georgia, "Times New Roman", serif;
+      line-height: 1.58;
+    }
+    .wrap {
+      max-width: 680px;
+      margin: 0 auto;
+    }
+    .masthead {
+      border-top: 2px solid #000000;
+      padding-top: 3px;
+      margin-bottom: 24px;
+    }
+    .masthead-inner {
+      border-top: 1px solid #000000;
+      border-bottom: 2px solid #000000;
+      padding: 20px 0 14px 0;
+      text-align: center;
+    }
+    h1 {
+      margin: 0;
+      font-size: 2.6em;
+      letter-spacing: 0.16em;
+    }
+    .sub {
+      margin-top: 8px;
+      font-family: -apple-system, Helvetica, Arial, sans-serif;
+      font-size: 11px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+    }
+    .box {
+      border: 1px solid #000000;
+      padding: 20px;
+      margin: 20px 0;
+    }
+    .btn {
+      display: inline-block;
+      padding: 12px 18px;
+      border: 1.5px solid #000000;
+      border-radius: 24px;
+      color: #000000;
+      background: #ffffff;
+      text-decoration: none;
+      font-family: -apple-system, Helvetica, Arial, sans-serif;
+      font-size: 12px;
+      font-weight: bold;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      margin: 6px 8px 6px 0;
+    }
+    .btn-solid {
+      background: #000000;
+      color: #ffffff;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="masthead">
+      <div class="masthead-inner">
+        <h1>BRÚJULA</h1>
+        <div class="sub">Periódico Geopolítico Diario · Edición E-Ink</div>
+      </div>
+    </div>
+    <div class="box">
+      <p id="edition-status">Cargando última edición publicada...</p>
+      <p>
+        <a class="btn btn-solid" href="data/brujula_hoy.epub">Descargar EPUB hoy (KOReader)</a>
+        <a class="btn" href="data/latest.json">JSON Última Edición</a>
+        <a class="btn" href="data/index.json">Índice 7 Días</a>
+      </p>
+    </div>
+  </div>
+  <script>
+    var xhr = new XMLHttpRequest();
+    xhr.open("GET", "data/latest.json?_t=" + Date.now(), true);
+    xhr.onreadystatechange = function () {
+      if (xhr.readyState === 4 && xhr.status >= 200 && xhr.status < 300) {
+        try {
+          var d = JSON.parse(xhr.responseText);
+          document.getElementById("edition-status").innerHTML =
+            "<strong>N.º " + d.meta.issue_number + " · " + d.meta.edition_date + "</strong><br/>" +
+            d.meta.edition_title + "<br/><small>" +
+            d.meta.total_word_count + " palabras · " + d.meta.reading_time_deep_min + " min de lectura</small>";
+        } catch (e) {}
+      }
+    };
+    xhr.send(null);
+  </script>
+</body>
+</html>

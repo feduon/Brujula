@@ -1,0 +1,113 @@
+{
+  "stories": [
+    {
+      "storyline_id": "semiconductor-chokepoints",
+      "title": "Guerra tecnológica de semiconductores y nodos críticos",
+      "chapter_count": 1,
+      "last_updated": "2026-12-29",
+      "recap_3_lines": "Washington y La Haya endurecen el escrutinio sobre mantenimiento EUV y nodos maduros mientras las grandes tecnológicas financian rutas propias de cables submarinos. Pekín acelera sustitución nacional con el Big Fund III y gana cuota en chips industriales.",
+      "keywords": [
+        "semiconductores",
+        "EUV",
+        "cables submarinos",
+        "ASML",
+        "HBM"
+      ]
+    },
+    {
+      "storyline_id": "eu-grid-nuclear-pact",
+      "title": "Rearme eléctrico europeo y regreso pragmático de la nuclear",
+      "chapter_count": 1,
+      "last_updated": "2026-12-29",
+      "recap_3_lines": "La UE prioriza 14 interconexiones de alta tensión y seis países blindan extensiones nucleares con contratos por diferencia para reducir el coste eléctrico industrial frente a EE. UU. y Asia.",
+      "keywords": [
+        "nuclear",
+        "redes eléctricas",
+        "Bruselas",
+        "energía",
+        "industria"
+      ]
+    },
+    {
+      "storyline_id": "central-bank-divergence-2026",
+      "title": "El desajuste de tipos entre Fed, BCE y Banco de Japón",
+      "chapter_count": 1,
+      "last_updated": "2026-12-29",
+      "recap_3_lines": "La asincronía monetaria entre recortes cautos en Europa, cautela fiscal en EE. UU. y normalización gradual en Tokio vuelve a tensionar el carry trade en yenes y las subastas de deuda soberana.",
+      "keywords": [
+        "Fed",
+        "BCE",
+        "Banco de Japón",
+        "carry trade",
+        "bonos"
+      ]
+    },
+    {
+      "storyline_id": "cuba_us_escalation_2026",
+      "title": "El giro militar de Washington en el Caribe y el pulso con La Habana",
+      "chapter_count": 1,
+      "last_updated": "2026-12-29",
+      "recap_3_lines": "EE. UU. ejecuta bombardeos aéreos contra objetivos navales en La Habana bajo pretextos de seguridad no verificados. La medida provoca la ruptura diplomática de Cuba, el rechazo de los aliados europeos y un pulso político inminente en el Congreso estadounidense.",
+      "keywords": [
+        "cuba",
+        "estados_unidos",
+        "la_habana",
+        "trump",
+        "seguridad_nacional",
+        "congreso"
+      ]
+    },
+    {
+      "storyline_id": "c_putin_finland_missile",
+      "title": "Incursiones y fricciones militares en el flanco oriental de la OTAN",
+      "chapter_count": 1,
+      "last_updated": "2026-12-29",
+      "recap_3_lines": "Vladimir Putin admite un fallo técnico tras la incursión de un misil en Finlandia. La OTAN refuerza su vigilancia en el flanco norte. Se busca evitar una escalada mayor mediante canales diplomáticos directos.",
+      "keywords": [
+        "Finlandia",
+        "OTAN",
+        "misil",
+        "Putin"
+      ]
+    },
+    {
+      "storyline_id": "c_bangladesh_hasina_return",
+      "title": "Transición de poder y tensiones fronterizas en el sur de Asia",
+      "chapter_count": 1,
+      "last_updated": "2026-12-29",
+      "recap_3_lines": "El frustrado retorno de Sheikh Hasina desata disturbios mortales y colapsa el comercio fronterizo con India. Nueva Delhi afronta un dilema diplomático entre sus aliados históricos y el nuevo arco de poder en Daca.",
+      "keywords": [
+        "Bangladés",
+        "India",
+        "Sheikh Hasina",
+        "protestas"
+      ]
+    },
+    {
+      "storyline_id": "c_hezbollah_syrian_weapons",
+      "title": "Reconfiguración militar en el Levante y colapso post-Asad",
+      "chapter_count": 1,
+      "last_updated": "2026-12-29",
+      "recap_3_lines": "Investigaciones revelan que Hezbolá saqueó arsenales abandonados del régimen sirio para rearmarse. La milicia reclutó veteranos locales pese a la campaña de bombardeos de Israel.",
+      "keywords": [
+        "Hezbolá",
+        "Siria",
+        "Asad",
+        "armamento"
+      ]
+    },
+    {
+      "storyline_id": "c_south_korea_hormuz",
+      "title": "Proyección militar y seguridad de rutas energéticas en Asia",
+      "chapter_count": 1,
+      "last_updated": "2026-12-29",
+      "recap_3_lines": "El Parlamento surcoreano aprueba ampliar la misión de su unidad naval hacia el sur de Omán. Seúl cede a las presiones de Washington para proteger las rutas petroleras sin entrar en combate directo.",
+      "keywords": [
+        "Corea del Sur",
+        "Ormuz",
+        "armada",
+        "energía"
+      ]
+    }
+  ]
+}

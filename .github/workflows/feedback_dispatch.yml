@@ -1,0 +1,42 @@
+name: Feedback Editorial de Brújula
+
+on:
+  repository_dispatch:
+    types: [brujula-feedback]
+
+permissions:
+  contents: write
+
+jobs:
+  update-editorial-weights:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repositorio
+        uses: actions/checkout@v4
+
+      - name: Configurar Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+          cache-dependency-path: "backend/requirements.txt"
+
+      - name: Instalar Pydantic
+        run: pip install pydantic
+
+      - name: Actualizar editorial_config.json
+        env:
+          TOPIC: ${{ github.event.client_payload.topic }}
+          VOTE: ${{ github.event.client_payload.vote }}
+        run: |
+          python -m backend.update_preferences --topic "$TOPIC" --vote "$VOTE"
+
+      - name: Guardar pesos actualizados
+        run: |
+          git config user.name "brujula-bot"
+          git config user.email "brujula-bot@users.noreply.github.com"
+          git add config/editorial_config.json
+          if ! git diff --staged --quiet; then
+            git commit -m "chore(feedback): ajustar peso editorial desde Kindle"
+            git push
+          fi

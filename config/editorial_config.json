@@ -1,0 +1,29 @@
+{
+  "radar_personal": [
+    "Aviación comercial, industria aeroespacial y rutas globales",
+    "Europa del Este, Balcanes y espacio postsoviético",
+    "Semiconductores, IA y guerra tecnológica entre potencias",
+    "Energía, nuclear, gas y materias primas estratégicas",
+    "Mercados, bancos centrales, inflación y economía europea",
+    "Rutas marítimas, comercio global y cadenas de suministro"
+  ],
+  "tone_thermometer": {
+    "rigor_percent": 75,
+    "irony_percent": 25
+  },
+  "preferred_topics_weights": {
+    "semiconductores": 2,
+    "energia_nuclear": 2,
+    "aviacion_espacio": 1,
+    "europa_del_este": 1,
+    "bancos_centrales": 1,
+    "comercio_global": 1,
+    "rutas_maritimas": 1,
+    "economia_europea": 1,
+    "infraestructura_submarina": 1,
+    "politica_partidista_local": -2,
+    "prensa_rosa_celebridades": -2,
+    "deportes_locales": -2
+  },
+  "gemini_model": "gemini-3.5-flash-lite"
+}

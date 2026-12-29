@@ -1,0 +1,284 @@
+{
+  "sources": [
+    {
+      "name": "Reuters World",
+      "url": "https://news.google.com/rss/search?q=site:reuters.com+world&hl=en-US&gl=US&ceid=US:en",
+      "country": "UK/Global",
+      "political_bias": "center",
+      "geo_lens": "west",
+      "category_hint": "geopolitics"
+    },
+    {
+      "name": "AP News World",
+      "url": "https://news.google.com/rss/search?q=site:apnews.com+world&hl=en-US&gl=US&ceid=US:en",
+      "country": "US",
+      "political_bias": "center",
+      "geo_lens": "west",
+      "category_hint": "geopolitics"
+    },
+    {
+      "name": "BBC News World",
+      "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "country": "UK",
+      "political_bias": "center",
+      "geo_lens": "west",
+      "category_hint": "geopolitics"
+    },
+    {
+      "name": "Deutsche Welle Top Stories",
+      "url": "https://rss.dw.com/rdf/rss-en-top",
+      "country": "Germany",
+      "political_bias": "center",
+      "geo_lens": "west",
+      "category_hint": "geopolitics"
+    },
+    {
+      "name": "France 24",
+      "url": "https://www.france24.com/en/rss",
+      "country": "France",
+      "political_bias": "center",
+      "geo_lens": "west",
+      "category_hint": "geopolitics"
+    },
+    {
+      "name": "The Guardian World",
+      "url": "https://www.theguardian.com/world/rss",
+      "country": "UK",
+      "political_bias": "left",
+      "geo_lens": "west",
+      "category_hint": "geopolitics"
+    },
+    {
+      "name": "El País Internacional",
+      "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/internacional/portada",
+      "country": "Spain",
+      "political_bias": "left",
+      "geo_lens": "west",
+      "category_hint": "geopolitics"
+    },
+    {
+      "name": "NPR World",
+      "url": "https://feeds.npr.org/1004/rss.xml",
+      "country": "US",
+      "political_bias": "left",
+      "geo_lens": "west",
+      "category_hint": "geopolitics"
+    },
+    {
+      "name": "El Mundo Internacional",
+      "url": "https://e00-elmundo.uecdn.es/elmundo/rss/internacional.xml",
+      "country": "Spain",
+      "political_bias": "right",
+      "geo_lens": "west",
+      "category_hint": "geopolitics"
+    },
+    {
+      "name": "National Review",
+      "url": "https://www.nationalreview.com/feed/",
+      "country": "US",
+      "political_bias": "right",
+      "geo_lens": "west",
+      "category_hint": "geopolitics"
+    },
+    {
+      "name": "Wall Street Journal World",
+      "url": "https://feeds.a.dj.com/rss/RSSWorldNews.xml",
+      "country": "US",
+      "political_bias": "right",
+      "geo_lens": "west",
+      "category_hint": "geopolitics"
+    },
+    {
+      "name": "Foreign Policy",
+      "url": "https://foreignpolicy.com/feed/",
+      "country": "US",
+      "political_bias": "center",
+      "geo_lens": "west",
+      "category_hint": "geopolitics"
+    },
+    {
+      "name": "Politico",
+      "url": "https://rss.politico.com/politics-news.xml",
+      "country": "US",
+      "political_bias": "center",
+      "geo_lens": "west",
+      "category_hint": "geopolitics"
+    },
+    {
+      "name": "Al Jazeera English",
+      "url": "https://www.aljazeera.com/xml/rss/all.xml",
+      "country": "Qatar",
+      "political_bias": "left",
+      "geo_lens": "middle_east",
+      "category_hint": "geopolitics"
+    },
+    {
+      "name": "Jerusalem Post",
+      "url": "https://www.jpost.com/rss/rssfeedsfrontpage.aspx",
+      "country": "Israel",
+      "political_bias": "right",
+      "geo_lens": "middle_east",
+      "category_hint": "geopolitics"
+    },
+    {
+      "name": "Arab News",
+      "url": "https://www.arabnews.com/rss.xml",
+      "country": "Saudi Arabia",
+      "political_bias": "right",
+      "geo_lens": "middle_east",
+      "category_hint": "geopolitics"
+    },
+    {
+      "name": "South China Morning Post",
+      "url": "https://www.scmp.com/rss/3/feed",
+      "country": "Hong Kong",
+      "political_bias": "center",
+      "geo_lens": "asia",
+      "category_hint": "geopolitics"
+    },
+    {
+      "name": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/rss/feed/nar",
+      "country": "Japan",
+      "political_bias": "center",
+      "geo_lens": "asia",
+      "category_hint": "geopolitics"
+    },
+    {
+      "name": "The Hindu International",
+      "url": "https://www.thehindu.com/news/international/feeder/default.rss",
+      "country": "India",
+      "political_bias": "left",
+      "geo_lens": "asia",
+      "category_hint": "geopolitics"
+    },
+    {
+      "name": "Africanews",
+      "url": "https://www.africanews.com/feed/rss",
+      "country": "Congo/Pan-Africa",
+      "political_bias": "center",
+      "geo_lens": "global_south",
+      "category_hint": "geopolitics"
+    },
+    {
+      "name": "MercoPress",
+      "url": "https://en.mercopress.com/rss",
+      "country": "Uruguay",
+      "political_bias": "center",
+      "geo_lens": "global_south",
+      "category_hint": "geopolitics"
+    },
+    {
+      "name": "Global Voices",
+      "url": "https://globalvoices.org/feed/",
+      "country": "International",
+      "political_bias": "left",
+      "geo_lens": "global_south",
+      "category_hint": "geopolitics"
+    },
+    {
+      "name": "Financial Times World",
+      "url": "https://www.ft.com/world?format=rss",
+      "country": "UK",
+      "political_bias": "center",
+      "geo_lens": "economics",
+      "category_hint": "markets"
+    },
+    {
+      "name": "The Economist Finance & Economics",
+      "url": "https://www.economist.com/finance-and-economics/rss.xml",
+      "country": "UK",
+      "political_bias": "center",
+      "geo_lens": "economics",
+      "category_hint": "markets"
+    },
+    {
+      "name": "Bloomberg Markets",
+      "url": "https://news.google.com/rss/search?q=site:bloomberg.com+markets&hl=en-US&gl=US&ceid=US:en",
+      "country": "US",
+      "political_bias": "center",
+      "geo_lens": "economics",
+      "category_hint": "markets"
+    },
+    {
+      "name": "Wall Street Journal Markets",
+      "url": "https://feeds.a.dj.com/rss/RSSMarketsMain.xml",
+      "country": "US",
+      "political_bias": "right",
+      "geo_lens": "economics",
+      "category_hint": "markets"
+    },
+    {
+      "name": "CNBC Finance",
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "country": "US",
+      "political_bias": "center",
+      "geo_lens": "economics",
+      "category_hint": "markets"
+    },
+    {
+      "name": "MarketWatch",
+      "url": "https://feeds.content.dowjones.io/public/rss/mw_topstories",
+      "country": "US",
+      "political_bias": "right",
+      "geo_lens": "economics",
+      "category_hint": "markets"
+    },
+    {
+      "name": "Cinco Días",
+      "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/cincodias.elpais.com/portada",
+      "country": "Spain",
+      "political_bias": "left",
+      "geo_lens": "economics",
+      "category_hint": "markets"
+    },
+    {
+      "name": "Phys.org",
+      "url": "https://phys.org/rss-feed/",
+      "country": "UK/Global",
+      "political_bias": "center",
+      "geo_lens": "west",
+      "category_hint": "science_good_news"
+    },
+    {
+      "name": "MIT Technology Review",
+      "url": "https://www.technologyreview.com/feed/",
+      "country": "US",
+      "political_bias": "center",
+      "geo_lens": "economics",
+      "category_hint": "science_good_news"
+    },
+    {
+      "name": "Ars Technica",
+      "url": "https://feeds.arstechnica.com/arstechnica/index",
+      "country": "US",
+      "political_bias": "center",
+      "geo_lens": "west",
+      "category_hint": "science_good_news"
+    },
+    {
+      "name": "BBC Science & Environment",
+      "url": "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
+      "country": "UK",
+      "political_bias": "center",
+      "geo_lens": "west",
+      "category_hint": "science_good_news"
+    },
+    {
+      "name": "UPI Odd News",
+      "url": "https://rss.upi.com/news/odd_news.rss",
+      "country": "US/Global",
+      "political_bias": "center",
+      "geo_lens": "west",
+      "category_hint": "weird_world"
+    },
+    {
+      "name": "Atlas Obscura",
+      "url": "https://www.atlasobscura.com/feeds/latest",
+      "country": "Global",
+      "political_bias": "left",
+      "geo_lens": "global_south",
+      "category_hint": "weird_world"
+    }
+  ]
+}

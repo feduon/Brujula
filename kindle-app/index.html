@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no"/>
+  <title>BRÚJULA — Periódico Diario</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body class="font-serif size-md">
+
+  <!-- Barra superior minimalista -->
+  <div id="top-bar" class="top-bar">
+    <div class="top-bar-row">
+      <div class="top-bar-left">
+        <button id="btn-home" class="pill-btn pill-compact is-hidden" type="button">Portada</button>
+        <button id="btn-index" class="pill-btn pill-compact" type="button">Índice</button>
+      </div>
+      <div class="top-bar-center">
+        <span class="seg-group">
+          <button id="btn-mode-prisa" class="seg-btn" type="button">Prisa</button><button id="btn-mode-cafe" class="seg-btn is-active" type="button">Café</button>
+        </span>
+      </div>
+      <div class="top-bar-right">
+        <button id="btn-aa" class="pill-btn pill-compact" type="button">Aa</button>
+        <button id="btn-refresh" class="pill-btn pill-compact" type="button">Actualizar</button>
+        <button id="btn-settings" class="pill-btn pill-compact" type="button">Ajustes</button>
+      </div>
+    </div>
+
+    <!-- Barra tipográfica desplegable Aa -->
+    <div id="aa-panel" class="aa-panel is-hidden">
+      <div class="aa-inner">
+        <span class="aa-label">TAMAÑO:</span>
+        <button id="btn-font-dec" class="pill-btn pill-compact" type="button">A-</button>
+        <button id="btn-font-inc" class="pill-btn pill-compact" type="button">A+</button>
+        <span class="aa-sep">|</span>
+        <span class="aa-label">FUENTE:</span>
+        <button id="btn-font-serif" class="pill-btn pill-compact is-active" type="button">Serif</button>
+        <button id="btn-font-sans" class="pill-btn pill-compact" type="button">Sans</button>
+      </div>
+    </div>
+
+    <!-- Barra de progreso de lectura (3px) -->
+    <div id="progress-rail" class="progress-rail is-hidden">
+      <div id="progress-fill" class="progress-fill"></div>
+    </div>
+  </div>
+
+  <!-- Aviso de estado / caché / ntfy -->
+  <div id="status-banner" class="status-banner is-hidden"></div>
+
+  <!-- Contenedor principal -->
+  <div id="app-shell" class="app-shell">
+    <!-- Vista Portada -->
+    <div id="front-view" class="view-section"></div>
+
+    <!-- Vista Lector de Artículo / Dossier -->
+    <div id="article-view" class="view-section is-hidden"></div>
+  </div>
+
+  <!-- Barra inferior fija de paginación táctil -->
+  <div id="bottom-bar" class="bottom-bar is-hidden">
+    <div class="bottom-bar-row">
+      <div class="bottom-cell bottom-left">
+        <button id="btn-prev" class="pill-btn nav-pill" type="button">&larr; Anterior</button>
+      </div>
+      <div class="bottom-cell bottom-center">
+        <button id="btn-page-indicator" class="page-indicator-btn" type="button">Índice · Pág. 1/1</button>
+      </div>
+      <div class="bottom-cell bottom-right">
+        <button id="btn-next" class="pill-btn nav-pill" type="button">Siguiente &rarr;</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal genérico sin animaciones -->
+  <div id="modal-backdrop" class="modal-backdrop is-hidden">
+    <div id="modal-box" class="modal-box">
+      <div class="modal-header">
+        <span id="modal-title" class="modal-title">DETALLE</span>
+        <button id="modal-close" class="pill-btn pill-compact" type="button">Cerrar</button>
+      </div>
+      <div id="modal-body" class="modal-body"></div>
+    </div>
+  </div>
+
+  <script src="qr.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
