@@ -5,13 +5,13 @@
       "title": "Guerra tecnológica de semiconductores y nodos críticos",
       "chapter_count": 1,
       "last_updated": "2026-12-29",
-      "recap_3_lines": "Washington y La Haya endurecen el escrutinio sobre mantenimiento EUV y nodos maduros mientras las grandes tecnológicas financian rutas propias de cables submarinos. Pekín acelera sustitución nacional con el Big Fund III y gana cuota en chips industriales.",
+      "recap_3_lines": "Washington y La Haya endurecen el escrutinio sobre mantenimiento EUV mientras Pekín avanza con los chips de IA de Moore Threads. Singapur procesa a firmas por contrabando de servidores Nvidia de alta gama valorados en 162 millones de dólares.",
       "keywords": [
         "semiconductores",
-        "EUV",
-        "cables submarinos",
-        "ASML",
-        "HBM"
+        "IA",
+        "contrabando",
+        "Singapur",
+        "Moore Threads"
       ]
     },
     {
@@ -50,11 +50,11 @@
       "recap_3_lines": "EE. UU. ejecuta bombardeos aéreos contra objetivos navales en La Habana bajo pretextos de seguridad no verificados. La medida provoca la ruptura diplomática de Cuba, el rechazo de los aliados europeos y un pulso político inminente en el Congreso estadounidense.",
       "keywords": [
         "cuba",
-        "estados_unidos",
-        "la_habana",
-        "trump",
-        "seguridad_nacional",
-        "congreso"
+        "eeuu",
+        "doctrina_monroe",
+        "marco_rubio",
+        "caribe",
+        "geopolitica"
       ]
     },
     {
@@ -77,10 +77,10 @@
       "last_updated": "2026-12-29",
       "recap_3_lines": "El frustrado retorno de Sheikh Hasina desata disturbios mortales y colapsa el comercio fronterizo con India. Nueva Delhi afronta un dilema diplomático entre sus aliados históricos y el nuevo arco de poder en Daca.",
       "keywords": [
-        "Bangladés",
-        "India",
+        "Bangladesh",
         "Sheikh Hasina",
-        "protestas"
+        "India",
+        "disturbios"
       ]
     },
     {
@@ -92,8 +92,8 @@
       "keywords": [
         "Hezbolá",
         "Siria",
-        "Asad",
-        "armamento"
+        "Al-Asad",
+        "arsenales"
       ]
     },
     {
@@ -105,8 +105,21 @@
       "keywords": [
         "Corea del Sur",
         "Ormuz",
-        "armada",
-        "energía"
+        "petroleo",
+        "armada"
+      ]
+    },
+    {
+      "storyline_id": "c_spain_investiture_2026",
+      "title": "La investidura de Feijóo y el tablero político español",
+      "chapter_count": 1,
+      "last_updated": "2026-12-29",
+      "recap_3_lines": "El rey Felipe VI encarga la formación de gobierno a Alberto Núñez Feijóo tras constatar sus 186 apoyos parlamentarios, fijando el debate de investidura para mediados de enero.",
+      "keywords": [
+        "Feijóo",
+        "investidura",
+        "España",
+        "Moncloa"
       ]
     }
   ]

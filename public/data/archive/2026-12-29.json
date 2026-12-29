@@ -3,128 +3,139 @@
     "edition_date": "2026-12-29",
     "issue_number": 1,
     "edition_title": "Brújula — Edición #1 (29 de diciembre de 2026)",
-    "total_word_count": 9847,
+    "total_word_count": 10573,
     "reading_time_quick_min": 4,
-    "reading_time_deep_min": 53
+    "reading_time_deep_min": 57
   },
   "executive_briefing": [
-    "Vladimir Putin asume con insólita franqueza un fallo técnico tras la incursión de un misil de crucero ruso en espacio aéreo de Finlandia.",
-    "El frustrado intento de retorno de Sheikh Hasina a Bangladés desata disturbios mortales y abre una crisis diplomática de primera magnitud para Nueva Delhi.",
-    "Una investigación destapa cómo Hezbolá logró reciclar el arsenal abandonado del régimen sirio de Asad pese al acoso militar israelí.",
-    "Seúl amplía el radio de acción de su unidad naval hacia el sur de Omán tras las intensas presiones de la Casa Blanca sobre el coste de la seguridad energética.",
-    "Donald Trump da un carpetazo definitivo a la relación con Cuba en un movimiento que reconfigura las piezas del tablero geopolítico en el Caribe."
+    "Vladimir Putin admite un fallo técnico sin precedentes tras la incursión de un misil en Finlandia, obligando a Helsinki a blindar sus fronteras con radares de última generación.",
+    "El fallido retorno de Sheikh Hasina a Bangladesh desata disturbios con al menos 17 muertos y bloquea el comercio fronterizo con India.",
+    "Un informe revela que Hezbolá aprovechó el colapso del régimen de Al-Asad para saquear arsenales sirios y reclutar veteranos en plena campaña israelí.",
+    "El rey Felipe VI encarga la investidura a Alberto Núñez Feijóo tras amarrar 186 apoyos parlamentarios con el respaldo de Vox y UPN.",
+    "Washington asesta un nuevo golpe geopolítico en el Caribe mientras los mercados energéticos digieren las tensiones en las rutas marítimas globales."
   ],
   "stat_of_the_day": {
-    "value": "215",
-    "unit": "votos",
-    "label": "Apoyo parlamentario en Seúl a la ampliación naval en Ormuz",
-    "context": "La Asamblea Nacional de Corea del Sur aprobó con holgura la extensión y ampliación operativa de la unidad naval Cheonghae hacia aguas del sur de Omán, cediendo al peaje de Washington.",
-    "source_note": "Parlamento de Corea del Sur / South China Morning Post",
+    "value": "85",
+    "unit": "millones de dólares",
+    "label": "Inversión en radares en Finlandia",
+    "context": "El coste de los nuevos equipos avanzados de detección de drones adquiridos por Helsinki tras el incidente del misil ruso para blindar su espacio aéreo y el flanco norte de la OTAN.",
+    "source_note": "Al Jazeera / Ministerio de Defensa de Finlandia",
     "chart_type": "bar",
     "chart_data": [
       {
-        "label": "A favor",
-        "value": 215.0
+        "label": "Radares antiaéreos",
+        "value": 85.0
       },
       {
-        "label": "En contra",
-        "value": 14.0
+        "label": "Patrullaje fronterizo",
+        "value": 40.0
       },
       {
-        "label": "Abstenciones",
-        "value": 5.0
+        "label": "Ciberdefensa OTAN",
+        "value": 60.0
+      },
+      {
+        "label": "Inteligencia satelital",
+        "value": 25.0
       }
     ]
   },
   "dossier": {
     "id": "dossier-del-dia",
-    "kicker": "EL DOSSIER DEL DÍA",
-    "headline": "El carpetazo de Trump a Cuba: misiles, pretextos de papel y el nuevo tablero caribeño",
-    "subheadline": "Los bombardeos de EE. UU. contra astilleros navales en La Habana rompen medio siglo de contención militar, reabren fracturas en el Congreso y ponen a prueba la resistencia del régimen castrista en plena resaca bursátil.",
-    "lead": "La historia a veces avanza a empujones y otras se precipita por puro capricho estratégico. Con el bombardeo selectivo de la madrugada sobre instalaciones navales en La Habana —el movimiento militar estadounidense más agresivo en el Caribe desde Bahía de Cochinos—, la administración Trump ha hecho volar por los aires el statu quo diplomático que subsistía desde la Guerra Fría. Lo que la Casa Blanca presenta como una operación quirúrgica imprescindible para neutralizar arsenales de drones y torpedos capaces de amenazar el continente americano, el resto del planeta lo contempla entre el estupor, la condena unánime y la sospecha fundada de que estamos ante un teatro de distracción con gasolina geopolítica. La economía global, siempre sensible al ruido de sables, ha reaccionado con un parpadeo en los futuros de renta variable y un fortalecimiento instantáneo del dólar, mientras que en los despachos de Madrid, Londres o Pekín las cancillerías intentan calcular los daños colaterales de un giro de timón que amenaza con incendiar el tablero latinoamericano.",
+    "kicker": "DOCTRINA MONROE 2.0",
+    "headline": "El carpetazo a la doctrina Monroe: anatomía del ataque de Washington a La Habana",
+    "subheadline": "Bombardeos a un astillero, ruptura diplomática total y un pulso financiero global que vuelve a poner a prueba la paciencia de Europa y del Congreso estadounidense.",
+    "lead": "La madrugada del 28 de diciembre de 2026, el secretario de Estado Marco Rubio dio el pistoletazo de salida a la operación militar más audaz en el Caribe desde la crisis de los misiles de 1962. Bajo la coartada de neutralizar una flota de drones invisibles capaces de alcanzar Florida en minutos —una narrativa sin confirmación independiente ni aval militar formal—, la Casa Blanca ordenó un bombardeo aéreo de precisión contra un astillero naval en La Habana. Donald Trump desempolva así el manual de la Doctrina Monroe con una urgencia que mezcla la geopolítica de bloques frente a Pekín y la ajuste de cuentas ideológico de la diáspora floridana, sembrando el pánico en los mercados de deuda y abriendo una brecha diplomática insalvable con el Viejo Continente.",
     "region": "Caribe / Estados Unidos / Cuba",
     "tags": [
       "smoke_detector",
       "diplomacy_translator",
-      "comercio_global",
-      "europa_del_este"
+      "cuba",
+      "eeuu",
+      "geopolitica",
+      "economia"
     ],
     "is_radar_personal": true,
-    "estimated_read_min": 5,
-    "chapter_info": null,
+    "estimated_read_min": 6,
+    "chapter_info": {
+      "storyline_id": "cuba_us_escalation_2026",
+      "chapter_number": 2,
+      "storyline_title": "El giro militar de Washington en el Caribe y el pulso con La Habana",
+      "recap_before": "EE. UU. ejecuta bombardeos aéreos contra objetivos navales en La Habana bajo pretextos de seguridad no verificados. La medida provoca la ruptura diplomática de Cuba, el rechazo de los aliados europeos y un pulso político inminente en el Congreso estadounidense."
+    },
     "sections": [
       {
-        "subtitle": "El pretexto de los drones y la sombra alargada de la Guerra Fría",
-        "body": "Para entender la magnitud del ataque hay que despojarlo de la pirotecnia dialéctica de Washington. La justificación esgrimida por Donald Trump sobre la existencia de supuestos arsenales de drones y misiles con capacidad de alcanzar territorio estadounidense en cuestión de minutos recuerda peligrosamente a los peores fantasmas de la crisis de los misiles de 1962. Sin embargo, los inspectores de la realidad y los expertos militares coincuyen en señalar la total ausencia de evidencias públicas que respalden semejante amenaza inminente. La Casa Blanca juega con las cartas de un nacionalismo de trinchera que busca proyectar una imagen de fuerza férrea ante un electorado hastiado de conflictos prolongados, pero que aplaude el gatillo fácil cuando se apunta al patio trasero. Al otro lado del estrecho de Florida, en la bulliciosa Little Havana de Miami, la diáspora cubana ha celebrado el suceso como el principio del fin del castrismo, reviviendo un entusiasmo popular que no se veía desde la muerte de Fidel Castro. No obstante, las comparaciones históricas chirrían: mientras los exiliados bailan al son de congas y banderas, el aparato del régimen en la isla ha respondido cerrando filas de manera pétrea, cortando de raíz los canales diplomáticos y coreando consignas de resistencia patriótica bajo la batuta de Miguel Díaz-Canel."
+        "subtitle": "El pretexto de los drones y la sombra alargada de Pekín",
+        "body": "La justificación oficial esgrimida por la administración Trump para pulverizar las instalaciones navales cubanas cojea por la ausencia total de pruebas públicas. Mientras el Pentágono guarda un silencio prudente sobre la supuesta amenaza inminente de drones con capacidad continental, los analistas internacionales señalan a un competidor mucho mayor: China. Pekín ha mantenido una red de apoyo económico y energético vital para un régimen cubano asfixiado crónicamente, además de operar discretamente estaciones de inteligencia a las puertas de Florida. Al golpear La Habana tras el derrocamiento de Maduro en Venezuela, Washington lanza un mensaje meridianamente claro a Xi Jinping: el patio trasero norteamericano se limpia por las buenas o por las malas, poniendo a prueba la capacidad de respuesta de una potencia asiática que prefiere mantener la estabilidad comercial global antes que arriesgar una escalada directa en el Caribe."
       },
       {
-        "subtitle": "Incentivos económicos, turismo estrangulado y el factor corporativo europeo",
-        "body": "Siguiendo la lógica de quién paga el pato y quién se forra, el impacto económico de esta escalada trasciende con creces el intercambio de artillería. Cuba ya atravesaba una agonía financiera sin precedentes, agravada este mismo verano por la salida precipitada de gigantes turísticos españoles como Meliá, Iberostar y Barceló tras las presiones implacables de la administración estadounidense. El bombardeo de los astilleros habaneros supone el clavo definitivo en el ataúd de cualquier expectativa de recuperación económica a corto plazo, alejando definitivamente la inversión extranjera y condenando a la población insular a una escasez aún más asfixiante. En los mercados globales, la noticia desató una corrección inmediata en los futuros bursátiles estadounidenses y un refugio masivo en el dólar, evidenciando que los inversores detestan la incertidumbre geopolítica tanto como los bancos centrales la inflación desbocada. Para Pekín, que observaba con cautela su apoyo económico a La Habana, el ataque constituye un test de estrés mayúsculo sobre hasta dónde está dispuesto a comprometer sus relaciones con Washington para proteger a un socio caribeño en bancarrota."
+        "subtitle": "Incentivos económicos, caídas de bonos y el exilio español en la cuerda floja",
+        "body": "Los mercados globales no tardaron en pasar factura a la bravuconería de la Casa Blanca. Los Treasuries estadounidenses sufrieron caídas inmediatas ante el temor de los inversores a una escalada fiscal descontrolada y a un repunte inflacionario derivado de la inestabilidad energética regional. A esto se suma el factor especulativo detectado en plataformas como Polymarket, donde transacciones sospechosamente sincronizadas horas antes del ataque ya olían a información privilegiada. En el plano corporativo europeo, las consecuencias son devastadoras: gigantes turísticos españoles como Meliá, Iberostar y Barceló, que ya se habían visto forzados a replegar velas y abandonar sus activos en la isla el verano pasado ante las presiones de Washington, ven cómo la puerta de un hipotético retorno queda clausurada indefinidamente, asumiendo un impacto millonario mientras contemplan impotentes cómo el tablero caribeño se militariza de nuevo."
       },
       {
-        "subtitle": "El frente interno: un Congreso dividido ante el nuevo ciclo demócrata",
-        "body": "El tablero político en Washington tampoco es un monolito. El momento elegido para el ataque —a pocos días de que el nuevo Congreso con mayoría demócrata tome posesión el próximo 3 de enero— anticipa un choque institucional de pronóstico reservado. Las principales figuras demócratas y potenciales candidatos presidenciales para 2028 se han lanzado en desbandada a cuestionar la legalidad constitucional de la intervención, amenazando con activar medidas de limitación de poderes de guerra y recortar la financiación militar destinada a aventuras unilaterales. En el bando republicano, en cambio, se defiende la prerrogativa presidencial apelando a la doctrina de seguridad nacional, reproduciendo un debate jurídico que retrotrae a los tiempos más oscuros de la confrontación bipartidista en política exterior. Mientras tanto, los aliados tradicionales de EE. UU. caminan por la cuerda floja: desde el primer ministro británico Andy Burnham, quien ha declarado abiertamente que Londres 'no puede apoyar' la agresión, hasta los matices cautelosos de la Unión Europea —donde Eslovaquia llegó a bloquear comunicados de mínimos para evitar roces directos con la Casa Blanca—, el mundo occidental asiste a una peligrosa fractura diplomática donde la unilateralidad norteamericana vuelve a dinamitar los consensos multilaterales."
+        "subtitle": "La diplomacia del mínimo esfuerzo: Europa esquiva el bulto y el Congreso saca los dientes",
+        "body": "Frente al unilateralismo de la Casa Blanca, la respuesta de los aliados occidentales ha rozado el ridículo diplomático. El primer ministro británico, Andy Burnham, se limitó a declarar que Londres ‘no puede apoyar’ el ataque, evitando cuidadosamente tildarlo de ilegalidad internacional. Por su parte, la Unión Europea firmó un comunicado de mínimos marcado por las reticencias de socios díscolos como Eslovaquia, que se negaron a condenar explícitamente a Washington para evitar represalias comerciales. Sin embargo, el verdadero freno a esta deriva belicista no vendrá de las capitales europeas, sino de Washington D.C.: con la toma de posesión el próximo 3 de enero de una nueva mayoría demócrata en ambas cámaras del Congreso, los demócratas se preparan para invocar la Ley de Poderes de Guerra y pararle los pies a un presidente que ha decidido saltarse sistemáticamente el control legislativo para bombardear tres continentes."
       }
     ],
     "timeline": [
       {
         "date": "Verano de 2026",
-        "event": "Intensificación de la presión económica de EE. UU. que provoca la retirada de las hoteleras españolas de Cuba."
+        "event": "Las principales hoteleras españolas (Meliá, Iberostar, Barceló) abandonan Cuba bajo intensas presiones de la administración estadounidense."
       },
       {
         "date": "28 de diciembre de 2026",
-        "event": "Fuerzas militares de EE. UU. lanzan ataques aéreos nocturnos contra astilleros navales e instalaciones en La Habana."
+        "event": "Fuerzas de EE. UU. ejecutan bombardeos aéreos nocturnos contra un astillero naval en La Habana, justificándolos con alegaciones no verificadas sobre drones."
       },
       {
-        "date": "28 de diciembre de 2026",
-        "event": "El régimen cubano rompe relaciones diplomáticas con Washington y convoca protestas masivas de rechazo."
+        "date": "28-29 de diciembre de 2026",
+        "event": "El régimen cubano responde rompiendo relaciones diplomáticas con EE. UU., mientras el presidente Miguel Díaz-Canel llama a la resistencia nacional."
       },
       {
         "date": "29 de diciembre de 2026",
-        "event": "El Consejo de Seguridad de la ONU convoca una reunión de emergencia mientras los mercados financieros reaccionan con caída de futuros y alza del dólar."
+        "event": "El Consejo de Seguridad de la ONU celebra una reunión de emergencia y líderes mundiales, desde Moscú hasta Pekín, condenan la agresión exigiendo contención."
       },
       {
         "date": "3 de enero de 2027",
-        "event": "Toma de posesión del nuevo Congreso estadounidense con mayoría demócrata, preparado para bloquear la agenda militar de la Casa Blanca."
+        "event": "Toma de posesión de la nueva mayoría demócrata en el Congreso de EE. UU., preparándose para bloquear financieramente las operaciones militares de la Casa Blanca."
       }
     ],
     "actors_table": [
       {
-        "actor": "Administración Trump",
-        "stance": "Justifica los bombardeos por supuestas amenazas de drones y busca reafirmar dureza.",
-        "wins_or_loses": "Gana rédito político interno y satisfacción de la diáspora; pierde respaldo internacional."
+        "actor": "Donald Trump / Marco Rubio",
+        "stance": "Defienden el ataque como una medida de seguridad nacional ineludible bajo la Doctrina Monroe.",
+        "wins_or_loses": "Gana rédito interno ante la línea dura de Florida; pierde estabilidad macroeconómica y el aval de aliados clave."
       },
       {
-        "actor": "Régimen Cubano (Díaz-Canel)",
-        "stance": "Resistencia pétrea, ruptura de lazos diplomáticos y llamamiento a la defensa nacional.",
-        "wins_or_loses": "Pierde infraestructura militar clave y estabilidad económica; gana cohesión interna temporal."
+        "actor": "Gobierno de Cuba (Miguel Díaz-Canel)",
+        "stance": "Ruptura diplomática total, llamamiento a la resistencia popular y condena internacional.",
+        "wins_or_loses": "Pierde infraestructura militar crítica e inversión extranjera; consolida temporalmente el cierre de filas interno."
       },
       {
-        "actor": "Congreso Demócrata (EE. UU.)",
-        "stance": "Oposición frontal y amenaza con invocar la ley de poderes de guerra en enero.",
-        "wins_or_loses": "Gana munición política de cara al ciclo de 2028; pierde capacidad de disuasión previa."
+        "actor": "Inversores y Hoteleras (España / Global)",
+        "stance": "Cautela extrema y condena tácita del riesgo geopolítico en el Caribe.",
+        "wins_or_loses": "Pierden millones en activos potenciales y sufren volatilidad en los mercados de deuda y bonos."
       },
       {
-        "actor": "Aliados Europeos (Reino Unido, UE)",
-        "stance": "Condena tibia o rechazo explícito a la intervención sin aval internacional.",
-        "wins_or_loses": "Pierden cohesión transatlántica y ven alejarse cualquier vía de estabilidad en el Caribe."
+        "actor": "Aliados Europeos (Reino Unido / UE)",
+        "stance": "Equilibrio evasivo: rechazan la acción militar pero evitan confrontar directamente a Washington.",
+        "wins_or_loses": "Pierden credibilidad como defensores del derecho internacional y de la legalidad multilateral."
       },
       {
-        "actor": "Inversores y Mercados Globales",
-        "stance": "Refugio en activos seguros ante el incremento del riesgo geopolítico.",
-        "wins_or_loses": "Pierden valor temporal en los futuros de renta variable; ganan posiciones en el dólar."
+        "actor": "Congreso de EE. UU. (Nueva Mayoría Demócrata)",
+        "stance": "Preparación inmediata para frenar los fondos y la autorización de futuras operaciones sin aval legislativo.",
+        "wins_or_loses": "Ganan la oportunidad de restaurar los contrapesos constitucionales frente al ejecutivo."
       }
     ],
-    "pull_quote": "El ataque a Cuba demuestra que para la Casa Blanca el ruido de sables sigue siendo la diplomacia preferida, aunque ello suponga demoler el derecho internacional y fracturar el consenso con los aliados occidentales.",
+    "pull_quote": "Si los críticos creen que el ataque violó la Constitución, deberían explicar si piensan que Kennedy también la violó durante la Crisis de los Misiles.",
     "double_compass": {
       "political": {
-        "left_count": 1,
-        "center_count": 1,
+        "left_count": 2,
+        "center_count": 2,
         "right_count": 1
       },
       "geographic": {
-        "west_angle": "Washington justifica la acción en la seguridad nacional y la contención de adversarios en el Caribe, generando alarma en cancillerías europeas como Londres y París.",
-        "non_west_angle": "Pekín y diversos bloques de América Latina y la Unión Africana condenan enérgicamente el ataque por violar la soberanía territorial y el derecho internacional.",
+        "west_angle": "Washington justifica el ataque apelando a la seguridad nacional hemisférica, mientras Europa y sus socios occidentales experimentan profundas divisiones sobre cómo responder sin irritar a la Casa Blanca.",
+        "non_west_angle": "Pekín, Moscú y diversos actores del Sur Global condenan firmemente la violación flagrante de la soberanía cubana y el retorno a las peores prácticas del hegemonismo estadounidense.",
         "lenses_present": [
           "asia",
           "economics",
@@ -134,16 +145,16 @@
         ]
       },
       "perspectives": {
-        "left_angle": "Crítica feroz desde medios progresistas y laboristas británicos que tachan la operación de acto de fuerza injustificado y distracción política interna.",
-        "center_angle": "Cobertura neutral enfocada en las repercusiones económicas de los mercados, la volatilidad cambiaria y las reacciones mixtas de la comunidad internacional.",
-        "right_angle": "Apoyo a la firmeza presidencial mediante paralelismos históricos con la crisis de los misiles de Kennedy y defensa de la soberanía defensiva de EE. UU."
+        "left_angle": "Denuncia el ataque como una agresión imperialista ilegal carente de pruebas y un peligroso precedente para la paz mundial.",
+        "center_angle": "Examina con cautela las repercusiones financieras, el desplome de los bonos y la fractura diplomática dentro del bloque occidental.",
+        "right_angle": "Justifica la acción enmarcándola en la necesaria contención de los adversarios de EE. UU. en el Caribe bajo la lógica histórica de la Doctrina Monroe."
       },
       "sources": [
         {
-          "name": "The Guardian World",
-          "url": "https://www.theguardian.com/world/2026/dec/29/whats-next-trump-airstrikes-cuba",
+          "name": "Al Jazeera English",
+          "url": "https://www.aljazeera.com/news/2026/12/29/why-is-trump-doubling-down-on-the-monroe-doctrine-now",
           "political_bias": "left",
-          "geo_lens": "west"
+          "geo_lens": "middle_east"
         },
         {
           "name": "Financial Times World",
@@ -152,90 +163,116 @@
           "geo_lens": "economics"
         },
         {
-          "name": "National Review",
-          "url": "https://www.nationalreview.com/article/trump-s-justification-for-cuba-strikes-is-a-throwback-to-jfk",
+          "name": "El Mundo Internacional",
+          "url": "https://www.elmundo.es/internacional/2026/12/29/6b33bf89e9cf4a9b6b8b457e.html",
           "political_bias": "right",
           "geo_lens": "west"
+        },
+        {
+          "name": "The Guardian World",
+          "url": "https://www.theguardian.com/world/2026/dec/29/us-allies-response-cuba-attack-divided-wary-diplomatic-offence-analysis",
+          "political_bias": "left",
+          "geo_lens": "west"
+        },
+        {
+          "name": "Nikkei Asia",
+          "url": "https://asia.nikkei.com/politics/international-relations/us-china-tensions/us-strike-on-cuba-tests-china-s-support-raises-taiwan-questions",
+          "political_bias": "center",
+          "geo_lens": "asia"
         }
       ]
     },
     "what_to_watch": [
-      "La sesión de urgencia del Consejo de Seguridad de la ONU y las resoluciones de condena internacional.",
-      "La activación de la Ley de Poderes de Guerra por parte de la nueva mayoría demócrata en el Capitolio a partir del 3 de enero.",
-      "La respuesta económica y diplomática de Pekín ante la vulnerabilidad de sus intereses en la isla caribeña."
+      "La primera sesión del nuevo Congreso estadounidense el 3 de enero de 2027 y las iniciativas demócratas para bloquear presupuestos destinados a acciones en el Caribe.",
+      "La respuesta económica y diplomática de Pekín ante la vulnerabilidad de su aliado caribeño frente al acoso de Washington.",
+      "La evolución de los mercados de deuda soberana estadounidense y el impacto continuo sobre las inversiones hoteleras europeas en la región."
     ],
     "glossary": [
       {
-        "term": "Ley de Poderes de Guerra (War Powers Resolution)",
-        "definition": "Norma estadounidense de 1973 diseñada para limitar los poderes del presidente para iniciar o escalar acciones militares en el extranjero sin la autorización expresa del Congreso."
+        "term": "Doctrina Monroe",
+        "definition": "Principio de política exterior estadounidense formulado en 1823 que rechaza la intervención de potencias extranjeras en el continente americano, utilizado históricamente por Washington para justificar su hegemonía en el Caribe y América Latina."
       },
       {
-        "term": "Little Havana",
-        "definition": "Emblemático barrio de la ciudad de Miami, Florida, epicentro histórico y cultural de la influyente diáspora de exiliados cubanos en Estados Unidos."
+        "term": "Polymarket",
+        "definition": "Plataforma descentralizada de pronósticos y apuestas basada en criptomonedas cuyos movimientos atípicos previos al ataque han despertado sospechas de uso de información privilegiada (insider trading)."
       }
     ]
   },
   "sections": {
     "portada": [
       {
-        "id": "art-putin-finland",
+        "id": "finland_missile_incident",
         "section": "portada",
-        "kicker": "Incidente en el flanco norte",
+        "kicker": "Flanco Nórdico",
         "region": "Europa del Este",
         "tags": [
           "radar_personal",
           "europa_del_este",
-          "otan"
+          "otans"
         ],
         "is_radar_personal": true,
-        "estimated_read_min": 3,
+        "estimated_read_min": 4,
         "chapter_info": {
           "storyline_id": "c_putin_finland_missile",
-          "chapter_number": 1,
+          "chapter_number": 2,
           "storyline_title": "Incursiones y fricciones militares en el flanco oriental de la OTAN",
-          "recap_before": "Inicio del seguimiento sobre las violaciones del espacio aéreo europeo por parte de vectores rusos."
+          "recap_before": "Vladimir Putin admite un fallo técnico tras la incursión de un misil en Finlandia. La OTAN refuerza su vigilancia en el flanco norte. Se busca evitar una escalada mayor mediante canales diplomáticos directos."
         },
-        "headline": "Un error técnico en la frontera: Putin asume la responsabilidad del misil en Finlandia",
-        "subheadline": "El líder ruso atribuye a un fallo de software el vuelo del misil de crucero que sobrevoló territorio finés, buscando calmar los ánimos en Helsinki y Bruselas.",
-        "quick_summary": "Vladimir Putin ha reconocido en una conversación telefónica con su homólogo finlandés, Alexander Stubb, que un misil ruso cruzó la frontera la semana pasada por un error técnico. La inusual admisión busca desescalar una crisis que ha puesto en máxima alerta a la OTAN.",
+        "headline": "El raro mea culpa de Putin en Helsinki y el rearme del flanco norte de la OTAN",
+        "subheadline": "Moscú atribuye a un fallo técnico la incursión de un misil en suelo finlandés, una disculpa insólita que contrasta con la compra de radares avanzados por parte de Helsinki y las advertencias de Varsovia sobre los intentos del Kremlin de fracturar el bloque occidental.",
+        "quick_summary": "Vladimir Putin reconoció un fallo técnico en una incursión de misiles en Finlandia, desatando una inusual disculpa diplomática. Mientras Helsinki compra radares por 85 millones de dólares, Polonia advierte sobre las maniobras rusas para dividir a la OTAN.",
         "facts_only": [
-          "Un misil de crucero ruso violó el espacio aéreo de Finlandia el pasado 23 de diciembre.",
-          "Vladimir Putin admitió personalmente la autoría del incidente en una llamada con el presidente finlandés Alexander Stubb.",
-          "El Kremlin achacó el suceso a un fallo técnico en los sistemas de guía del proyectil."
+          "El presidente finlandés Alexander Stubb confirmó que Vladimir Putin admitió que el misil cruzó la frontera debido a un fallo técnico.",
+          "Finlandia anunció la compra de radares avanzados de detección de drones por valor de 85 millones de dólares.",
+          "El primer ministro polaco, Donald Tusk, advirtió que Moscú busca fracturar a los aliados de la OTAN mediante violaciones calculadas del espacio aéreo.",
+          "Rusia sigue negando su implicación en la caída de un dron en territorio polaco durante las festividades navideñas."
         ],
-        "deep_analysis": "En el ajedrez geopolítico de Europa del Este, las palabras raramente son inocentes. Que Vladimir Putin admita abiertamente un error técnico tras la incursión de un misil de crucero en espacio aéreo finlandés no responde a un repentino ataque de transparencia diplomática, sino a puro cálculo de supervivencia estratégica. Moscú sabe perfectamente que estirar demasiado la cuerda en el flanco norte de la OTAN, justo cuando las capitales europeas debaten nuevas partidas de gasto militar y refuerzos en el Báltico, es el equivalente a jugar con cerillas en una gasolinera. El Kremlin necesita dosificar sus fuentes de tensión para no provocar una respuesta colectiva automatizada que desborde sus capacidades actuales en Ucrania.\n\nDesde la perspectiva de Helsinki, la respuesta ha sido quirúrgica. Integrados plenamente en la Alianza Atlántica, los finlandeses han optado por exigir explicaciones y mantener la guardia alta sin caer en histerias innecesarias que sirvan a la propaganda rusa para victimizarse. El incidente del 23 de diciembre, sumado a otras turbulencias recientes en el espacio aéreo europeo, demuestra que los márgenes de error operativo entre fuerzas hostiles en contigüidad geográfica son peligrosamente estrechos. Un simple fallo de software en un misil ruso puede convertirse, en cuestión de minutos, en el detonante de una escalada militar de consecuencias imprevisibles para todo el continente.\n\nAl final, la jugada revela el verdadero estado de los incentivos en juego: Putin busca enfriar los ánimos antes de que Bruselas convierta el incidente en la excusa perfecta para cerrar filas y acelerar aún más la militarización de la frontera oriental. Para Europa, el suceso funciona como un recordatorio brutal de que la disuasión convencional ya no es un concepto teórico de manual, sino una factura diaria que hay que pagar en vigilancia, radares y presupuestos de defensa.",
-        "pull_quote": "Putin asume la responsabilidad del misil en Finlandia, buscando enfriar los ánimos antes de que la OTAN endurezca su respuesta en el flanco norte.",
-        "real_world_impact": "El reconocimiento del error técnico frena temporalmente una escalada mayor en el Báltico, pero consolida el despliegue permanente de sistemas de alerta temprana y vigilancia reforzada por parte de la OTAN en los países nórdicos.",
+        "deep_analysis": "En el tablero geopolítico actual, los gestos de debilidad o de contrición pública cotizan al alza precisamente por su extrema escasez. Que el presidente ruso, Vladimir Putin, haya deslizado una disculpa o admitido un fallo técnico ante su homólogo finlandés, Alexander Stubb, no es un ejercicio repentino de candidez diplomática, sino una fría operación de cálculo estratégico. La caída de un misil en Finlandia —un país que tradicionalmente optaba por la neutralidad y hoy constituye el flanco norte más vigilado de la Alianza Atlántica— encendió todas las alarmas en Bruselas y Washington. El Kremlin sabe perfectamente que cruzar esa línea roja militarmente implica forzar un endurecimiento presupuestario y táctico de sus vecinos que no le beneficia en absoluto en su desgaste a largo plazo en Ucrania.\n\nPor su parte, Helsinki no se ha quedado rezagada en el terreno práctico. La respuesta inmediata ha sido inyectar 85 millones de dólares en la adquisición de radares avanzados de detección de drones, asegurando que el espacio aéreo soberano deje de ser una zona de pruebas involuntaria para la tecnología militar rusa. Este movimiento industrial y de defensa se acompasa con las declaraciones desde Varsovia: el primer ministro Donald Tusk ha puesto negro sobre blanco lo que muchos analistas intuyen en privado. Moscú despliega una estrategia quirúrgica de asimetría y ambigüedad para evaluar la cohesión occidental, alternando admisiones controladas de culpa en Finlandia con negativas rotundas sobre incidentes similares en Polonia.\n\nA fin de cuentas, la partida económica y militar se juega en los márgenes de la disuasión. Cada incursión no es solo un error técnico de navegación de un cohete, sino una prueba de estrés para comprobar quién paga la factura del rearme europeo y qué tan dispuesto está el contribuyente continental a financiar una muralla tecnológica permanente en su frontera oriental. La OTAN refuerza sus activos, los fabricantes de equipos de defensa limpian sus balances contables y la diplomacia directa sobrevive en una cuerda floja donde un simple grado de desviación puede cambiar la doctrina de seguridad de todo un continente.",
+        "pull_quote": "Es bastante raro que Vladimir Putin emita una disculpa de esta naturaleza, lo que evidencia el temor a una escalada directa en el norte de Europa.",
+        "real_world_impact": "El incremento de la tensión en el flanco nórdico acelera los presupuestos de defensa de los países europeos de la OTAN, impulsando contratos millonarios para fabricantes de tecnología de radares y sistemas de defensa antiaérea.",
         "smoke_detector": null,
         "diplomacy_translator": {
-          "official_quote": "El incidente se debió exclusivamente a un fallo técnico imprevisto en nuestros sistemas de navegación durante las maniobras rutinarias.",
-          "plain_spanish": "Se nos ha desviado el pepino por culpa de un bug informático, pero por favor no aprovechéis para meternos más sanciones ni montar más bases de la OTAN en la frontera."
+          "official_quote": "El incidente se debió a un desafortunado fallo técnico y haremos todo lo posible para evitar su repetición.",
+          "plain_spanish": "Nos hemos acercado demasiado a la línea de fuego, los finlandeses se han puesto serios y nos conviene bajar el soufflé militar antes de que la OTAN responda con más misiles propios."
         },
         "blindspot_label": null,
         "double_compass": {
           "political": {
-            "left_count": 2,
-            "center_count": 1,
+            "left_count": 3,
+            "center_count": 2,
             "right_count": 0
           },
           "geographic": {
-            "west_angle": "Helsinki y la OTAN interpretan la admisión como un triunfo de la disuasión firme, exigiendo máxima cautela.",
-            "non_west_angle": "Moscú presenta el error técnico como un accidente aislado para evitar que Occidente instrumentalice el suceso en su contra.",
+            "west_angle": "Enfoque centrado en la seguridad colectiva de la OTAN, la protección del espacio aéreo europeo y el cumplimiento estricto del derecho internacional.",
+            "non_west_angle": "Perspectiva rusa centrada en minimizar el impacto de los errores técnicos y deslegitimar el cerco militar occidental en sus fronteras occidentales.",
             "lenses_present": [
-              "west"
+              "west",
+              "middle_east"
             ]
           },
           "perspectives": {
-            "left_angle": "Enfatiza el riesgo de escalada involuntaria y la necesidad de canales de comunicación abiertos para evitar accidentes fatales.",
-            "center_angle": "Analiza el impacto técnico del fallo y valora la inusual rapidez con la que el Kremlin ha intentado apagar el fuego diplomático.",
-            "right_angle": "Sin cobertura destacada en este flanco ideológico para este evento en particular."
+            "left_angle": "Enfatiza la necesidad de reforzar los canales diplomáticos multilaterales y la ayuda humanitaria y de inteligencia para prevenir conflictos mayores.",
+            "center_angle": "Analiza los hechos desde la perspectiva de la estabilidad institucional europea y la respuesta coordinada de los socios comunitarios.",
+            "right_angle": "Sin cobertura significativa en este espectro para este clúster específico."
           },
           "sources": [
             {
-              "name": "France 24",
-              "url": "https://www.france24.com/en/video/20261229-putin-admits-responsibility-for-missile-entering-finland",
+              "name": "BBC News World",
+              "url": "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&at_campaign=rss",
               "political_bias": "center",
               "geo_lens": "west"
+            },
+            {
+              "name": "France 24",
+              "url": "https://www.france24.com/en/europe/20261229-poland-tusk-warns-russian-attempts-divide-nato-airspace-violations",
+              "political_bias": "center",
+              "geo_lens": "west"
+            },
+            {
+              "name": "Al Jazeera English",
+              "url": "https://www.aljazeera.com/news/2026/12/29/finland-boosts-air-defences-after-shooting-down-russian-missile?traffic_source=rss",
+              "political_bias": "left",
+              "geo_lens": "middle_east"
             },
             {
               "name": "El País Internacional",
@@ -252,94 +289,101 @@
           ]
         },
         "what_to_watch": [
-          "El informe técnico detallado que Helsinki prevé compartir con sus socios de la OTAN en las próximas semanas.",
-          "Nuevos movimientos de cazas de la Alianza en la frontera ruso-finlandesa.",
-          "Reacciones desde Moscú ante los futuros refuerzos militares en los países bálticos."
+          "La implementación de los nuevos contratos de defensa y entrega de radares en Finlandia durante el primer trimestre.",
+          "Posibles nuevas respuestas conjuntas de los países bálticos y Polonia ante futuras violaciones aéreas."
         ],
         "glossary": [
           {
-            "term": "Misil de crucero",
-            "definition": "Proyectil guiado propulsado por un motor de reacción que vuela a baja altura para eludir los radares enemigos."
+            "term": "Flanco norte de la OTAN",
+            "definition": "Conjunto de países miembros situados en el norte de Europa (incluyendo los países nórdicos y bálticos) que actúan como línea defensiva frente a Rusia."
           },
           {
-            "term": "Flanco oriental",
-            "definition": "Línea de defensa de la OTAN que discurre desde el Báltico hasta el mar Negro, limitando directamente con Rusia y Bielorrusia."
+            "term": "Guerra asimétrica",
+            "definition": "Estrategia militar que utiliza tácticas no tradicionales, como ciberataques, sabotajes o violaciones controladas del espacio aéreo, para desgastar al adversario sin llegar a una guerra abierta."
           }
         ]
       },
       {
-        "id": "art-bangladesh-hasina",
+        "id": "bangladesh_hasina_unrest",
         "section": "portada",
-        "kicker": "Terremoto en el sur de Asia",
+        "kicker": "Sur de Asia",
         "region": "Asia Meridional",
         "tags": [
-          "asia",
-          "india",
-          "bangladesh"
+          "comercio_global",
+          "asia"
         ],
         "is_radar_personal": false,
-        "estimated_read_min": 3,
+        "estimated_read_min": 4,
         "chapter_info": {
           "storyline_id": "c_bangladesh_hasina_return",
-          "chapter_number": 1,
+          "chapter_number": 2,
           "storyline_title": "Transición de poder y tensiones fronterizas en el sur de Asia",
-          "recap_before": "Inicio del seguimiento sobre el impacto regional del colapso del gobierno de Hasina y su refugio en India."
+          "recap_before": "El frustrado retorno de Sheikh Hasina desata disturbios mortales y colapsa el comercio fronterizo con India. Nueva Delhi afronta un dilema diplomático entre sus aliados históricos y el nuevo arco de poder en Daca."
         },
-        "headline": "El retorno frustrado de Sheikh Hasina y el terremoto geopolítico en Daca e India",
-        "subheadline": "El fallido intento de la ex primera ministra bangladesí por regresar desde su exilio indio desata una ola de violencia y deja a Nueva Delhi atrapada en su propio laberinto diplomático.",
-        "quick_summary": "La intentona de Sheikh Hasina por volver a Bangladés ha provocado disturbios mortales y la paralización parcial de la frontera con India. El episodio pone contra las cuerdas la estrategia regional de Nueva Delhi, que lleva meses intentando tejer puentes con la oposición sin enfadar a sus aliados históricos.",
+        "headline": "Sangre en la frontera y comercio roto: el fallido retorno de Sheikh Hasina",
+        "subheadline": "Los pasos fronterizos de Bengala del Sur colapsan y los disturbios mortales se extienden tras el intento de regreso de la ex primera ministra, dejando a Nueva Delhi atrapada en un delicado equilibrio entre su lealtad pasada y la nueva realidad política de Daca.",
+        "quick_summary": "El intento de retorno de la ex primera ministra Sheikh Hasina a Bangladesh desde India ha provocado una ola de violencia con al menos 17 muertos y la paralización temporal del comercio fronterizo, colocando a Nueva Delhi en una encrucijada diplomática.",
         "facts_only": [
-          "Sheikh Hasina intentó sin éxito retornar a Bangladés desde su refugio en territorio indio.",
-          "La convocatoria desató enfrentamientos violentos y actos de vandalismo en varios distritos con un saldo de al menos 14 muertos.",
-          "El tráfico comercial en los pasos fronterizos del sur de Bengala se vio temporalmente interrumpido por las protestas."
+          "El balance de víctimas mortales por los disturbios relacionados con el intento de retorno de Sheikh Hasina ascendió a al menos 17 personas.",
+          "La violencia se extendió a cerca de un cuarto de los 64 distritos administrativos de Bangladesh.",
+          "El transporte de mercancías en las instalaciones fronterizas del sur de Bengala se vio gravemente alterado antes de reanudarse parcialmente.",
+          "La Liga Awami denunció la represión de sus activistas por parte de las fuerzas de seguridad del actual gobierno interino."
         ],
-        "deep_analysis": "La política exterior de Nueva Delhi en su vecindad meridional se parece cada vez más a caminar por un campo de minas con los ojos vendados. El fallido intento de la ex primera ministra Sheikh Hasina de regresar a Bangladés desde su exilio dorado en India ha dinamitado la frágil estabilidad de la transición política en Daca. Para el gobierno indio, que durante años apostó todas sus fichas por la continuidad de Hasina, el episodio es una pesadilla logística y diplomática. Desde hace meses, la diplomacia india intenta en secreto ganarse el favor del Partido Nacionalista de Bangladés (BNP) y de figuras como Tarique Rahman, entendiendo que aferrarse a un líder caído es una pésima inversión a largo plazo. Sin embargo, el intento de retorno ha reabierto las heridas y ha provocado una oleada de violencia callejera que ya se ha cobrado más de una decena de vidas.\n\nEn Daca, la Liga Awami, el partido de Hasina, confió en que la presión popular y las bases nostálgicas bastarían para romper el bloqueo. El resultado ha sido el opuesto: el rechazo visceral de amplios sectores de la población que protagonizaron la revuelta original ha consolidado la hostilidad hacia su figura. Las algaradas callejeras, los incendios y los enfrentamientos con las fuerzas de seguridad demuestran que el país sigue polarizado al límite. Para la economía local, el impacto fue inmediato, con el cierre temporal de los puertos terrestres en Bengala meridional estrangulando el flujo de mercancías entre dos economías fuertemente interconectadas por la necesidad logística.\n\nQuien paga los platos rotos en este sainete geopolítico es Nueva Delhi, atrapada entre su tradicional lealtad a los antiguos aliados y la cruda realidad de que el nuevo arco de poder en Bangladés no le debe absolutamente nada. Si India acoge sin filtros a Hasina, alimenta el resentimiento nacionalista antiindio en las calles de Daca; si la expulsa o le retira el apoyo absoluto, proyecta una imagen de debilidad ante sus vecinos regionales en plena pugna de influencia con Pekín.",
-        "pull_quote": "El fallido retorno de Sheikh Hasina deja en evidencia las costuras de la estrategia exterior india en su frontera oriental.",
-        "real_world_impact": "La tensión fronteriza y el rebrote de violencia en Bangladés amenazan con congelar temporalmente los acuerdos comerciales bilaterales y obligan a India a replantearse su política de asilo a exlíderes regionales.",
-        "smoke_detector": {
-          "sensational_headline": "¡Guerra inminente en la frontera entre India y Bangladés por el regreso de la dictadora!",
-          "reality_check": "No hay amenaza de conflicto militar bilateral. Se trata de una crisis de política interna bangladesí que colapsa temporalmente el comercio fronterizo y pone en un brete diplomático a Nueva Delhi."
-        },
+        "deep_analysis": "La política en el sur de Asia rara vez entiende de transiciones ordenadas, y el conato de regreso de la ex primera ministra Sheikh Hasina desde su refugio en India ha vuelto a demostrarlo con crudeza. El saldo trágico de 17 muertos y la extensión de la revuelta a través de numerosos distritos de un país de 170 millones de habitantes revelan que las brasas del descontento social siguen incandescentes. Para la economía regional, cada altercado en los pasos fronterizos de Bengala del Sur supone un freno inmediato en el flujo de mercancías y materias primas, golpeando las cadenas de suministro locales y recordando la extrema vulnerabilidad comercial de la zona.\n\nDesde la perspectiva de Nueva Delhi, la situación se ha convertido en un auténtico dolor de cabeza diplomático. Durante años, India apostó sin fisuras por Hasina como su principal garante de estabilidad y contención frente a veleidades islamistas o influencias de potencias terceras en su patio trasero. Sin embargo, en los últimos tiempos la diplomacia india había comenzado a abrir canales de diálogo con figuras emergentes de la oposición como Tarique Rahman y el Partido Nacionalista de Bangladesh (BNP). Permitir o facilitar indirectamente el retorno político de una figura tan polarizadora no hace sino enturbiar los puentes tendidos con los nuevos hombres fuertes de Daca.\n\nA nivel interno, Bangladesh se adentra en un peligroso ciclo de ajuste de cuentas y persecución a militantes de la Liga Awami, mientras el comercio fronterizo intenta recuperar la normalidad entre tensiones policiales. Los incentivos económicos exigen estabilidad para mantener abiertas las rutas comerciales terrestres, pero los incentivos políticos de los nuevos actores pasan por consolidar su poder mediante la exclusión de sus rivales históricos. La diplomacia india deberá hilar muy fino para no perder su influencia en un país clave para su seguridad nacional y su conectividad comercial.",
+        "pull_quote": "El fallido regreso de Sheikh Hasina pone a prueba los cálculos diplomáticos de Nueva Delhi en su relación con el nuevo arco de poder en Daca.",
+        "real_world_impact": "Las interrupciones en los pasos fronterizos del sur de Bengala afectan directamente al comercio bilateral de productos manufacturados y materias primas entre India y Bangladesh, ralentizando la actividad logística regional.",
+        "smoke_detector": null,
         "diplomacy_translator": null,
         "blindspot_label": null,
         "double_compass": {
           "political": {
             "left_count": 4,
-            "center_count": 1,
+            "center_count": 3,
             "right_count": 0
           },
           "geographic": {
-            "west_angle": "Los analistas occidentales observan el episodio como una prueba de fuego para la estabilidad democrática y la gestión de crisis de India en el sur asiático.",
-            "non_west_angle": "Los medios asiáticos e indios enfocan el dilema como un fallo en la arquitectura de seguridad y diplomacia regional frente al auge de nuevas fuerzas políticas en Daca.",
+            "west_angle": "Análisis occidental enfocado en la estabilidad democrática de la región, los derechos humanos y el riesgo de inestabilidad en un Estado densamente poblado.",
+            "non_west_angle": "Perspectiva asiática centrada en la seguridad nacional de India, el equilibrio de poder en el subcontinente y la preservación de las rutas comerciales transfronterizas.",
             "lenses_present": [
               "asia",
-              "middle_east",
               "west"
             ]
           },
           "perspectives": {
-            "left_angle": "Critica la falta de previsión diplomática y subraya el coste humanitario y político de la violencia desatada en los distritos bangladesíes.",
-            "center_angle": "Destaca el dilema estratégico al que se enfrenta Nueva Delhi para equilibrar sus intereses económicos y sus alianzas políticas en el subcontinente.",
-            "right_angle": "Sin cobertura específica desde este espectro para este conflicto regional."
+            "left_angle": "Pone el foco en las violaciones de derechos humanos, la represión de los manifestantes y la protección de los activistas políticos locales.",
+            "center_angle": "Examina el impacto macroeconómico del cierre temporal de aduanas y el dilema geopolítico que afronta el gobierno indio.",
+            "right_angle": "Sin cobertura específica en este espectro para este clúster."
           },
           "sources": [
             {
               "name": "Deutsche Welle Top Stories",
-              "url": "https://www.dw.com/en/hasina-s-failed-return-poses-a-dilemma-for-india/a-80312937?maca=en-rss-en-top-1022-rdf",
+              "url": "https://www.dw.com/en/what-did-hasina-achieve-by-trying-to-enter-bangladesh/a-80315739?maca=en-rss-en-top-1022-rdf",
               "political_bias": "center",
               "geo_lens": "west"
             },
             {
-              "name": "Al Jazeera English",
-              "url": "https://www.aljazeera.com/news/2026/12/29/what-did-sheikh-hasina-achieve-by-a-failed-attempt-to-return-to-bangladesh?traffic_source=rss",
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/news/asia/south-asia/article/3379713/deaths-rise-17-bangladesh-unrest-over-hasinas-failed-return",
+              "political_bias": "center",
+              "geo_lens": "asia"
+            },
+            {
+              "name": "The Hindu International",
+              "url": "https://www.thehindu.com/news/international/sheikh-hasina-condemns-killings-of-awami-league-activists-blames-bangladesh-security-forces/article71868965.ece",
               "political_bias": "left",
-              "geo_lens": "middle_east"
+              "geo_lens": "asia"
             },
             {
               "name": "The Hindu International",
               "url": "https://www.thehindu.com/news/national/the-petrapole-moment-and-what-it-means-for-india-bangladesh-relation/article71868462.ece",
               "political_bias": "left",
               "geo_lens": "asia"
+            },
+            {
+              "name": "Deutsche Welle Top Stories",
+              "url": "https://www.dw.com/en/hasina-s-failed-return-poses-a-dilemma-for-india/a-80312937?maca=en-rss-en-top-1022-rdf",
+              "political_bias": "center",
+              "geo_lens": "west"
             },
             {
               "name": "The Hindu International",
@@ -349,58 +393,60 @@
             },
             {
               "name": "The Hindu International",
-              "url": "https://www.thehindu.com/news/international/bangladesh-continues-to-witness-political-violence-after-sheikh-hasinas-failed-bid-to-return-home/article71867480.ece",
+              "url": "https://www.international/bangladesh-continues-to-witness-political-violence-after-sheikh-hasinas-failed-bid-to-return-home/article71867480.ece",
               "political_bias": "left",
               "geo_lens": "asia"
             }
           ]
         },
         "what_to_watch": [
-          "La evolución de las negociaciones comerciales en los puertos terrestres de la frontera de Bengala.",
-          "Los movimientos del Partido Nacionalista de Bangladés (BNP) frente a la presión de la Liga Awami.",
-          "La postura oficial que adoptará el Ministerio de Exteriores indio respecto al estatus de asilo de Hasina."
+          "La evolución de las tensiones en los pasos terrestres de Petrapole y otras aduanas de Bengala del Sur.",
+          "Los movimientos del Partido Nacionalista de Bangladesh (BNP) frente a la presión judicial sobre los restos de la Liga Awami."
         ],
         "glossary": [
           {
             "term": "Liga Awami",
-            "definition": "Partido político secular de centroderecha en Bangladés, liderado históricamente por la dinastía de Sheikh Mujibur Rahman."
+            "definition": "Partido político secular de centroderecha/centroizquierda en Bangladesh, liderado históricamente por Sheikh Hasina y derrocado tras las revueltas populares."
           },
           {
-            "term": "Pasos fronterizos terrestres",
-            "definition": "Infraestructuras logísticas críticas para el transporte de mercancías y materias primas entre India y Bangladés."
+            "term": "Pasos fronterizos terrestres (Land Ports)",
+            "definition": "Infraestructuras logísticas esenciales para el tránsito de mercancías y camiones entre India y Bangladesh."
           }
         ]
       },
       {
-        "id": "art-hezbollah-syria",
+        "id": "hezbollah_syrian_arsenals",
         "section": "portada",
-        "kicker": "Reconfiguración en el Levante",
+        "kicker": "Levante y Oriente Medio",
         "region": "Oriente Medio",
         "tags": [
-          "oriente_medio",
-          "hezbola",
-          "siria"
+          "energia_nuclear",
+          "oriente_medio"
         ],
         "is_radar_personal": false,
-        "estimated_read_min": 3,
+        "estimated_read_min": 4,
         "chapter_info": {
           "storyline_id": "c_hezbollah_syrian_weapons",
-          "chapter_number": 1,
+          "chapter_number": 2,
           "storyline_title": "Reconfiguración militar en el Levante y colapso post-Asad",
-          "recap_before": "Inicio del seguimiento sobre el aprovechamiento del caos sirio por parte de actores armados regionales."
+          "recap_before": "Investigaciones revelan que Hezbolá saqueó arsenales abandonados del régimen sirio para rearmarse. La milicia reclutó veteranos locales pese a la campaña de bombardeos de Israel."
         },
-        "headline": "El botín de Asad: cómo Hezbolá recicló el arsenal sirio pese a la presión israelí",
-        "subheadline": "Una exhaustiva investigación revela que la caída del régimen de Damasco sirvió de tabla de salvación para que la milicia chií repoblará sus arsenales con armamento pesado abandonado.",
-        "quick_summary": "A pesar de la intensa campaña de bombardeos israelíes, Hezbolá logró saquear los almacenes militares del depuesto régimen de Bashar al Asad en Siria. La milicia no solo se hizo con toneladas de armamento avanzado, sino que reclutó a veteranos soldados sirios para reestructurar sus filas.",
+        "headline": "El botín del post-Asad: cómo Hezbolá saqueó los arsenales sirios para rearmarse",
+        "subheadline": "Una exhaustiva investigación destapa que la milicia libanesa aprovechó el colapso del régimen de Damasco para hacerse con armamento pesado de la era Al-Asad e incorporar a veteranos sirios a sus filas, desafiando la campaña de bombardeos de Israel.",
+        "quick_summary": "Hezbolá logró reconstruir parte de su arsenal militar absorbiendo armas abandonadas por el ejército sirio tras la caída de Bashar al-Asad e incorporando combatientes locales, según revela una reciente investigación periodística.",
         "facts_only": [
-          "Una investigación publicada por The New York Times detalla el expolio de arsenales sirios por parte de Hezbolá.",
-          "La milicia chií aprovechó el colapso del régimen de Asad para reabastecerse militarmente.",
-          "El proceso de rearme incluyó la absorción y reclutamiento de antiguos efectivos del ejército regular sirio."
+          "Una investigación publicada por el New York Times detalló cómo Hezbolá explotó el colapso del régimen sirio para rearmarse.",
+          "La milicia libanesa logró hacerse con arsenales militares enteros que pertenecían al régimen de Al-Asad.",
+          "El grupo reclutó activamente a antiguos soldados y veteranos sirios para compensar sus bajas recientes.",
+          "Estas operaciones de rearme se llevaron a cabo de manera paralela y a pesar de la sostenida campaña de bombardeos israelíes en territorio sirio y libanés."
         ],
-        "deep_analysis": "En las guerras modernas, el colapso de un estado central no destruye las armas: simplemente cambia de manos al mejor postor. La estrepitosa caída del régimen de Bashar al Asad en Siria dejó tras de sí un gigantesco supermercado militar a cielo abierto, compuesto por arsenales soviéticos y rusos desatendidos. Según una detallada investigación periodística, Hezbolá no desaprovechó la oportunidad. Mientras Israel intensificaba sus bombardeos aéreos para destruir las capacidades de la organización libanesa, la milicia operaba con sigilo en el terreno sirio para saquear almacenes estratégicos, hacerse con misiles, munición pesada y equipos de comunicaciones, y reciclar todo ese material hacia sus bastiones en el valle de la Bekoa.\n\nEl movimiento demuestra la proverbial resiliencia logística de los actores no estatales en Oriente Medio cuando cuentan con redes de túneles y complicidades locales. Para Jerusalén, el hallazgo confirma que la campaña de desgaste aéreo, por muy quirúrgica y destructiva que sea, tiene límites operativos insalvables si en tierra queda un vacío de poder que los rivales logran explotar con rapidez quirúrgica. Además del hardware militar, el informe destapa un factor aún más preocupante para la seguridad israelí: el reclutamiento masivo de exsoldados del desmembrado ejército sirio, veteranos que aportan experiencia táctica y conocimiento directo del terreno sin necesidad de pasar por largos periodos de adiestramiento.\n\nDesde la óptica de los incentivos económicos y de poder, el caos sirio se convirtió en una bendición inesperada para Hezbolá justo cuando su infraestructura militar sufría un castigo histórico. La lección para los planificadores militares es implacable: destruir silos de misiles en un mapa digital sirve de poco si las redes logísticas subterráneas y los ejércitos en retirada pueden reciclar arsenales enteros antes de que el polvo de un régimen caiga al suelo.",
-        "pull_quote": "El colapso de Asad ofreció a Hezbolá una vía de escape logística para rearmarse y recrutar veteranos en plena ofensiva israelí.",
-        "real_world_impact": "El reciclaje de arsenales sirios obliga al Estado de Israel a replantearse sus protocolos de inteligencia terrestre en Siria, anticipando una mayor densidad de fuego en futuras confrontaciones en la frontera libanesa.",
-        "smoke_detector": null,
+        "deep_analysis": "En las guerras modernas, el vacío institucional es el mejor catalizador para el tráfico de armas y la supervivencia de las milicias. La caída del régimen de Bashar al-Asad en Siria no supuso la pacificación instantánea del Levante, sino la apertura de un gigantesco bazar clandestino de munición y pertrechos militares. Según investigaciones recientes, Hezbolá supo leer el caos mejor que nadie: mientras las estructuras del Estado sirio se desintegraban en cuestión de horas, unidades logísticas de la organización chií se adentraron en bases abandonadas para saquear arsenales enteros de la era soviética y material pesado acumulado durante décadas.\n\nA este botín material se sumó un recurso humano igualmente valioso: veteranos y exmilitares sirios con experiencia en combate convencional que, de la noche a la mañana, se vieron sin sueldo, sin bandera y con pocas opciones de subsistencia económica. La absorción de estos combatientes por parte de Hezbolá demuestra que, pese a los severos golpes infligidos por la campaña militar de Israel en los últimos meses, la capacidad de resiliencia y adaptación de la milicia sigue operando bajo una lógica de supervivencia implacable. No importa cuántos almacenes sean bombardeados desde el aire si el colapso territorial circundante te regala nuevos depósitos y mano de obra militar barata.\n\nPara Israel, este escenario confirma que la disuasión militar pura no basta para erradicar una red asimétrica profundamente enraizada en las fallas tectónicas de Oriente Medio. Quien controla el territorio en colapso controla los restos del naufragio. Mientras las potencias regionales discuten sobre la reconstrucción institucional de Siria, las milicias se financian y rearman con los restos del antiguo régimen, asegurando que la inestabilidad del Levante siga siendo un negocio altamente lucrativo para los señores de la guerra.",
+        "pull_quote": "La caída de Damasco dejó tras de sí un vacío de poder que Hezbolá capitalizó con rapidez para reponer su inventario militar.",
+        "real_world_impact": "El rearme clandestino de Hezbolá a través de los arsenales sirios prolonga la inestabilidad en el Levante y garantiza que el riesgo de conflagración regional siga latente para los mercados energéticos e inversores internacionales.",
+        "smoke_detector": {
+          "sensational_headline": "¡Hezbolá crea un superército indestructible en Siria con tecnología secreta!",
+          "reality_check": "La milicia simplemente ha saqueado bases abandonadas y reclutado a exsoldados sirios desesperados ante el colapso estatal, un movimiento lógico de supervivencia pero limitado por la presión militar israelí."
+        },
         "diplomacy_translator": null,
         "blindspot_label": null,
         "double_compass": {
@@ -410,16 +456,16 @@
             "right_count": 1
           },
           "geographic": {
-            "west_angle": "Los analistas occidentales subrayan la porosidad de las fronteras sirias y la capacidad de adaptación de las milicias proiraníes ante la presión militar convencional.",
-            "non_west_angle": "Los medios regionales enmarcan el fenómeno como una adaptación natural de los actores locales ante el vacío de soberanía provocado por la caída de Damasco.",
+            "west_angle": "Enfoque occidental e israelí centrado en las amenazas a la seguridad regional, el tráfico ilícito de armas y la persistencia de grupos armados no estatales.",
+            "non_west_angle": "Perspectiva de los actores del Eje de la Resistencia sobre la necesidad de rearmarse ante la presión militar exterior y asegurar zonas de influencia en el Levante.",
             "lenses_present": [
               "middle_east"
             ]
           },
           "perspectives": {
-            "left_angle": "Sin presencia destacada en este análisis específico sobre filtraciones de inteligencia militar.",
-            "center_angle": "Sin cobertura central explícita en esta fuente concreta de origen israelí.",
-            "right_angle": "Pone el acento en la amenaza existencial que supone para Israel la impunidad con la que Hezbolá absorbió el arsenal del régimen sirio."
+            "left_angle": "Sin cobertura específica en este espectro para esta fuente.",
+            "center_angle": "Sin cobertura específica en este espectro para esta fuente.",
+            "right_angle": "Enfatiza el peligro inminente del rearme de Hezbolá aprovechando el colapso sirio y la necesidad de mantener operaciones militares preventivas."
           },
           "sources": [
             {
@@ -431,53 +477,367 @@
           ]
         },
         "what_to_watch": [
-          "Nuevos informes de inteligencia sobre el traslado de material pesado desde Siria hacia el sur del Líbano.",
-          "La respuesta militar de Israel ante la reorganización de las células de Hezbolá en territorio sirio.",
-          "El grado de control que el nuevo gobierno de transición en Damasco logra ejercer sobre sus antiguas instalaciones militares."
+          "Los informes de inteligencia sobre la transferencia de armamento pesado sirio hacia el sur del Líbano.",
+          "La respuesta militar de Israel ante la reorganización de las milicias en la frontera norte."
         ],
         "glossary": [
           {
-            "term": "Actores no estatales",
-            "definition": "Organizaciones armadas o políticas que operan al margen de los gobiernos oficiales pero ejercen control territorial o militar."
+            "term": "Eje de la Resistencia",
+            "definition": "Alianza informal liderada por Irán que incluye a Hezbolá en Líbano, milicias chiíes en Irak y Siria, y a los hutíes en Yemen."
           },
           {
-            "term": "Arsenal abandonado",
-            "definition": "Depósitos de munición y armamento pesado que quedan sin custodia militar tras el colrepso de un gobierno o ejército regular."
+            "term": "Arsenal de la era Al-Asad",
+            "definition": "Depósitos de munición y vehículos militares acumulados por el ejército sirio durante décadas de cooperación militar con la URSS y Rusia."
           }
         ]
       },
       {
-        "id": "art-south-korea-hormuz",
+        "id": "spain_government_feijoo",
         "section": "portada",
-        "kicker": "Proyección naval asiática",
-        "region": "Extremo Oriente",
+        "kicker": "Política Nacional",
+        "region": "España",
         "tags": [
-          "asia",
-          "corea_del_sur",
-          "comercio_global"
+          "economia_europea",
+          "politica"
         ],
         "is_radar_personal": false,
-        "estimated_read_min": 3,
-        "chapter_info": {
-          "storyline_id": "c_south_korea_hormuz",
-          "chapter_number": 1,
-          "storyline_title": "Proyección militar y seguridad de rutas energéticas en Asia",
-          "recap_before": "Inicio del seguimiento sobre la participación de potencias asiáticas en la seguridad de los estrangulamientos marítimos de Oriente Medio."
-        },
-        "headline": "Seúl amplía su radio naval hacia Ormuz esquivando el peaje de Washington",
-        "subheadline": "El Parlamento surcoreano aprueba extender la misión de la unidad Cheonghae hacia aguas omaníes, cediendo a las demandas de Donald Trump sin comprometer tropas en combate directo.",
-        "quick_summary": "La Asamblea Nacional de Corea del Sur ha dado luz verde a la ampliación del radio de operaciones de su unidad naval cerca del estrecho de Ormuz. El movimiento busca apaciguar las críticas de la Casa Blanca sobre el reparto de cargas en la seguridad energética sin cruzar la línea roja de una intervención militar directa.",
+        "estimated_read_min": 4,
+        "chapter_info": null,
+        "headline": "Moncloa en la rampa de salida: el Rey designa a Feijóo con el apoyo de Vox",
+        "subheadline": "La presidenta del Congreso convoca el Pleno de investidura para los días 12 y 13 de enero después de que el líder del Partido Popular amarrase 186 votos, diez por encima de la mayoría absoluta gracias al respaldo de Vox y UPN.",
+        "quick_summary": "El rey Felipe VI encargó la investidura a Alberto Núñez Feijóo, quien cuenta con 186 votos asegurados tras pactar con Vox y UPN. El debate parlamentario se celebrará los próximos 12 y 13 de enero.",
         "facts_only": [
-          "El Parlamento de Corea del Sur aprobó con 215 votos a favor la extensión de la misión de la unidad naval Cheonghae.",
-          "La zona de operaciones se amplía hacia aguas al sur de Omán, en las proximidades del estrecho de Ormuz.",
-          "La decisión responde a las continuas presiones del presidente estadounidense Donald Trump para que Seúl contribuya económicamente o militarmente a las operaciones en Oriente Medio."
+          "El rey Felipe VI designó formalmente a Alberto Núñez Feijóo como candidato a la presidencia del Gobierno.",
+          "La presidenta del Congreso convocó el Pleno de investidura para los días 12 y 13 de enero de 2027.",
+          "El líder del Partido Popular cuenta con un bloque de 186 votos favorables, superando los 176 de la mayoría absoluta.",
+          "Los apoyos necesarios provienen de los diputados del PP, sumados a los de Vox y UPN."
         ],
-        "deep_analysis": "La factura de la seguridad global nunca se paga con buenas intenciones; se paga con barcos, combustible y dinero contante y sonante. Para Seúl, depender críticamente de los cargamentos de petróleo que cruzan el estrecho de Ormuz significa que las rabietas de Washington sobre el reparto de cargas no se pueden ignorar con un simple gesto de desdén diplomático. La aprobación en la Asamblea Nacional surcoreana —con una amplísima mayoría de 215 votos— para extender la misión de la unidad naval Cheonghae y desplazar su radio de operaciones hacia el sur de Omán es un ejercicio clásico de equilibrismo geopolítico: dar a Donald Trump justo lo suficiente para evitar represalias arancelarias o recortes en el paraguas nuclear, pero sin cruzar la línea roja de enviar tropas a misiones de combate en la campaña contra Irán.\n\nDesde el punto de vista económico, la ecuación es cristalina. Corea del Sur es una potencia exportadora hiperindustrializada que importa la inmensa mayoría de sus hidrocarburos a través de cuellos de botella marítimos controlados, en última instancia, por la arquitectura de seguridad estadounidense. Si Washington decide que costea en solitario la protección de las rutas petroleras del Golfo Pérsico, los aliados asiáticos se exponen tarde o temprano a peajes comerciales o aranceles punitivos que castigarían directamente a gigantes tecnológicos como Samsung o Hyundai. Ampliar la presencia de la unidad Cheonghae permite a Seúl agitar la bandera de la cooperación aliada sin asumir el coste político interno de ver a sus marineros inmiscuidos en operaciones ofensivas de dudosa popularidad doméstica.\n\nLa jugada ilustra la nueva realidad del comercio global: las potencias asiáticas dependientes de la energía importada están siendo forzadas por Washington a asumir una cuota de patrulla marítima que antes subcontrataban exclusivamente al Pentágono. El precio de mantener abierto el grifo del petróleo en Ormuz ya no es solo comercial, sino geopolítico y militar.",
-        "pull_quote": "Seúl amplía su presencia naval cerca de Ormuz para calmar las exigencias de Washington y proteger sus rutas energéticas sin entrar en combate directo.",
-        "real_world_impact": "La mayor presencia naval surcoreana en aguas de Omán refuerza la seguridad de los petroleros asiáticos, consolidando la tendencia de que los aliados de EE. UU. asuman tareas de patrulla en cuellos de botella globales.",
+        "deep_analysis": "La aritmética parlamentaria en España vuelve a dar un vuelco institucional de proporciones mayores. Tras la ronda de consultas en la Zarzuela, el rey Felipe VI ha encargado la formación de gobierno a Alberto Núñez Feijóo, habilitando un calendario de vértigo que sitúa el debate de investidura en el hemiciclo para los próximos 12 y 13 de enero. Con 186 escaños atados en su zurrón —diez por encima de la mítica mayoría absoluta de 176—, el líder conservador afronta el reto con una arquitectura de apoyos que incluye, de manera determinante, los votos de Vox y UPN.\n\nDesde un punto de vista económico y de incentivos políticos, alcanzar la Moncloa de la mano de la formación de Santiago Abascal tiene un coste reputacional y estratégico que la dirección del PP lleva meses intentando modular. Sin embargo, en el mundo real del poder institucional, los números mandan sobre los complejos argumentales. Los mercados y los inversores europeos observan con atención la transición en Madrid, ponderando cómo afectará este cambio de color político a la ejecución de los fondos europeos, la senda de consolidación fiscal exigida por Bruselas y las reformas estructurales pendientes en el mercado laboral y energético.\n\nPara el Partido Popular, el objetivo inmediato es superar el trámite de enero y transformar la mayoría numérica en una gobernabilidad estable que evite la parálisis legislativa. Para la oposición socialista y sus socios periféricos, el reto consistirá en desgastar desde el primer minuto una alianza conservadora marcada por la dependencia de la ultraderecha. El tablero político español arranca el año con las cartas bocarriba y un calendario parlamentario que promete no dar tregua desde el primer segundo.",
+        "pull_quote": "El líder del PP se presenta al debate de investidura con 186 apoyos, asegurando la mayoría absoluta gracias al concurso de Vox y UPN.",
+        "real_world_impact": "La llegada de un nuevo gobierno conservador a Moncloa anticipa posibles modificaciones en la política fiscal, la negociación de presupuestos con la Unión Europea y el ritmo de tramitación de leyes económicas clave.",
         "smoke_detector": null,
         "diplomacy_translator": null,
         "blindspot_label": null,
+        "double_compass": {
+          "political": {
+            "left_count": 1,
+            "center_count": 1,
+            "right_count": 0
+          },
+          "geographic": {
+            "west_angle": "Análisis enfocado en la estabilidad democrática del sur de Europa, el cumplimiento de las normas comunitarias y la salud institucional del Estado español.",
+            "non_west_angle": "Perspectiva general de los mercados internacionales sobre el riesgo político y la gobernabilidad en las principales economías del euro.",
+            "lenses_present": [
+              "economics",
+              "west"
+            ]
+          },
+          "perspectives": {
+            "left_angle": "Advierte sobre los riesgos de un gobierno sostenido por la extrema derecha y el impacto en los derechos sociales y autonómicos.",
+            "center_angle": "Analiza los plazos institucionales, la convocatoria del Pleno y la aritmética parlamentaria necesaria para alcanzar la mayoría absoluta.",
+            "right_angle": "Destaca la legitimidad de la alternativa conservadora y la necesidad de desbloquear la gobernabilidad del país tras los pactos alcanzados."
+          },
+          "sources": [
+            {
+              "name": "Cinco Días",
+              "url": "https://elpais.com/espana/2026-12-29/el-rey-encarga-la-investidura-a-alberto-nunez-feijoo.html",
+              "political_bias": "left",
+              "geo_lens": "economics"
+            },
+            {
+              "name": "Deutsche Welle Top Stories",
+              "url": "https://www.dw.com/en/spain-s-king-felipe-asks-conservative-leader-feijoo-to-form-government/a-80316036?maca=en-rss-en-top-1022-rdf",
+              "political_bias": "center",
+              "geo_lens": "west"
+            }
+          ]
+        },
+        "what_to_watch": [
+          "El desarrollo del debate de investidura en el Congreso los días 12 y 13 de enero de 2027.",
+          "La composición final del futuro Consejo de Ministros y los primeros decretos económicos del nuevo ejecutivo."
+        ],
+        "glossary": [
+          {
+            "term": "Mayoría absoluta",
+            "definition": "Número mínimo de votos favorables (176 escaños sobre 350 en el Congreso español) necesario para investir a un presidente en primera votación."
+          },
+          {
+            "term": "Ronda de consultas",
+            "definition": "Procedimiento constitucional en el que el Rey se reúne con los representantes de los grupos políticos con representación parlamentaria antes de proponer un candidato a la investidura."
+          }
+        ]
+      }
+    ],
+    "mercados": [
+      {
+        "id": "semiconductors_chokepoints_2026",
+        "section": "mercados",
+        "kicker": "Guerra tecnológica",
+        "region": "Asia",
+        "tags": [
+          "semiconductors",
+          "tecnología",
+          "IA",
+          "comercio global"
+        ],
+        "is_radar_personal": true,
+        "estimated_read_min": 4,
+        "chapter_info": {
+          "storyline_id": "semiconductor-chokepoints",
+          "chapter_number": 2,
+          "storyline_title": "Guerra tecnológica de semiconductores y nodos críticos",
+          "recap_before": "Washington y La Haya endurecen el escrutinio sobre mantenimiento EUV y nodos maduros mientras las grandes tecnológicas financian rutas propias de cables submarinos. Pekín acelera sustitución nacional con el Big Fund III y gana cuota en chips industriales."
+        },
+        "headline": "Nodos, multas y contrabando: la economía de guerra detrás de los chips de IA",
+        "subheadline": "Moore Threads desafía los vetos en Pekín con nuevos procesadores de entrenamiento, mientras Singapur imputa a una firma cloud por desviar servidores de Nvidia valorados en 162 millones de dólares.",
+        "quick_summary": "La geopolítica de los semiconductores vive un doble pulso: la resistencia industrial china impulsada por campeones locales y el negocio turbio del desvío de hardware a través de centros financieros como Singapur.",
+        "facts_only": [
+          "La empresa china Moore Threads ha presentado nuevos procesadores diseñados específicamente para el entrenamiento de modelos de inteligencia artificial.",
+          "La fiscalía de Singapur ha imputado a la firma cloud Megaspeed International por conspirar para transferir de forma ilegal 576 servidores con chips de Nvidia.",
+          "El valor de los servidores incautados o investigados en la trama de Singapur asciende aproximadamente a 162 millones de dólares.",
+          "Singapur aplica su legislación nacional contra el fraude comercial y las declaraciones falsas, operando como un fieltro estricto en las rutas logísticas asiáticas."
+        ],
+        "deep_analysis": "El tablero de los semiconductores globales ya no se rige por la clásica ventaja comparativa de Adam Smith, sino por la cruda ley del control geopolítico y la escasez artificial. Por un lado, Pekín alimenta con miles de millones su ecosistema interno para evitar el apagón tecnológico que dictan las sanciones de Washington. La irrupción de Moore Threads con nuevos chips orientados al entrenamiento de IA demuestra que el dinero y la necesidad industrial fuerzan una vía de escape local, aunque todavía existan dudas razonables sobre la madurez de sus nodos y sus tasas de rendimiento frente al hardware occidental. No se trata solo de orgullo patrio, sino de la supervivencia económica de un gigante que aspira a dominar la automatización industrial del próximo siglo.\n\nEn la otra orilla del estrecho de Malaca, la realidad del mercado negro nos recuerda que la prohibición absoluta es el mejor abono para los márgenes especulativos desorbitados. Cuando un activo tecnológico concentra tanta potencia de cálculo y es tan escaso, el incentivo para saltarse el embargo se multiplica exponencialmente. Aquí es donde entran en juego los intermediarios grises y los centros logísticos como Singapur. La imputación a Megaspeed International por desviar servidores provistos de chips Nvidia por valor de 162 millones de dólares destapa la fontanería del contrabando corporativo: sociedades pantalla, facturación cruzada y rutas logísticas triangulares que buscan burlar las restricciones estadounidenses utilizando jurisdicciones con leyes comerciales estrictas pero permeables al volumen de capital.\n\nAl final, esta dinámica genera una ineficiencia brutal en las cadenas de suministro globales. Las tecnológicas pagan un peaje invisible en forma de sobrecostes logísticos, auditorías de cumplimiento asfixiantes y seguros de riesgo disparados. Quien pone la pasta es el inversor final que financia la infraestructura de IA y quien paga el pato es el consumidor, que absorbe una inflación tecnológica soterrada. Mientras los gobiernos sigan intentando poner puertas al campo mediante vetos geográficos, el mercado encontrará siempre un atajo impulsado por el margen de beneficio de los contrabandistas de silicio.",
+        "pull_quote": "Cuando un activo tecnológico concentra tanta potencia de cálculo, el embargo comercial se convierte simplemente en un multiplicador de márgenes para el contrabando.",
+        "real_world_impact": "El encarecimiento artificial de la potencia de cálculo y los cuellos de botella en los chips de IA se traducen en servicios en la nube más caros para las empresas, menor velocidad en la adopción de automatización avanzada y un trasvase de costes que inevitablemente termina pagando el usuario final en sus suscripciones tecnológicas.",
+        "smoke_detector": null,
+        "diplomacy_translator": null,
+        "blindspot_label": null,
+        "double_compass": {
+          "political": {
+            "left_count": 0,
+            "center_count": 2,
+            "right_count": 0
+          },
+          "geographic": {
+            "west_angle": "Washington observa con lupa el papel de los centros financieros asiáticos como pasarelas de contrabando hacia el gigante asiático.",
+            "non_west_angle": "Pekín acelera la sustitución de importaciones y defiende su soberanía tecnológica frente a los bloqueos unilaterales.",
+            "lenses_present": [
+              "asia"
+            ]
+          },
+          "perspectives": {
+            "left_angle": "Enfoque crítico con el impacto de las sanciones en las cadenas de suministro globales y la desregulación de intermediarios.",
+            "center_angle": "Constatación objetiva de los avances tecnológicos locales en China y el rigor legal de los reguladores singapurenses.",
+            "right_angle": "Énfasis en la necesidad de endurecer el control de exportaciones para proteger la ventaja tecnológica occidental."
+          },
+          "sources": [
+            {
+              "name": "Nikkei Asia",
+              "url": "https://asia.nikkei.com/business/china-tech/china-s-moore-threads-unveil-new-chips-for-ai-model-training",
+              "political_bias": "center",
+              "geo_lens": "asia"
+            },
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/week-asia/politics/article/3379690/megaspeed-charges-spotlight-singapores-powers-powers-police-ai-chip-trade",
+              "political_bias": "center",
+              "geo_lens": "asia"
+            }
+          ]
+        },
+        "what_to_watch": [
+          "Nuevas rondas de inspecciones de aduanas en puertos francos asiáticos como Singapur y Hong Kong.",
+          "Evolución de los benchmarks de rendimiento en los nuevos chips de entrenamiento de Moore Threads frente a la serie H e I de Nvidia."
+        ],
+        "glossary": [
+          {
+            "term": "Nodo de fabricación",
+            "definition": "Medida que indica el tamaño de los transistores en un chip; a menor número nanométrico, mayor densidad, potencia y complejidad de producción."
+          },
+          {
+            "term": "Desvío de servidores",
+            "definition": "Práctica comercial ilícita consistente en adquirir hardware restringido mediante intermediarios para entregarlo en destinos vetados por sanciones internacionales."
+          }
+        ]
+      },
+      {
+        "id": "france_fiscal_debt_pimco",
+        "section": "mercados",
+        "kicker": "Deuda soberana europea",
+        "region": "Europa",
+        "tags": [
+          "economia_europea",
+          "Francia",
+          "bonos",
+          "Pimco"
+        ],
+        "is_radar_personal": true,
+        "estimated_read_min": 4,
+        "chapter_info": null,
+        "headline": "Francia se convierte en el epicentro del dolor de cabeza fiscal para la eurozona",
+        "subheadline": "La advertencia de Pimco sobre el deterioro de las cuentas galas y la inestabilidad de cara a 2027 ponen a prueba la prima de riesgo europea frente al Banco Central Europeo.",
+        "quick_summary": "El gigantismo estatal francés choca con la realidad de unos presupuestos desbocados y un calendario electoral que espanta a los grandes fondos de inversión.",
+        "facts_only": [
+          "La gestora de inversión Pimco ha señalado públicamente a Francia como el eslabón más débil del bloque europeo debido a su deterioro fiscal crónico.",
+          "Los analistas apuntan directamente a la inestabilidad política acumulada de cara a las citas electorales previstas para el año 2027.",
+          "La deuda soberana francesa sufre un castigo en el mercado secundario, ampliando su diferencial respecto al bono de referencia alemán (Bund).",
+          "El desvío presupuestario francés pone presión adicional sobre el Banco Central Europeo en su gestión de tipos de interés y estabilidad de periféricos."
+        ],
+        "deep_analysis": "La economía francesa lleva décadas operando bajo una premisa insostenible: gastar como una potencia social desatada mientras se financia en los mercados con la disciplina de un contribuyente modelo. Ahora, con la gestora Pimco alzando la voz de alarma, los inversores institucionales están empezando a poner el cascabel al gato galo. El problema no es solo un déficit público crónico que se niega a converger hacia el objetivo del 3% europeo, sino la parálisis legislativa y el coctel político que se avista en el horizonte de 2027. Cuando un gobierno carece de mayoría parlamentaria estable para aprobar reformas estructurales —como el ajuste de pensiones o recortes en el gasto corriente—, los mercados reaccionan aplicando el impuesto revolucionario del miedo en forma de una prima de riesgo más alta.\n\nDesde una perspectiva de incentivos económicos, el modelo francés es un imán para el conflicto distributivo. Los sindicatos y la ciudadanía defienden un Estado del bienestar hipertrofiado que consume más del 55% del PIB, mientras que las empresas soportan cargas fiscales que ahogan la competitividad frente a socios comunitarios y competidores globales. ¿Quién pone la pasta? Los compradores de deuda soberana, principalmente bancos y fondos de pensiones europeos que ahora exigen una mayor rentabilidad (tipo de interés) para asumir el riesgo de impago o reestructuración a largo plazo. Y quien paga el pato, al final del ciclo, es el contribuyente francés y el conjunto de la eurozona, que ve cómo la inestabilidad de la segunda mayor economía comunitaria contagia el coste de financiación de todo el bloque.\n\nLo fascinante de esta crisis es que París ya no puede camuflarse detrás de la fortaleza alemana. Con Berlín también lidiando con sus propios corsés constitucionales de endeudamiento y una economía estancada por la crisis energética, la locomotora europea chirría por ambos extremos. Si el Banco Central Europeo decide intervenir mediante compras de emergencia para calmar los diferenciales, se enfrenta al riesgo moral de premiar la laxitud fiscal; si no lo hace, corre el riesgo de ver cómo los bonos franceses se descuelgan definitivamente de la estabilidad germana, reabriendo viejos fantasmas de fragmentación financiera en el Mediterráneo y el continente.",
+        "pull_quote": "Francia gasta como un gigante social y pretende financiarse como un alumno disciplinado, una ecuación que los mercados acaban rompiendo.",
+        "real_world_impact": "El repunte de los costes de financiación de la deuda soberana francesa se traslada directamente al crédito bancario de familias y empresas en el país, encarece las hipotecas y reduce el margen fiscal del Estado para invertir en infraestructura o sanidad.",
+        "smoke_detector": {
+          "sensational_headline": "¡Colapso inminente de la eurozona! Francia arrastra a Europa a una quiebra histórica por su deuda insostenible",
+          "reality_check": "Francia padece un serio problema de desviación fiscal y prima de riesgo, pero cuenta con un mercado de deuda profundo, un tejido industrial diversificado y acceso garantizado a los mecanismos de liquidez del BCE, descartando un escenario de suspensión de pagos."
+        },
+        "diplomacy_translator": null,
+        "blindspot_label": null,
+        "double_compass": {
+          "political": {
+            "left_count": 1,
+            "center_count": 0,
+            "right_count": 0
+          },
+          "geographic": {
+            "west_angle": "Los analistas occidentales y agencias de calificación vigilan de cerca el cumplimiento de las reglas fiscales comunitarias por parte de París.",
+            "non_west_angle": "Fuera de Europa se observa con escepticismo la capacidad del bloque para mantener la disciplina monetaria con deudas nacionales desbocadas.",
+            "lenses_present": [
+              "economics"
+            ]
+          },
+          "perspectives": {
+            "left_angle": "Defensa del modelo social francés y crítica a las exigencias de recortes presupuestarios impuestas desde los mercados financieros.",
+            "center_angle": "Análisis prudente de la desviación fiscal y su reflejo matemático en los diferenciales de los bonos soberanos.",
+            "right_angle": "Énfasis en la necesidad urgente de recortar el gasto público, reducir impuestos corporativos y reformar el sector estatal."
+          },
+          "sources": [
+            {
+              "name": "Cinco Días",
+              "url": "https://cincodias.elpais.com/fondos-y-planes/2026-12-29/pimco-senala-a-francia-como-el-eslabon-debil-de-europa.html",
+              "political_bias": "left",
+              "geo_lens": "economics"
+            }
+          ]
+        },
+        "what_to_watch": [
+          "Evolución del diferencial (spread) entre el bono francés a 10 años y el Bund alemán en las próximas subastas del Tesoro.",
+          "Calendario legislativo y mociones de censura en la Asamblea Nacional francesa ante los futuros presupuestos."
+        ],
+        "glossary": [
+          {
+            "term": "Prima de riesgo",
+            "definition": "Ex Zahl o sobreprecio que un inversor exige por comprar la deuda soberana de un país considerado más arriesgado en comparación con el bono alemán de referencia."
+          },
+          {
+            "term": "Déficit fiscal",
+            "definition": "Situación en la que un Estado gasta anualmente más dinero del que ingresa vía impuestos, obligándole a emitir nueva deuda para cubrir la diferencia."
+          }
+        ]
+      },
+      {
+        "id": "omam_critical_communications_amper",
+        "section": "mercados",
+        "kicker": "Expansión industrial y defensa",
+        "region": "Oriente Medio",
+        "tags": [
+          "Omán",
+          "Amper",
+          "defensa",
+          "infraestructura",
+          "mercados"
+        ],
+        "is_radar_personal": false,
+        "estimated_read_min": 3,
+        "chapter_info": null,
+        "headline": "Omán dispara a Amper en Bolsa: el filón de las comunicaciones críticas en el Golfo",
+        "subheadline": "La adjudicación de contratos estratégicos en el sultanato impulsa un 23% el valor de la compañía española, reflejando el apetito por la infraestructura industrial y de defensa en Oriente Medio.",
+        "quick_summary": "La estrategia de compras y diversificación hacia contratos de alta seguridad en energía y defensa empieza a dar frutos contables para la cotizada española.",
+        "facts_only": [
+          "Amper ha ganado nuevos contratos de comunicaciones críticas en Omán a través de las compañías adquiridas recientemente.",
+          "La cotización bursátil de la firma española se ha disparado un 23% en el transcurso de una semana impulsada por esta adjudicación.",
+          "La capitalización bursátil de la compañía ha superado la cota simbólica de los 600 millones de euros.",
+          "La adjudicación consolida el giro de la empresa hacia sectores con alta barrera de entrada como la defensa y la energía."
+        ],
+        "deep_analysis": "Los mercados de valores premian la ejecución cuando las promesas corporativas se transforman en contratos firmados con administraciones solventes. El rally bursátil del 23% que ha experimentado Amper en apenas una semana no es fruto de la especulación minorista, sino de la validación de su estrategia de compras corporativas en el segmento de las comunicaciones críticas. Al integrar firmas especializadas y redirigir su cartera hacia los sectores de defensa y energía, la compañía ha conseguido penetrar en un mercado tan exigente como el de Omán, un sultanato que busca modernizar sus infraestructuras tecnológicas críticas en el marco de su diversificación económica post-petróleo.\n\nDesde la óptica económica, Oriente Medio se ha convertido en el dorado para las medianas empresas europeas de ingeniería y tecnología de doble uso (civil y militar). Países como Omán, Emiratos Árabes Unidos o Arabia Saudí disponen de una ingente cantidad de recursos soberanos que están canalizando hacia la ciberseguridad, las redes de comunicaciones seguras y la resiliencia industrial. En este tablero, ¿quién pone la pasta? Los fondos y gobiernos del Golfo, que buscan proveedores tecnológicos fiables fuera de los grandes gigantes de EE. UU. y China para evitar vetos políticos cruzados. ¿Quién se forra? Las corporaciones ágiles de tamaño medio como Amper, capaces de ofrecer soluciones llave en mano sin la pesadez burocrática de los gigantes aeronáuticos globales. ¿Y quién paga el pato? Los competidores locales que pierden las licitaciones ante un flujo de inversión extranjera altamente especializada.\n\nSuperar los 600 millones de capitalización bursátil dota a Amper de un músculo financiero indispensable para acudir a futuras licitaciones internacionales de mayor envergadura. En un contexto donde la seguridad de las redes submarinas, los centros de datos y las comunicaciones militares se han vuelto cuestiones de seguridad nacional en todo el planeta, pasar de ser un proveedor doméstico secundario a un contratista internacional en el Golfo cambia por completo la valoración de sus múltiplos de beneficio.",
+        "pull_quote": "Oriente Medio se ha convertido en el destino natural para las medianas empresas europeas que buscan escapar del estancamiento regulatorio interior mediante contratos de alta seguridad.",
+        "real_world_impact": "Para los inversores particulares y los fondos institucionales expuestos al valor, el salto bursátil consolida un cambio de tendencia en el sector industrial español, generando empleo cualificado en ingeniería de telecomunicaciones y sistemas de defensa.",
+        "smoke_detector": null,
+        "diplomacy_translator": null,
+        "blindspot_label": null,
+        "double_compass": {
+          "political": {
+            "left_count": 1,
+            "center_count": 0,
+            "right_count": 0
+          },
+          "geographic": {
+            "west_angle": "Las firmas europeas encuentran en los contratos del Golfo un balón de oxígeno financiero frente a la atonía de la inversión pública continental.",
+            "non_west_angle": "Los gobiernos de Oriente Medio diversifican sus alianzas tecnológicas contratando a proveedores europeos medianos para evitar dependencias exclusivas de Washington o Pekín.",
+            "lenses_present": [
+              "economics"
+            ]
+          },
+          "perspectives": {
+            "left_angle": "Análisis condicionado al impacto de la contratación exterior en la estabilidad laboral y la consolidación de la base industrial nacional.",
+            "center_angle": "Lectura puramente financiera del aumento de la capitalización y la diversificación de ingresos corporativos.",
+            "right_angle": "Valoración positiva de la expansión internacional y el acierto en la estrategia de fusiones y adquisiciones en sectores de alta rentabilidad."
+          },
+          "sources": [
+            {
+              "name": "Cinco Días",
+              "url": "https://cincodias.elpais.com/companias/2026-12-29/amper-gana-un-contrato-de-comunicaciones-criticas-en-oman-y-se-dispara-en-bolsa-un-23-en-una-semana.html",
+              "political_bias": "left",
+              "geo_lens": "economics"
+            }
+          ]
+        },
+        "what_to_watch": [
+          "Nuevas adjudicaciones de contratos de defensa y energía en la región del Golfo Pérsico.",
+          "Consolidación de los márgenes de beneficio en los próximos resultados trimestrales de la compañía."
+        ],
+        "glossary": [
+          {
+            "term": "Comunicaciones críticas",
+            "definition": "Sistemas de telecomunicación avanzados y ultra seguros destinados a cuerpos de seguridad, defensa, emergencias e infraestructuras estratégicas que no pueden permitir cortes ni interceptaciones."
+          },
+          {
+            "term": "Capitalización bursátil",
+            "definition": "Valor total de una empresa en el mercado de bolsa, calculado multiplicando el precio de su acción por el número total de acciones en circulación."
+          }
+        ]
+      }
+    ],
+    "radar_oculto": [
+      {
+        "id": "sk_hormuz_2026",
+        "section": "radar_oculto",
+        "kicker": "Proyección asiática",
+        "region": "Golfo Pérsico",
+        "tags": [
+          "rutas_maritimas",
+          "geopolitica",
+          "oriente_medio",
+          "corea_del_sur"
+        ],
+        "is_radar_personal": true,
+        "estimated_read_min": 3,
+        "chapter_info": {
+          "storyline_id": "c_south_korea_hormuz",
+          "chapter_number": 2,
+          "storyline_title": "Proyección militar y seguridad de rutas energéticas en Asia",
+          "recap_before": "El Parlamento surcoreano aprueba ampliar la misión de su unidad naval hacia el sur de Omán. Seúl cede a las presiones de Washington para proteger las rutas petroleras sin entrar en combate directo."
+        },
+        "headline": "El remero de Washington en Ormuz: Seúl amplía su misión naval sin entrar en combate",
+        "subheadline": "El Parlamento surcoreano da luz verde a extender la operación de la unidad Cheonghae para apaciguar las exigencias de la Casa Blanca mientras cuida sus importaciones petroleras.",
+        "quick_summary": "Seúl ha ampliado el radio de acción de su flota militar hacia el sur de Omán para calmar las exigencias de Washington sin cruzar la línea de fuego directo.",
+        "facts_only": [
+          "El Parlamento surcoreano aprobó por 215 votos a favor ampliar el radio de operaciones de la unidad naval Cheonghae.",
+          "La nueva zona de patrulla se sitúa en aguas al sur de Omán, en las inmediaciones del estrecho de Ormuz.",
+          "La decisión responde a meses de presión directa de la administración estadounidense para implicar a Seúl en el flanco de seguridad de Oriente Medio."
+        ],
+        "deep_analysis": "A nadie le amarga un dulce, pero a Corea del Sur le amarga depender energéticamente de un Golfo Pérsico convertido en polvorín. Con el visto bueno del Parlamento, la famosa unidad naval Cheonghae ha extendido su sombra operativa hacia el sur de Omán, bordeando el mismísimo estrecho de Ormuz. ¿El motivo real? Mantener contentos a los halcones de Washington, que llevan meses exigiendo que Seúl pague su cuota de seguridad global, sin que ello signifique meter a sus marineros en una guerra abierta que destruya su economía exportadora.\n\nPara Seúl, la ecuación financiera es implacable: la mayor parte del crudo que alimenta sus gigantescos complejos petroquímicos y sus barcos navega por estas aguas. No pueden permitirse ignorar los recados de la Casa Blanca sin arriesgar su alianza militar crítica, pero tampoco pueden enviar tropas al combate directo contra Irán por el coste político interno que acarrearía. Así pues, se inventan una solución de compromiso: presencia militar vistosa sobre el papel, barcos patrullando los límites y una diplomacia de puntillas para contentar al Tío Sam mientras aseguran el suministro energético a precio de mercado.\n\nLos medios occidentales suelen pasar por alto este movimiento táctico porque prefieren enfocar el tablero de Oriente Medio desde la perspectiva de los bombardeos directos y los titulares grandilocuentes. Se olvidan de que los engranajes de la seguridad global funcionan a base de estas ingeniosas contorsiones asiáticas. Al final, Seúl pone los barcos, Washington pone los galones y las refinerías coreanas siguen funcionando sin que ningún misil hiperecónico arruine el balance trimestral.",
+        "pull_quote": "Seúl cede a las presiones de Washington para proteger sus rutas petroleras sin arriesgarse a una guerra directa que paralice su economía.",
+        "real_world_impact": "Garantiza la estabilidad en el flujo de importaciones energéticas hacia el noreste asiático, mitigando el riesgo de sobresaltos en los costes logísticos de las grandes corporaciones coreanas.",
+        "smoke_detector": {
+          "sensational_headline": "¡Corea del Sur despliega su armada para una guerra inminente en Oriente Medio!",
+          "reality_check": "Es una ampliación burocrática y táctica de patrulla marítima para cumplir expedientes con Washington sin entrar en combate."
+        },
+        "diplomacy_translator": {
+          "official_quote": "Esta ampliación de la misión responde estrictamente a la protección de nuestros nacionales y a la seguridad del tráfico comercial en aguas internacionales.",
+          "plain_spanish": "Estados Unidos nos ha taladrado la cabeza tanto con esto que hemos mandado los barcos un poco más al oeste para que dejen de amenazarnos con aranceles."
+        },
+        "blindspot_label": "Punto Ciego Occidente",
         "double_compass": {
           "political": {
             "left_count": 0,
@@ -485,16 +845,16 @@
             "right_count": 0
           },
           "geographic": {
-            "west_angle": "Los analistas occidentales interpretan el movimiento como una victoria de la presión aliada de Trump para que Seúl pague su parte de la seguridad en Oriente Medio.",
-            "non_west_angle": "Los medios asiáticos recalcan que la ampliación operativa se limita estrictamente a labores de protección de barcos mercantes y no constituye un cheque en blanco para aventuras bélicas.",
+            "west_angle": "Washington valora el gesto de Seúl como un paso necesario en la contención regional.",
+            "non_west_angle": "En Asia se valora como una muestra de la delicada servidumbre estratégica frente a las exigencias de la superpotencia.",
             "lenses_present": [
               "asia"
             ]
           },
           "perspectives": {
-            "left_angle": "Sin cobertura específica desde este espectro para la votación parlamentaria surcoreana.",
-            "center_angle": "Enfatiza el pragmatismo de la votación parlamentaria y la necesidad de blindar el suministro energético nacional frente a las exigencias de la Casa Blanca.",
-            "right_angle": "Valora positivamente la alineación de Seúl con los intereses de seguridad occidental en las rutas críticas del Golfo."
+            "left_angle": "Insiste en que cualquier despliegue exterior pone en riesgo la paz regional y la seguridad de la península coreana.",
+            "center_angle": "Destaca el pragmatismo de equilibrar la alianza militar con EE. UU. y la seguridad energética nacional.",
+            "right_angle": "Reclama una mayor asunción de responsabilidades globales y un alineamiento automático con los socios occidentales."
           },
           "sources": [
             {
@@ -506,319 +866,122 @@
           ]
         },
         "what_to_watch": [
-          "El despliegue efectivo de los buques de la unidad Cheonghae en las nuevas coordenadas al sur de Omán.",
-          "Las reacciones desde Teherán ante la mayor presencia de activos navales surcoreanos cerca de la boca del Golfo Pérsico.",
-          "Posibles nuevas demandas de la administración Trump sobre contribuciones financieras adicionales a los aliados asiáticos."
+          "Nuevos movimientos de la unidad Cheonghae en el mar Arábigo.",
+          "Reacciones diplomáticas desde Teherán ante la cercanía de los buques surcoreanos.",
+          "Fluctuaciones en el precio de los fletamentos petroleros asiáticos."
         ],
         "glossary": [
           {
-            "term": "Estrecho de Ormuz",
-            "definition": "Paso marítimo estratégico entre el golfo de Omán y el golfo Pérsico, por donde transita una quinta parte del petróleo mundial."
-          },
-          {
-            "term": "Reparto de cargas",
-            "definition": "Exigencia de Washington a sus socios internacionales para que asuman una mayor responsabilidad financiera y militar en su propia defensa regional."
-          }
-        ]
-      }
-    ],
-    "mercados": [
-      {
-        "id": "art_treasuries_deficit_markets",
-        "section": "mercados",
-        "kicker": "DÉFICITS RÉCORD",
-        "region": "Estados Unidos / Global",
-        "tags": [
-          "bancos_centrales",
-          "deuda_publica",
-          "tipos_de_interes",
-          "inflacion"
-        ],
-        "is_radar_personal": true,
-        "estimated_read_min": 4,
-        "chapter_info": {
-          "storyline_id": "central-bank-divergence-2026",
-          "chapter_number": 2,
-          "storyline_title": "El desajuste de tipos entre Fed, BCE y Banco de Japón",
-          "recap_before": "La asincronía monetaria entre recortes cautos en Europa, cautela fiscal en EE. UU. y normalización gradual en Tokio vuelve a tensionar el carry trade en yenes y las subastas de deuda soberana."
-        },
-        "headline": "El vía crucis de los bonos soberanos: cuando los déficits se imponen al optimismo bursátil",
-        "subheadline": "Wall Street aguanta el tipo gracias a los chips y al ruido geopolítico en Cuba, pero el mercado de deuda manda avisos muy serios con el rendimiento a 10 años por encima del 5%.",
-        "quick_summary": "Las subastas de deuda estadounidense sufren una demanda debilitada ante un agujero fiscal crónico. Mientras la renta variable europea sobrevive impulsada por la fiebre tecnológica, los bonos globales sufren una sangría histórica.",
-        "facts_only": [
-          "El rendimiento del bono soberano estadounidense a 10 años se mantiene firmemente por encima del umbral del 5%.",
-          "Las pérdidas en los bonos municipales estadounidenses (muni bonds) marcan su peor diciembre desde 1981 por retirada masiva de efectivo.",
-          "Los ataques de Estados Unidos a Cuba apenas han alterado las cotizaciones bursátiles principales, relegando el riesgo geopolítico a un segundo plano."
-        ],
-        "deep_analysis": "El capitalismo financiero global vive un divorcio absoluto entre la fiesta de las tecnológicas en bolsa y la dura resaca de las cuentas públicas. Por un lado, las bolsas europeas y norteamericanas esquivan los zarpazos geopolíticos impulsadas por la inercia compradora de los semiconductores y la inteligencia artificial. Sin embargo, en la maquinaria de los bonos soberanos la música ha dejado de sonar. Los déficits gemelos y el endeudamiento galopante de Washington chocan contra una realidad inexorable: los inversores exigen más prima de riesgo para prestarle dinero a un Estado que gasta muy por encima de sus ingresos. Quién pone la pasta y quién se forra deja de ser una incógnita cuando los grandes compradores institucionales se repliegan y colapsan las subastas del Tesoro.\n\nEste cóctel explosivo de gasto público desbocado, presiones inflacionarias persistentes y tensiones geopolíticas puntuales —como las recientes acciones en el Caribe— provoca que los bonos vivan un vía crucis sin precedentes. Los mercados municipales estadounidenses sufren su peor diciembre en más de cuatro décadas mientras los inversores huyen despavoridos hacia la liquidez. La Reserva Federal se encuentra en una ratonera analítica: si recorta tipos demasiado deprisa para aliviar al Tesoro, desata otra vez la bestia de la inflación; si los mantiene altos, ahoga los pagos de una deuda impagable.\n\nEn este tablero, la renta variable sobrevive a base de dopaje tecnológico, pero los cimientos de la economía real crujen bajo el peso de los costes financieros. Los Estados ya no compiten solo entre ellos por atraer capitales, sino contra las valoraciones estratosféricas de las grandes corporaciones de IA que absorben la liquidez disponible. Cuando el dinero cuesta caro, los agujeros fiscales se pagan en forma de menor crecimiento futuro y apretón de cinturón para el ciudadano de a pie.",
-        "pull_quote": "Los inversores exigen más prima de riesgo para prestarle dinero a un Estado que gasta muy por encima de sus ingresos.",
-        "real_world_impact": "¿Y esto cómo se nota en el mundo real? Los tipos altos en la deuda soberana se traducen directamente en hipotecas más caras, préstamos bancarios inasequibles para las pymes y tarjetas de crédito con intereses leoninos. Al final, el pato de los déficits estatales lo pagan las familias con menor poder adquisitivo y los gobiernos locales que ven estrangulados sus presupuestos en servicios públicos.",
-        "smoke_detector": {
-          "sensational_headline": "¡Colapso total del sistema financiero global por la deuda de EE. UU.!",
-          "reality_check": "No hay un colapso sistémico mañana mismo, sino un ajuste gradual pero doloroso donde los costes de financiación suben y los gobiernos pagan intereses cada vez más obscenos por refinanciar su propia ruina."
-        },
-        "diplomacy_translator": null,
-        "blindspot_label": null,
-        "double_compass": {
-          "political": {
-            "left_count": 2,
-            "center_count": 1,
-            "right_count": 2
-          },
-          "geographic": {
-            "west_angle": "Preocupación occidental por la sostenibilidad fiscal de la superpotencia y el impacto en los costes de endeudamiento transatlántico.",
-            "non_west_angle": "Lectura desde el Sur Global sobre la pérdida de hegemonía y atractivo de los activos refugio tradicionales norteamericanos.",
-            "lenses_present": [
-              "economics"
-            ]
-          },
-          "perspectives": {
-            "left_angle": "Destacan la necesidad de contener las políticas fiscales expansivas sin estrangular los servicios públicos y critican el cortoplacismo especulativo.",
-            "center_angle": "Se centran en la lectura de los datos macroeconómicos puros y duros, advirtiendo de la asincronía entre la Reserva Federal y los mercados de deuda.",
-            "right_angle": "Apuntan a la urgencia de recortar drásticamente el gasto público improductivo y desregular para devolver la confianza a los inversores."
-          },
-          "sources": [
-            {
-              "name": "Cinco Días",
-              "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-29/la-bolsa-y-el-ibex-35.html",
-              "political_bias": "left",
-              "geo_lens": "economics"
-            },
-            {
-              "name": "MarketWatch",
-              "url": "https://www.marketwatch.com/story/how-weak-u-s-treasury-auctions-are-leading-global-bond-markets-lower-7288639a?mod=mw_rss_topstories",
-              "political_bias": "right",
-              "geo_lens": "economics"
-            },
-            {
-              "name": "MarketWatch",
-              "url": "https://www.marketwatch.com/story/wall-street-took-the-cuba-strikes-in-stride-what-would-it-take-for-a-market-shock-to-tip-the-u-s-into-recession-1e13546a?mod=mw_rss_topstories",
-              "political_bias": "right",
-              "geo_lens": "economics"
-            },
-            {
-              "name": "Bloomberg Markets",
-              "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQY0pBbkhqWC1rSmhUUDVyaDhjdlpuWjVnQkJ6TXZlVHZFYU1qN0o3MTEyb2RwemJnWjhaNlVCc3NsX2lrcFZuUTFna0xQZXFUOHRhNFdWR1M3ZFYxZVRWNEExd0pHMGx5S1hJWDRvalJOODZ1clB0WndMTm5JS2V3aXoyalhHeGJsaEJJWmd4MGJXc2NDRHpMZDdvYURCdmhuNURoeUg2MTJ0dnNRLV9QbjM0TQ?oc=5",
-              "political_bias": "center",
-              "geo_lens": "economics"
-            },
-            {
-              "name": "Cinco Días",
-              "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-29/por-que-el-ataque-de-trump-a-cuba-apenas-inquieta-a-los-mercados-financieros.html",
-              "political_bias": "left",
-              "geo_lens": "economics"
-            }
-          ]
-        },
-        "what_to_watch": [
-          "Las próximas subastas de bonos del Tesoro estadounidense a 10 y 30 años en busca de demanda real.",
-          "Los movimientos en los tipos de interés de los bancos centrales ante repuntes inflacionarios imprevistos.",
-          "La evolución de los mercados de materias primas energéticas como termómetro de presión sobre los costes."
-        ],
-        "glossary": [
-          {
-            "term": "Bono soberano",
-            "definition": "Título de deuda emitido por un Estado para financiarse. Los inversores los compran a cambio de un tipo de interés fijo."
-          },
-          {
-            "term": "Déficit fiscal",
-            "definition": "Situación en la que un gobierno gasta más dinero del que ingresa mediante impuestos en un periodo determinado."
+            "term": "Unidad Cheonghae",
+            "definition": "Destacamento naval de operaciones especiales de la Armada de la República de Corea encargado de misiones antipiratería y seguridad marítima en el extranjero."
           }
         ]
       },
       {
-        "id": "art_ai_datacenter_energy_spain",
-        "section": "mercados",
-        "kicker": "ENCRUCIJADA ELÉCTRICA",
-        "region": "España / Unión Europea",
-        "tags": [
-          "energia_nuclear",
-          "centros_de_datos",
-          "red_electrica",
-          "economia_europea"
-        ],
-        "is_radar_personal": true,
-        "estimated_read_min": 4,
-        "chapter_info": {
-          "storyline_id": "eu-grid-nuclear-pact",
-          "chapter_number": 2,
-          "storyline_title": "Rearme eléctrico europeo y regreso pragmático de la nuclear",
-          "recap_before": "La UE prioriza 14 interconexiones de alta tensión y seis países blindan extensiones nucleares con contratos por diferencia para reducir el coste eléctrico industrial frente a EE. UU. y Asia."
-        },
-        "headline": "La voracidad eléctrica de la inteligencia artificial choca contra la realidad política española",
-        "subheadline": "Red Eléctrica destapa un repunte del 50% en la demanda de los centros de datos, mientras los partidos discuten sobre cómo encajar este monstruo energético en una red yatensionada.",
-        "quick_summary": "El consumo eléctrico de la nueva industria tecnológica se dispara en España. El pulso político entre planes de recentralización y la revisión del marco normativo pone en jaque la viabilidad de un modelo energético bajo presión.",
-        "facts_only": [
-          "Red Eléctrica confirma que la demanda de electricidad vinculada a la inteligencia artificial ha crecido un 50% durante el último año.",
-          "El Partido Popular plantea derogar el actual decreto que regula la instalación de centros de datos en territorio nacional.",
-          "El nuevo Ejecutivo español baraja integrar la cartera de Energía dentro del Ministerio de Industria y trocear las competencias de la CNMC."
-        ],
-        "deep_analysis": "La inteligencia artificial no vive en una nube etérea, sino en naves industriales atiborradas de servidores que devoran megavatios como si no hubiera un mañana. En España, los datos de Red Eléctrica son diáfanos: la demanda de luz de esta industria se ha disparado un 50%, superando con creces a cualquier otro sector económico tradicional. Aquí es donde los incentivos chocan de bruces con la burocracia y la pelea partidista. Por un lado, las regiones y las grandes tecnológicas compiten por atraer estas inversiones millonarias que prometen empleo cualificado e impuestos; por otro, los partidos políticos debaten cambios regulatorios profundos, como la amenaza del PP de derogar el decreto de centros de datos o los planes gubernamentales de recentralizar competencias energéticas.\n\nEl gran problema económico de este fenómeno es quién paga las costosas inversiones en infraestructuras de red necesarias para abastecer a estos gigantes tecnológicos sin desestabilizar la factura de la luz del ciudadano común. Las empresas tecnológicas ponen la pasta para construir sus complejos, pero exigen conexiones de alta tensión inmediatas y energía barata y estable. Esto reabre un debate incómodo sobre la combinación energética: con el gas sometido a la volatilidad internacional y renovables que sufren intermitencias, el viejo tabú sobre la estabilidad de la energía nuclear y la ampliación de la capacidad mallada de transporte vuelve a la mesa de los despachos con urgencia máxima.\n\nLa partida se juega en el equilibrio entre no espantar la innovación tecnológica que marcará las próximas décadas y evitar que la factura eléctrica del tejido industrial y doméstico se convierta en un castigo insostenible. Si España no adapta su red con agilidad pragmática, los centros de datos buscarán localizaciones en países vecinos con marcos regulatorios más estables y previsibles.",
-        "pull_quote": "La demanda de luz de la inteligencia artificial se ha disparado un 50%, superando con creces a cualquier otro sector tradicional.",
-        "real_world_impact": "¿Y esto cómo se nota en el mundo real? En la factura de la luz que pagas a finales de mes y en la competitividad de las empresas españolas. Si la red eléctrica nacional debe soportar inversiones faraónicas para alimentar centros de datos privados sin una planificación fiscal y tarifaria justa, el coste diferencial recaerá inevitablemente sobre los consumidores domésticos y las pymes.",
-        "smoke_detector": null,
-        "diplomacy_translator": null,
-        "blindspot_label": null,
-        "double_compass": {
-          "political": {
-            "left_count": 2,
-            "center_count": 1,
-            "right_count": 0
-          },
-          "geographic": {
-            "west_angle": "Enfoque europeo sobre la necesidad de blindar la soberanía energética industrial frente a la dependencia tecnológica exterior.",
-            "non_west_angle": "Perspectiva global de cómo los centros de datos globales buscan jurisdicciones con costes operativos y energéticos más bajos.",
-            "lenses_present": [
-              "economics",
-              "global_south"
-            ]
-          },
-          "perspectives": {
-            "left_angle": "Defienden una mayor intervención pública, la planificación centralizada y la protección de los suministros básicos frente a la voracidad privada.",
-            "center_angle": "Analizan con escepticismo la capacidad técnica de las redes actuales para absorber este crecimiento exponencial sin peajes adicionales.",
-            "right_angle": "Proponen eliminar trabas burocráticas, desregular y derogar decretos restrictivos para facilitar la llegada masiva de inversión tecnológica."
-          },
-          "sources": [
-            {
-              "name": "Cinco Días",
-              "url": "https://cincodias.elpais.com/companias/2026-12-29/el-sector-energetico-en-la-encrucijada-politica.html",
-              "political_bias": "left",
-              "geo_lens": "economics"
-            },
-            {
-              "name": "El País",
-              "url": "https://elpais.com/economia/2026-12-29/el-consumo-de-luz-para-ia-se-dispara-mientras-el-pp-plantea-derogar-el-decreto-de-centros-de-datos.html",
-              "political_bias": "left",
-              "geo_lens": "economics"
-            },
-            {
-              "name": "Africanews",
-              "url": "http://www.africanews.com/2026/12/29/greek-capital-glows-as-thousands-release-lanterns-into-the-sky/",
-              "political_bias": "center",
-              "geo_lens": "global_south"
-            }
-          ]
-        },
-        "what_to_watch": [
-          "Las negociaciones parlamentarias sobre el futuro decreto de centros de datos y el papel de la CNMC.",
-          "Los planes de inversión de Red Eléctrica para reforzar las interconexiones de alta tensión.",
-          "La evolución de los precios mayoristas de la electricidad ante la presión estacional y tecnológica."
-        ],
-        "glossary": [
-          {
-            "term": "Centro de datos",
-            "definition": "Instalación física que alberga grandes cantidades de servidores informáticos y sistemas de almacenamiento de datos."
-          },
-          {
-            "term": "Red Eléctrica",
-            "definition": "Empresa encargada del transporte de energía eléctrica en alta tensión y de la operación del sistema eléctrico."
-          }
-        ]
-      },
-      {
-        "id": "art_singapore_ai_chip_smuggling",
-        "section": "mercados",
-        "kicker": "CONTRABANDO TECNOLÓGICO",
-        "region": "Singapur / Asia-Pacífico",
-        "tags": [
-          "semiconductores",
-          "comercio_global",
-          "inteligencia_artificial",
-          "rutas_maritimas"
-        ],
-        "is_radar_personal": true,
-        "estimated_read_min": 4,
-        "chapter_info": {
-          "storyline_id": "semiconductor-chokepoints",
-          "chapter_number": 2,
-          "storyline_title": "Guerra tecnológica de semiconductores y nodos críticos",
-          "recap_before": "Washington y La Haya endurecen el escrutinio sobre mantenimiento EUV y nodos maduros mientras las grandes tecnológicas financian rutas propias de cables submarinos. Pekín acelera sustitución nacional con el Big Fund III y gana cuota en chips industriales."
-        },
-        "headline": "El peaje de Singapur: chips de Nvidia, servidores por 162 millones y la frágil neutralidad tecnológica",
-        "subheadline": "La imputación de una firma local por transferir ilegalmente hardware avanzado expone las costuras de los centros logísticos asiáticos en plena guerra fría de chips.",
-        "quick_summary": "La detención y cargos contra una empresa de computación en Singapur por mover servidores con chips avanzados de Nvidia valorados en 162 millones de dólares demuestra que los controles de exportación occidentales tienen grietas colosales.",
-        "facts_only": [
-          "La firma singapurense Megaspeed International ha sido formalmente acusada de conspirar para transferir de forma ilegal 576 servidores con chips de Nvidia.",
-          "El lote incautado o investigado alcanza un valor aproximado en el mercado de 162 millones de dólares estadounidenses.",
-          "Especialistas legales señalan que Singapur cuenta con amplios poderes para castigar el fraude comercial, a pesar de no aplicar de forma idéntica las restricciones de exportación dictadas por Washington."
-        ],
-        "deep_analysis": "En el tablero de los semiconductores, Singapur siempre ha jugado el papel de suizo asiático: un nodo logístico impecable, libre de fricciones fiscales y abierto a todo el mundo. Sin embargo, la geopolítica moderna no permite neutralidades cómodas cuando lo que se negocia son los cerebros de silicio que decidirán la supremacía militar y económica de las próximas décadas. El caso de la firma local Megaspeed International, imputada por desviar de manera clandestina casi seiscientos servidores equipados con chips punteros de Nvidia valorados en 162 millones de dólares, pone negro sobre blanco las costuras del contrabando tecnológico global. Quién pone la pasta ya no importa tanto como quién logra saltarse los embargos para entregar la mercancía prohibida al mejor postor.\n\nLas restricciones comerciales impuestas por Estados Unidos a la exportación de tecnología de inteligencia artificial hacia potencias rivales generan un incentivo económico gigantesco para los intermediarios. Cuanto más difícil es conseguir un chip avanzado de Nvidia, mayor es el margen de beneficio para el contrabandista de guante blanco que opera desde puertos francos y centros financieros del sudeste asiático. Singapur dispone de una robusta legislación interna para perseguir el fraude mercantil y la falsificación documental, pero sus tribunales y reguladores caminan por la cuerda floja: si se pliegan en exceso a los vetos extraterritoriales de la Casa Blanca, pierden su estatus de hub independiente; si hacen la vista gorda, se exponen a represalias financieras directas de Washington.\n\nEsta tensión convierte a los pequeños enclaves comerciales en el eslabón más débil de las cadenas de suministro globales. Las grandes tecnológicas occidentales dependen de cadenas de montaje asiáticas hiperconectadas donde el control absoluto de cada oblea de silicio es una quimera. Al final, las leyes de la oferta y la demanda burlan cualquier decreto gubernamental cuando hay capitales millonarios dispuestos a pagar el peaje del contrabando tecnológico.",
-        "pull_quote": "Cuanto más difícil es conseguir un chip avanzado de Nvidia, mayor es el margen de beneficio para el contrabandista de guante blanco.",
-        "real_world_impact": "¿Y esto cómo se nota en el mundo real? En el encarecimiento de los dispositivos electrónicos, los retrasos en el despliegue de infraestructuras cloud y nubes corporativas, y en la consolidación de mercados negros de componentes críticos que terminan inflando el coste final que pagan las empresas occidentales por digitalizarse.",
-        "smoke_detector": null,
-        "diplomacy_translator": null,
-        "blindspot_label": null,
-        "double_compass": {
-          "political": {
-            "left_count": 0,
-            "center_count": 1,
-            "right_count": 0
-          },
-          "geographic": {
-            "west_angle": "Preocupación occidental ante las vías de agua y evasión de sanciones en los controles de exportación de tecnología crítica.",
-            "non_west_angle": "Defensa de la soberanía comercial de las economías del Sudeste Asiático frente a las imposiciones regulatorias extraterritoriales de Washington.",
-            "lenses_present": [
-              "asia"
-            ]
-          },
-          "perspectives": {
-            "left_angle": "Critican la ineficacia de las sanciones unilaterales y exigen mayor transparencia en las cadenas logísticas internacionales de alta tecnología.",
-            "center_angle": "Subrayan el dilema jurídico de Singapur entre mantener su reputación de centro financiero neutral y cumplir con los estándares de seguridad global.",
-            "right_angle": "Reclaman endurecer drásticamente los castigos a los intermediarios y cerrar el grifo comercial a cualquier jurisdicción sospechosa de reexportación."
-          },
-          "sources": [
-            {
-              "name": "South China Morning Post",
-              "url": "https://www.scmp.com/week-asia/politics/article/3379690/megaspeed-charges-spotlight-singapores-powers-police-ai-chip-trade",
-              "political_bias": "center",
-              "geo_lens": "asia"
-            }
-          ]
-        },
-        "what_to_watch": [
-          "El desarrollo del proceso judicial contra Megaspeed International en los tribunales de Singapur.",
-          "Nuevas medidas de supervisión y trazabilidad que Washington exija a los puertos y centros logísticos del Sudeste Asiático.",
-          "La capacidad de los fabricantes de chips para rastrear el destino final de sus servidores mediante geolocalización de hardware."
-        ],
-        "glossary": [
-          {
-            "term": "Chip avanzado de IA",
-            "definition": "Procesador de altísimo rendimiento diseñado específicamente para entrenar modelos complejos de inteligencia artificial y aprendizaje profundo."
-          },
-          {
-            "term": "Controles de exportación",
-            "definition": "Restricciones legales impuestas por un gobierno para impedir la venta de tecnología sensible a determinados países o entidades extranjeras."
-          }
-        ]
-      }
-    ],
-    "radar_oculto": [
-      {
-        "id": "niger_arabs_exodus_2026",
+        "id": "mongolia_buddhism_2026",
         "section": "radar_oculto",
-        "kicker": "Sahel convulso",
-        "region": "África Occidental",
+        "kicker": "Frente dinástico en Asia Central",
+        "region": "Mongolia",
         "tags": [
-          "Níger",
-          "Sahel",
-          "Derechos Humanos",
-          "Geopolítica"
+          "geopolitica",
+          "asia_central",
+          "china",
+          "buhdismo"
         ],
         "is_radar_personal": false,
         "estimated_read_min": 3,
         "chapter_info": null,
-        "headline": "El éxodo silencioso en Níger: miles de árabes huyen ante el ultimátum y la purga étnica",
-        "subheadline": "La junta militar nigerina acelera una represión sistemática contra la minoría Mahamid, provocando un desplazamiento masivo y riesgo inminente de apatridia sin que los grandes focos mediáticos occidentales aparten la mirada de las costas caribeñas.",
-        "quick_summary": "Decenas de miles de ciudadanos de la etnia árabe Mahamid huyen de Níger antes de que expire un ultimátum de la junta militar, enfrentándose a una violenta campaña de persecución que afecta incluso a familias nacidas en el país.",
+        "headline": "El niño de 11 años en el trono espiritual de Mongolia que saca de quicio a Pekín",
+        "subheadline": "La entronización de A. Altannar, un menor nacido en Estados Unidos y reconocido por el Dalai Lama, abre un peligroso cisma geopolítico en la frontera china.",
+        "quick_summary": "Un menor criado en Occidente ha asumido la máxima dignidad budista en Ulán Bator, desatando las alarmas en el aparato de seguridad chino.",
         "facts_only": [
-          "Decenas de miles de árabes han abandonado Níger antes de que finalice el año.",
-          "La junta militar ha lanzado una purga y represión directa contra la minoría Mahamid.",
-          "El éxodo afecta de pleno a ciudadanos con arraigo histórico y nacidos en territorio nigerino."
+          "El menor identificado públicamente como A. Altannar nació en Estados Unidos.",
+          "Ha sido formalmente reconocido por el Dalai Lama como la décima reencarnación de la tercera figura budista más importante.",
+          "La ceremonia se ha celebrado en Mongolia, país clave intercalado entre Rusia y China."
         ],
-        "deep_analysis": "Mientras los telediarios occidentales mastican hasta el hastío la crónica rosa y los boletines de fin de año desde playas tropicales, en el Sahel se cocina una tragedia humanitaria de manual. La junta militar que controla Níger ha puesto en marcha una maquinaria de persecución implacable contra la minoría étnica Mahamid. El resultado es un éxodo silencioso de decenas de miles de personas que abandonan sus hogares a la carrera, aterrorizadas por un ultimátum que deja claro que no hay espacio para ellos bajo el nuevo régimen castrense. Lo escandaloso del asunto no es solo la violencia física, sino la desfachatez jurídica con la que se despoja de derechos a ciudadanos que llevan generaciones enterrando a sus muertos en suelo nigerino, abocándoles a una inminente apatridia en una región que ya acumula demasiados polvorines sin mecha corta.\n\nDesde una perspectiva de incentivos y supervivencia política, los golpes militares en el Sahel necesitan chivos expiatorios para consolidar el relato interno de soberanía patriótica. Cuando la economía no da para alegrías y las sanciones internacionales aprietan el cuello fiscal del Estado, señalar a una minoría concreta permite a los jerarcas uniformados desviar la atención y aglutinar apoyos entre la mayoría demográfica. Aquí no hay petróleo cotizando en bolsa ni grandes rutas de gasoductos europeos que muevan los despachos de Bruselas, por lo que el sufrimiento de los Mahamid no paga el peaje de la atención mediática global.\n\nEl drama adquiere tintes dantescos cuando comprobamos que muchos de los expulsados o huidos son tan nigerinos como la arena del desierto, pero la arbitrariedad del decreto los convierte de la noche a la mañana en parias internacionales. Sin papeles, sin propiedades y sin pasaporte, este río humano golpea las fronteras de países vecinos igual de frágiles, sembrando las bases de futuras crisis de seguridad que Occidente solo empezará a lamentar cuando los flujos migratorios golpeen sus propias vallas. Cero épica y cien por cien miseria humana gestionada con pulso de cirujano autoritario.",
-        "pull_quote": "La arbitrariedad del decreto convierte de la noche a la mañana en parias internacionales a ciudadanos que llevan generaciones enterrando a sus muertos en suelo nigerino.",
-        "real_world_impact": "El colapso humanitario en las fronteras del Sahel y la creación masiva de apátridas destabilizan aún más una región clave para el control migratorio y la seguridad global de África.",
-        "smoke_detector": null,
+        "deep_analysis": "La teología y la geopolítica se dan la mano en los lugares más insospechados, y pocas cosas ponen más nerviosos a los censores del Partido Comunista Chino que un niño con certificado de reencarnación budista y pasaporte occidental. La reciente entronización en Ulán Bator de A. Altannar —un menor de once años nacido en Estados Unidos y avalado directamente por el Dalai Lama— ha convertido a Mongolia en el epicentro de un pulso milenario donde los mantras tibetanos pesan tanto como los misiles balísticos. Para Pekín, cualquier líder espiritual reconocido fuera de su órbita y control directo es, por definición, un caballo de Troya separatista.\n\nLa lógica económica y de seguridad de este sainete espiritual es transparente: China lleva décadas intentando domesticar la sucesión de las altas jerarquías budistas para asegurarse de que el próximo Dalai Lama o cualquier otra figura relevante hable el idioma que ellos dictan desde Zhongnanhai. Que el nuevo jerarca mongol venga de EE. UU. rompe por completo ese monopolio y otorga a Washington y a sus aliados una palanca de influencia cultural blanda en el patio trasero de las potencias euroasiáticas. Mongolia, atrapada geográficamente entre dos gigantes autocráticos, juega sus cartas con habilidad diplomática, usando el budismo como escudo identitario frente a las presiones de asimilación del gigante vecino.\n\nLos medios occidentales apenas prestan atención a estos cismas dinásticos porque los consideran reliquias de museo sin impacto en los mercados de futuros. Sin embargo, en el tablero asiático, las batallas por la legitimidad espiritual son herramientas de control territorial muy reales. Quien controle la jerarquía budista en Mongolia y el Tíbet controla la narrativa de estabilidad en las fronteras interiores de China. Y Pekín, que no tolera disidencia alguna en sus periferias, ya está recalculando su estrategia de presión comercial y diplomática sobre Ulán Bator.",
+        "pull_quote": "Un menor nacido en EE. UU. y bendecido por el Dalai Lama asume el trono budista de Mongolia, encendiendo las alarmas en Pekín.",
+        "real_world_impact": "Incrementa la tensión diplomática soterrada entre China y Mongolia, con potenciales represalias comerciales sobre las exportaciones mineras mongolas.",
+        "smoke_detector": {
+          "sensational_headline": "¡Guerra religiosa total entre Estados Unidos y China por el alma de un niño budista!",
+          "reality_check": "Es una maniobra de influencia geopolítica tradicional mediante el reconocimiento de dignatarios religiosos que Pekín interpreta como una amenaza a su soberanía."
+        },
+        "diplomacy_translator": null,
+        "blindspot_label": "Punto Ciego Occidente",
+        "double_compass": {
+          "political": {
+            "left_count": 0,
+            "center_count": 1,
+            "right_count": 1
+          },
+          "geographic": {
+            "west_angle": "La prensa occidental observa el fenómeno como una curiosidad exótica con ligeras implicaciones democráticas.",
+            "non_west_angle": "Desde Pekín se percibe como una injerencia extranjera intolerable que busca socavar la estabilidad de las minorías fronterizas.",
+            "lenses_present": [
+              "west"
+            ]
+          },
+          "perspectives": {
+            "left_angle": "Pone el foco en el respeto a las tradiciones culturales y la libertad de culto frente a las injerencias estatales.",
+            "center_angle": "Analiza el equilibrio diplomático de Mongolia entre sus vecinos autoritarios y su apertura a Occidente.",
+            "right_angle": "Subraya el desafío estratégico que supone para China perder el control sobre las redes espirituales de Asia Central."
+          },
+          "sources": [
+            {
+              "name": "El Mundo Internacional",
+              "url": "https://www.elmundo.es/internacional/2026/12/29/6b33d946e85ececb4b8b4573.html",
+              "political_bias": "right",
+              "geo_lens": "west"
+            },
+            {
+              "name": "Deutsche Welle Top Stories",
+              "url": "https://www.dw.com/en/an-11-year-old-takes-mongolia-s-highest-buddhist-throne/a-80314543?maca=en-rss-en-top-1022-rdf",
+              "political_bias": "center",
+              "geo_lens": "west"
+            }
+          ]
+        },
+        "what_to_watch": [
+          "Reacciones oficiales del Ministerio de Exteriores chino ante la presencia del nuevo líder espiritual.",
+          "Movimientos comerciales de Pekín respecto al carbón y minerales procedentes de Mongolia.",
+          "Posibles declaraciones del Dalai Lama sobre la seguridad del menor."
+        ],
+        "glossary": [
+          {
+            "term": "Dalai Lama",
+            "definition": "Máxima autoridad espiritual de la escuela Gelug del budismo tibetano y figura clave en el reconocimiento de reencarnaciones."
+          }
+        ]
+      },
+      {
+        "id": "niger_arabs_displacement_2026",
+        "section": "radar_oculto",
+        "kicker": "Drama en el Sahel",
+        "region": "Níger",
+        "tags": [
+          "crisis_humanitaria",
+          "africa",
+          "sahel",
+          "refugiados"
+        ],
+        "is_radar_personal": false,
+        "estimated_read_min": 3,
+        "chapter_info": null,
+        "headline": "Éxodo silencioso en el Sahel: decenas de miles de árabes huyen de Níger ante el ultimátum",
+        "subheadline": "La purga impulsada por la junta militar contra la minoría Mahamid desencadena una crisis humanitaria masiva y riesgo de apatridia en el corazón de África.",
+        "quick_summary": "Una campaña de represión contra la comunidad árabe Mahamid en Níger está provocando la huida desesperada de decenas de miles de personas hacia países vecinos.",
+        "facts_only": [
+          "Decenas de miles de árabes han abandonado Níger antes de cumplirse el ultimátum de fin de año.",
+          "La campaña represiva está dirigida de manera específica contra la minoría étnica Mahamid.",
+          "Entre los afectados se encuentran ciudadanos nacidos y criados en territorio nigerino que ahora afrontan el riesgo de apatridia."
+        ],
+        "deep_analysis": "Mientras los informativos occidentales dedican horas interminables a las disputas geopolíticas de despacho y a las ocurrencias diplomáticas en Washington, el Sahel continúa desangrándose en el más absoluto silencio mediático. En Níger, la junta militar en el poder ha decidido consolidar su narrativa de seguridad interna a golpe de purga étnica, lanzando una ofensiva implacable contra la minoría árabe Mahamid. El resultado es un éxodo bíblico: decenas de miles de personas, incluyendo a individuos que llevan generaciones arraigadas en el país, cruzan las fronteras a la desesperada para escapar de la violencia y de un ultimátum que los condena a la expulsión o a la apatridia.\n\nDesde una perspectiva de incentivos políticos, las juntas militares surgidas de los golpes de Estado en el Sahel necesitan chivos expiatorios para desviar la atención del colapso económico, el fracaso en la lucha contra el yihadismo y la asfixia de las sanciones internacionales. Apuntar contra minorías específicas permite a los regímenes militarizados cohesionar a sus bases más radicales mediante el chovinismo identitario, mientras confiscan bienes y propiedades que pasan a engrosar las arcas de las nuevas élites castrenses. A nadie en los palacios de Niamey le importan los derechos humanos cuando la supervivencia política del dictador de turno depende de encontrar culpables externos o internos.\n\nEste drama humanitario gigante queda sepultado en los puntos ciegos de la prensa occidental porque no encaja en las narrativas comerciales de la gran audiencia ni amenaza directamente los mercados bursátiles de Wall Street o Fráncfort. Sin embargo, la desestabilización demográfica de Níger y el colapso de sus fronteras interiores alimentan nuevas rutas de refugiados que, tarde o temprano, volverán a sacudir las costas del Mediterráneo. La tragedia saheliana demuestra una vez más que la falta de cobertura informativa en origen nunca frena las consecuencias en destino.",
+        "pull_quote": "Decenas de miles de árabes huyen de Níger ante una campaña de represión que los aboca al éxodo masivo y al riesgo de apatridia.",
+        "real_world_impact": "Agrava la crisis migratoria regional en el África subsahariana y desestabiliza los frágiles equilibrios demográficos de los países fronterizos del Sahel.",
+        "smoke_detector": {
+          "sensational_headline": "¡Limpieza étnica total arrasa el norte de África ante la pasividad mundial!",
+          "reality_check": "Es una violenta campaña de persecución y expulsión de una minoría por parte de la junta militar nigerina para consolidar su poder interno."
+        },
         "diplomacy_translator": null,
         "blindspot_label": "Punto Ciego Occidente",
         "double_compass": {
@@ -828,16 +991,16 @@
             "right_count": 0
           },
           "geographic": {
-            "west_angle": "Ausencia total de cobertura en los grandes rotativos de EE. UU. y Europa.",
-            "non_west_angle": "Foco puesto en la crisis humanitaria local por agencias panafricanas.",
+            "west_angle": "La cobertura occidental es casi nula, limitándose a breves notas de agencias sin análisis de profundidad.",
+            "non_west_angle": "Los medios panafricanos denuncian la deriva autoritaria de las juntas y el sufrimiento de las poblaciones locales atrapadas.",
             "lenses_present": [
               "global_south"
             ]
           },
           "perspectives": {
-            "left_angle": "Silencio generalizado, centrado ocasionalmente en la falta general de derechos civiles bajo juntas militares.",
-            "center_angle": "Crónica de agencia que relata los hechos sin estridencias geopolíticas ni condenas directas a los líderes golpistas.",
-            "right_angle": "Desinterés absoluto al no estar involucrados intereses de seguridad nacional directos o flujos comerciales críticos."
+            "left_angle": "Condena las violaciones sistemáticas de derechos humanos y la deriva xenófoba de las dictaduras militares africanas.",
+            "center_angle": "Se limita a reportar la crisis humanitaria y el flujo de desplazados hacia los estados vecinos.",
+            "right_angle": "Atribuye el caos al vacío de poder dejado por la retirada de las potencias occidentales y la falta de estabilidad institucional."
           },
           "sources": [
             {
@@ -849,201 +1012,53 @@
           ]
         },
         "what_to_watch": [
-          "El volumen de refugiados que logren cruzar hacia los países vecinos sin colapsar los campos de acogida.",
-          "La posible respuesta diplomática de la Unión Africana ante la limpieza étnica en curso."
+          "Respuesta de la Comunidad Económica de Estados de África Occidental (CEDEAO) ante el éxodo masivo.",
+          "Condiciones de acogida en las fronteras de los países vecinos que reciben a los refugiados Mahamid.",
+          "Nuevos decretos de expulsión de la junta militar nigerina."
         ],
         "glossary": [
-          {
-            "term": "Apatridia",
-            "definition": "Condición de una persona que no es considerada como nacional suya por ningún Estado conforme a su legislación."
-          },
           {
             "term": "Mahamid",
-            "definition": "Grupo étnico de origen árabe asentado históricamente en la región del Sahel."
-          }
-        ]
-      },
-      {
-        "id": "malaysia_cable_theft_2026",
-        "section": "radar_oculto",
-        "kicker": "Infraestructura vulnerable",
-        "region": "Sudeste Asiático",
-        "tags": [
-          "Malasia",
-          "Infraestructura",
-          "Cobre",
-          "Transporte Público"
-        ],
-        "is_radar_personal": true,
-        "estimated_read_min": 3,
-        "chapter_info": null,
-        "headline": "La maldición de las vías de Kuala Lumpur: el lucrativo y desesperante robo de cable en Malasia",
-        "subheadline": "El expolio sistemático de cobre en el metro malayo pone en evidencia las costuras de la seguridad en infraestructuras críticas, atrapando a los operadores en un bucle judicial sin fin.",
-        "quick_summary": "La red de transporte público de Kuala Lumpur sufre una oleada incesante de robos de cable de cobre, un delito tan lucrativo en el mercado negro del reciclaje como desesperante para las autoridades ferroviarias.",
-        "facts_only": [
-          "Un sospechoso fue detenido reincidiendo en el robo de cable de metro con apenas catorce días de diferencia.",
-          "Prasarana, el operador estatal de transporte malayo, sufre graves interrupciones en el servicio.",
-          "El robo de cobre se alimenta de la alta demanda internacional de reciclaje ilegal de metales."
-        ],
-        "deep_analysis": "A primera vista, la noticia de un carterista de cables que sale bajo fianza y vuelve a ser trincado dos semanas más tarde en otra estación de metro de Kuala Lumpur parece una anécdota de gags cómicos de medianoche. Sin embargo, rascar un poco la superficie destapa un problema estructural que corroe los cimientos de la economía real: la absoluta vulnerabilidad de las infraestructuras críticas ante el apetito voraz del mercado negro de materias primas. El cobre cotiza alto, la demanda industrial de metales no afloja y el reciclaje ilegal funciona con la precisión de un reloj suizo, convirtiendo cada metro de cableado eléctrico ferroviario en un botín sumamente tentador para redes criminales de andar por casa.\n\nAquí entran en juego los incentivos puros y duros. Ponerle el cascabel al gato del reciclaje ilegal exige controles policiales y trazabilidad industrial muy caros, mientras que para los chatarreros sin escrúpulos comprar cobre de dudosa procedencia apenas conlleva riesgos si los jueces aplican puertas giratorias carcelarias. Quien paga el pato de esta fiesta es Prasarana, la empresa pública de transporte, que se ve obligada a gastar millonadas en reparaciones constantes y explicaciones a millones de usuarios furiosos porque sus trenes se quedan tirados a mitad de trayecto. La macroeconomía del metal se estrella contra la triste realidad de unas alcantarillas urbanas donde la ley del mínimo esfuerzo criminal campa a sus anchas.\n\nPara los medios occidentales, este tipo de crisis locales en el sudeste asiático son pur cháchara menor frente a las grandes batallas arancelarias de Washington o Pekín. No obstante, ilustran a la perfección un talón de Aquiles global: nuestras flamantes sociedades hiperconectadas dependen de cables físicos, tuberías y subestaciones que están a merced de cualquier yonqui con una cizalla y un camión de segunda mano. Si el Estado no es capaz de asegurar el cobre que pasa bajo los andenes, imaginemos la protección real que tienen los cables submarinos de fibra óptica que cruzan los océanos.",
-        "pull_quote": "Nuestras flamantes sociedades hiperconectadas dependen de cables físicos que están a merced de cualquier banda con una cizalla y un camión de segunda mano.",
-        "real_world_impact": "Obliga a los operadores de transporte globales a rediseñar por completo sus protocolos de seguridad física y a endurecer los requisitos de trazabilidad en las chatarrerías locales.",
-        "smoke_detector": null,
-        "diplomacy_translator": null,
-        "blindspot_label": "Punto Ciego Occidente",
-        "double_compass": {
-          "political": {
-            "left_count": 0,
-            "center_count": 1,
-            "right_count": 0
-          },
-          "geographic": {
-            "west_angle": "Tratado como una curiosidad exótica o menor por la prensa generalista occidental.",
-            "non_west_angle": "Analizado en profundidad por la prensa económica regional como síntoma de fallas regulatorias.",
-            "lenses_present": [
-              "asia"
-            ]
-          },
-          "perspectives": {
-            "left_angle": "Pone el foco en la precariedad económica que empuja a los delincuentes al mercado negro de materias primas.",
-            "center_angle": "Describe con precisión el problema operativo y el colapso de la justicia rápida para reincidentes.",
-            "right_angle": "Exige mano dura policial, penas de cárcel ejemplares y auditorías severas a la industria del reciclaje."
-          },
-          "sources": [
-            {
-              "name": "South China Morning Post",
-              "url": "https://www.scmp.com/news/asia/southeast-asia/article/3379637/brazen-deadly-yet-lucrative-inside-malaysias-cable-theft-crisis",
-              "political_bias": "center",
-              "geo_lens": "asia"
-            }
-          ]
-        },
-        "what_to_watch": [
-          "El endurecimiento de las penas por vandalismo en infraestructuras de transporte en Malasia.",
-          "La implantación de sistemas antifurto electrónicos en el tendido eléctrico ferroviario."
-        ],
-        "glossary": [
-          {
-            "term": "Infraestructura crítica",
-            "definition": "Instalaciones, sistemas y servicios esenciales para el funcionamiento de la sociedad y la economía."
-          },
-          {
-            "term": "Prasarana",
-            "definition": "Empresa estatal propietaria y operadora de la red de transporte público masivo en Kuala Lumpur."
-          }
-        ]
-      },
-      {
-        "id": "chile_mapocho_pollution_2026",
-        "section": "radar_oculto",
-        "kicker": "Extractivismo en disputa",
-        "region": "Cono Sur",
-        "tags": [
-          "Chile",
-          "Cobre",
-          "Anglo American",
-          "Contaminación",
-          "Protestas"
-        ],
-        "is_radar_personal": true,
-        "estimated_read_min": 3,
-        "chapter_info": null,
-        "headline": "Cobre ensangrentado: protestas masivas en Santiago contra la contaminación del río Mapocho",
-        "subheadline": "Miles de ciudadanos señalan a los gigantes mineros por el deterioro ambiental de las cuencas chilenas, reavivando el eterno pulso entre la exportación de materias primas y la supervivencia ecológica local.",
-        "quick_summary": "Santiago de Chile vive algaradas y protestas ciudadanas contra la multinacional Anglo American, a la que acusan de contaminar gravemente las aguas del río Mapocho con sus explotaciones de cobre.",
-        "facts_only": [
-          "Miles de manifestantes se han congregado en Santiago exigiendo responsabilidades a Anglo American.",
-          "Las protestas denuncian la contaminación directa del río Mapocho por la actividad de las minas de cobre.",
-          "Los colectivos ciudadanos exigen el cierre de operaciones contaminantes y planes de saneamiento inmediato."
-        ],
-        "deep_analysis": "El motor económico de Chile chirría en los cauces de sus ríos. Mientras los mercados financieros globales celebran cada incremento en la cotización del cobre como una bendición macroeconómica, en las calles de Santiago el aroma no es precisamente a bonanza, sino a frustración y lodo industrial. Miles de manifestantes se han echado a la calle para señalar sin ambages a Anglo American y a sus operaciones cupríferas, acusándolas de convertir el río Mapocho en un vertedero de subproductos mineros. Es el choque clásico entre el país que necesita exportar mineral para cuadrar sus cuentas fiscales y la gente que vive al lado de las cuencas y prefiere beber agua limpia antes que ver cómo sus acuíferos se tiñen de sospechosos colores metálicos.\n\nDesde el punto de vista de los incentivos, la ecuación es brutal. Las multinacionales extractivas generan divisas, pagan impuestos clave para el presupuesto estatal chileno y lubrican las cadenas de suministro globales de transición energética, donde el cobre es el rey indiscutible para fabricar desde coches eléctricos hasta turbinas eólicas. Sin embargo, los costes ambientales y de salud pública los absorben íntegramente las comunidades locales, que perciben el beneficio económico como un espejismo lejano gestionado desde despachos en Londres o Zúrich. Cuando la paciencia vecinal se agota, las vallas policiales y los gases lacrimógenos se convierten en los tristes mediadores de un diálogo social roto.\n\nPara los grandes rotativos de Estados Unidos y Europa, este conflicto apenas merece un par de párrafos en las secciones de breves internacionales, eclipsado por las cuitas de la política norteamericana o las cumbres climáticas de salón donde se firman acuerdos sin coste local. Pero lo que ocurre en los Andes es el laboratorio avanzado de un dilema global: ¿cómo demonios vamos a extraer todos los minerales necesarios para salvar el planeta sin destruir por completo los ecosistemas locales que hacen posible la vida humana en el proceso?",
-        "pull_quote": "El conflicto en los Andes es el laboratorio avanzado del dilema global: ¿cómo extraer los minerales necesarios para el futuro verde sin destruir los ecosistemas locales?",
-        "real_world_impact": "Incrementa la presión regulatoria y social sobre las grandes mineras multinacionales en Latinoamérica, elevando los costes de compliance ambiental.",
-        "smoke_detector": null,
-        "diplomacy_translator": null,
-        "blindspot_label": "Punto Ciego Occidente",
-        "double_compass": {
-          "political": {
-            "left_count": 0,
-            "center_count": 1,
-            "right_count": 0
-          },
-          "geographic": {
-            "west_angle": "Ignorado por la prensa generalista occidental, ocupada en macroeconomía de despacho.",
-            "non_west_angle": "Cubierto por corresponsalías regionales y agencias globales con enfoque en conflictos socioambientales.",
-            "lenses_present": [
-              "global_south"
-            ]
-          },
-          "perspectives": {
-            "left_angle": "Denuncia el modelo extractivista neoliberal que prioriza el beneficio corporativo sobre la salud de los ciudadanos.",
-            "center_angle": "Expone las tensiones técnicas y legales entre los permisos mineros y las exigencias de sostenibilidad de los colectivos locales.",
-            "right_angle": "Destaca la importancia vital de la industria minera para el PIB chileno y advierte contra el radicalismo ecologista que paraliza el país."
-          },
-          "sources": [
-            {
-              "name": "Africanews",
-              "url": "http://www.africanews.com/2026/12/29/chilean-protesters-clash-with-police-over-river-pollution/",
-              "political_bias": "center",
-              "geo_lens": "global_south"
-            }
-          ]
-        },
-        "what_to_watch": [
-          "Las decisiones de los tribunales chilenos sobre las demandas medioambientales contra Anglo American.",
-          "La respuesta del gobierno de Santiago ante la presión social para endurecer las auditorías en las cuencas mineras."
-        ],
-        "glossary": [
-          {
-            "term": "Extractivismo",
-            "definition": "Modelo económico basado en la sobreexplotación de recursos naturales de forma intensiva, principalmente para la exportación."
-          },
-          {
-            "term": "Anglo American",
-            "definition": "Empresa multinacional británica de minería con importantes operaciones de cobre en Chile."
+            "definition": "Grupo étnico de origen árabe asentado históricamente en varias regiones del Sahel y que actualmente sufre persecución en Níger."
           }
         ]
       }
     ],
     "buenas_noticias": [
       {
-        "id": "c_superconductor_extreme_fields",
+        "id": "regensburg_light_electron_spin",
         "section": "buenas_noticias",
-        "kicker": "CIENCIA Y MATERIALES",
-        "region": "Global",
+        "kicker": "CIENCIA Y TECNOLOGÍA",
+        "region": "Alemania",
         "tags": [
-          "energia_nuclear",
-          "superconductores",
-          "fisica"
+          "fisica",
+          "cuantica",
+          "materiales",
+          "tecnologia"
         ],
         "is_radar_personal": true,
         "estimated_read_min": 3,
-        "chapter_info": {
-          "storyline_id": "c_superconductor_extreme_fields",
-          "chapter_number": 1,
-          "storyline_title": "Innovación en materiales avanzados y superconductividad aplicada",
-          "recap_before": "Inicio del seguimiento sobre nuevos avances en física de materiales superconductores y su aplicación industrial."
-        },
-        "headline": "Física de alta resistencia: el nuevo superconductor en capas que desafía los campos magnéticos extremos",
-        "subheadline": "Un avance clave en materiales con resistencia eléctrica cero abre la puerta comercial a reactores de fusión más estables y circuitos cuánticos avanzados.",
-        "quick_summary": "La investigación física da un paso adelante al presentar un superconductor en capas capaz de mantener sus propiedades bajo condiciones magnéticas extremas, solucionando uno de los talones de Aquiles históricos de esta tecnología.",
+        "chapter_info": null,
+        "headline": "Física cuántica exprés: pulsos de luz que controlan el espín de los electrones sin imanes",
+        "subheadline": "Investigadores de la Universidad de Regensburg logran conmutar propiedades magnéticas en materiales no magnéticos en billonésimas de segundo mediante luz, abriendo la puerta a una nueva generación de dispositivos ultra rápidos sin tierras raras.",
+        "quick_summary": "Un equipo de físicos alemanes ha demostrado que es posible manipular el magnetismo a nivel atómico utilizando únicamente ráfagas ultracortas de luz, esquivando la necesidad de campos magnéticos pesados y materiales escasos.",
         "facts_only": [
-          "Los superconductores presentan una resistencia eléctrica de cero bajo condiciones controladas de temperatura, campo magnético y corriente.",
-          "El nuevo material se compone de una estructura en capas optimizada para resistir campos magnéticos extremos.",
-          "Las aplicaciones potenciales abarcan desde dispositivos médicos hasta reactores de fusión nuclear y ordenadores cuánticos."
+          "El equipo dirigido por el profesor Rupert Huber en la Universidad de Regensburg logró encender y apagar propiedades magnéticas en un material no magnético.",
+          "La manipulación del espín de los electrones se ejecuta dentro de una fracción de billonésima de segundo.",
+          "El avance prescinde de campos magnéticos externos tradicionales y reduce la dependencia de materias primas críticas."
         ],
-        "deep_analysis": "Hablar de superconductividad suele disparar las alarmas del bombo publicitario, pero la física detrás de este nuevo material en capas merece atención por razones puramente pragmáticas. Hasta ahora, el gran dilema de los superconductores era su fragilidad ante campos magnéticos elevados: bastaba con superar un umbral crítico para que el material perdiera sus propiedades y volviera a comportarse como un conductor convencional con pérdidas de energía. Este nuevo desarrollo mitiga esa limitación estructural, permitiendo mantener la resistencia cero en escenarios de alta exigencia energética. Quien pone la pasta en esta clase de investigación básica son los consorcios públicos y fondos de capital riesgo ávidos de patentes energéticas, mientras que los gigantes tecnológicos y los laboratorios de fusión miran de reojo porque la viabilidad comercial de sus proyectos depende directamente de estabilizar campos magnéticos potentes sin consumir media central eléctrica en el proceso. No estamos ante una solución mágica para el transporte masivo de energía mañana mismo, pero sí ante un ladrillo imprescindible para construir la infraestructura del futuro.",
-        "pull_quote": "Este avance en materiales superconductores no es solo una curiosidad de laboratorio, sino un requisito indispensable para que la energía de fusión deje de ser una promesa permanente.",
-        "real_world_impact": "Reduce los costes de refrigeración y estabilización en proyectos experimentales de energía de fusión y acelera el desarrollo de hardware cuántico comercial.",
+        "deep_analysis": "Cuando hablamos de la carrera tecnológica global, casi siempre pensamos en quién controla las fábricas de chips de última generación o qué potencia acapara los yacimientos de tierras raras. Sin embargo, el verdadero Santo Grial de la ingeniería de materiales consiste en encontrar formas totalmente nuevas de procesar información que no dependan de la fuerza bruta de los imanes tradicionales. El equipo del profesor Rupert Huber en la Universidad de Regensburg ha dado un paso de gigante en esa dirección. Al utilizar pulsos de luz ultracortos, han conseguido gobernar el espín de los electrones en materiales que de otro modo pasarían completamente desapercibidos en un laboratorio de electrónica. La lógica económica e industrial detrás de este descubrimiento es colosal. Menos dependencia de minerales críticos significa menor vulnerabilidad frente a los chantajes geopolíticos y las restricciones comerciales que estrangulan las cadenas de suministro globales. Por supuesto, del papel a la oblea de silicio industrial hay un abismo técnico considerable, especialmente en lo que se refiere a la estabilidad térmica y la integración a escala comercial. Pero el incentivo financiero para los fabricantes que logren miniaturizar y acelerar los procesadores del futuro sin calentar el planeta es sencillamente irresistible.",
+        "pull_quote": "Controlar el espín de los electrones con pulsos de luz en una billonésima de segundo nos acerca a una electrónica inmune a las cadenas de suministro tradicionales.",
+        "real_world_impact": "A largo plazo, esta tecnología promete procesadores informáticos y sistemas de almacenamiento de datos exponencialmente más rápidos y eficientes energéticamente, reduciendo la presión sobre la minería global de tierras raras.",
         "smoke_detector": {
-          "sensational_headline": "¡Revolución total! Descubierto el superconductor definitivo que cambiará la historia de la humanidad",
-          "reality_check": "Es un avance importante en materiales en capas, pero aún debe superar la fase de escalado industrial y producción masiva antes de llegar al mercado."
+          "sensational_headline": "¡La luz reemplazará por completo a los ordenadores actuales mañana mismo!",
+          "reality_check": "Es un hito de investigación básica excepcional, pero trasladar estos pulsos de luz láser a un chip comercial requerirá años de ingeniería avanzada."
         },
         "diplomacy_translator": {
-          "official_quote": "Nuestros resultados abren un horizonte sin precedentes para la aplicación práctica de la superconductividad en entornos de alta intensidad.",
-          "plain_spanish": "Hemos conseguido que el material aguante sin romperse cuando le metemos un campo magnético brutal, lo cual nos acerca un poco más a hacer tokamaks viables."
+          "official_quote": "Nuestros descubrimientos abren vías innovadoras para el procesamiento óptico de la información a velocidades sin precedentes.",
+          "plain_spanish": "Hemos descubierto cómo encender y apagar imanes con destellos de luz láser tan rápidos que la competencia tardará años en pillarnos el truco."
         },
-        "blindspot_label": "Perspectiva exclusivamente occidental y científica",
+        "blindspot_label": "Perspectiva centrada en la innovación de laboratorio europea frente al dominio industrial asiático de componentes.",
         "double_compass": {
           "political": {
             "left_count": 0,
@@ -1051,73 +1066,73 @@
             "right_count": 0
           },
           "geographic": {
-            "west_angle": "Enfoque centrado en la investigación de vanguardia publicada en entornos académicos occidentales.",
-            "non_west_angle": "Ausencia de perspectivas de potencias asiáticas que lideran la fabricación de tierras raras y componentes magnéticos.",
+            "west_angle": "Enfoque centrado en la investigación académica occidental y su potencial impacto industrial global.",
+            "non_west_angle": "Ausencia de reacciones inmediatas desde los centros de fabricación asiáticos de semiconductores.",
             "lenses_present": []
           },
           "perspectives": {
-            "left_angle": "Destaca la necesidad de inversión pública sostenida en ciencia fundamental sin retorno inmediato.",
-            "center_angle": "Analiza la viabilidad técnica y los plazos realistas para la transferencia tecnológica.",
-            "right_angle": "Enfatiza el valor de la propiedad intelectual y el potencial de mercado para empresas privadas de alta tecnología."
+            "left_angle": "Enfoque hacia la sostenibilidad y la reducción del impacto minero.",
+            "center_angle": "Análisis técnico de la viabilidad del descubrimiento físico.",
+            "right_angle": "Énfasis en la ventaja competitiva y la propiedad intelectual resultante."
           },
           "sources": [
             {
               "name": "Phys.org",
-              "url": "https://phys.org/news/2026-12-layered-superconductor-extreme-magnetic-fields.html",
+              "url": "https://phys.org/news/2026-12-pulse-reverses-electron-alignment-magnetic.html",
               "political_bias": "center",
               "geo_lens": "west"
             }
           ]
         },
         "what_to_watch": [
-          "La escalabilidad del proceso de fabricación de las capas superconductoras en entornos industriales.",
-          "Pruebas piloto del material en prototipos de confinamiento magnético para energía de fusión."
+          "La capacidad de los laboratorios para replicar el experimento a temperatura ambiente y con menor consumo energético.",
+          "El interés de los gigantes de los semiconductores en financiar la fase de desarrollo aplicado."
         ],
         "glossary": [
           {
-            "term": "Superconductor",
-            "definition": "Material que puede conducir corriente eléctrica sin resistencia ni disipación de energía por debajo de una temperatura crítica."
+            "term": "Espín",
+            "definition": "Propiedad cuántica intrínseca de las partículas subatómicas, comparable a un momento angular de giro sobre su propio eje."
+          },
+          {
+            "term": "Tierras raras",
+            "definition": "Conjunto de diecisiete elementos químicos esenciales para la alta tecnología y la transición energética, cuya cadena de suministro está fuertemente centralizada."
           }
         ]
       },
       {
-        "id": "c_ai_grasshopper_plagues",
+        "id": "plant_defender_ai_maize",
         "section": "buenas_noticias",
-        "kicker": "TECNOLOGÍA Y AGRICULTURA",
-        "region": "Global",
+        "kicker": "AGRICULTURA INTELIGENTE",
+        "region": "Arabia Saudí / Pakistán",
         "tags": [
-          "inteligencia_artificial",
+          "ia",
           "agricultura",
-          "seguridad_alimentaria"
+          "tecnologia",
+          "maiz"
         ],
-        "is_radar_personal": false,
+        "is_radar_personal": true,
         "estimated_read_min": 3,
-        "chapter_info": {
-          "storyline_id": "c_ai_grasshopper_plagues",
-          "chapter_number": 1,
-          "storyline_title": "Aplicación de IA predictiva en seguridad alimentaria y agronomía",
-          "recap_before": "Inicio del seguimiento sobre el uso de modelos predictivos avanzados para combatir plagas agrícolas."
-        },
-        "headline": "Inteligencia artificial contra las plagas: modelos predictivos que anticipan la destrucción de cosechas",
-        "subheadline": "Nuevos marcos de aprendizaje automático integran los ciclos biológicos de las langostas para mejorar drásticamente las alertas tempranas.",
-        "quick_summary": "La combinación de algoritmos avanzados y biología de insectos permite predecir brotes de plagas con mayor precisión, ofreciendo a los agricultores una herramienta real para proteger sus cultivos antes de que el daño sea irreversible.",
+        "chapter_info": null,
+        "headline": "Inteligencia artificial agrícola: PlantDefender caza plagas ocultas en hojas de maíz",
+        "subheadline": "Un nuevo modelo de IA desarrollado conjuntamente identifica manchas milimétricas y plagas complejas en cultivos de maíz a partir de simples fotos de campo, optimizando el uso de fitosanitarios y protegiendo las cosechas.",
+        "quick_summary": "Investigadores universitarios han validado una herramienta de visión artificial capaz de diferenciar entre enfermedades foliares casi idénticas y plagas camufladas en plantas de maíz utilizando dispositivos móviles cotidianos.",
         "facts_only": [
-          "Se han desarrollado dos nuevos marcos de aprendizaje automático específicos para predecir plagas de langostas.",
-          "Los modelos integran los mecanismos de desarrollo biológico del insecto para refinar las alertas tempranas.",
-          "La iniciativa aborda las limitaciones de precisión y usabilidad de los sistemas de predicción anteriores."
+          "El modelo unificado recibe el nombre de PlantDefender y detecta anomalías visuales diminutas en hojas de maíz.",
+          "El proyecto es fruto de la colaboración entre la Universidad Qassim y dos instituciones académicas en Pakistán.",
+          "La herramienta busca reducir el uso indiscriminado de pesticidas mediante diagnósticos tempranos."
         ],
-        "deep_analysis": "La seguridad alimentaria global no suele fallar por falta de alimentos en términos absolutos, sino por fallos logísticos y plagas devastadoras que arrasan regiones enteras en cuestión de días. Hasta ahora, los modelos de predicción de langostas funcionaban a base de estadísticas rudimentarias y meteorología básica, fallando más que una escopeta de feria. Al integrar los ciclos biológicos reales del insecto dentro del software de aprendizaje automático, los investigadores han logrado afinar el tiro. Quienes pagan el pato de las plagas históricamente son los pequeños agricultores del sur global, mientras que los gobiernos y las aseguradoras agrícolas se gastan miles de millones en paliar los desastres a toro pasado. Si estos algoritmos demuestran fiabilidad sobre el terreno, el incentivo económico cambia radicalmente: sale mucho más barato desplegar insecticidas o contención biológica preventiva que indemnizar cosechas perdidas y gestionar crisis humanitarias. La tecnología demuestra aquí su utilidad más prosaica y necesaria.",
-        "pull_quote": "Anticiparse al ciclo biológico de la plaga mediante algoritmos evita depender de reacciones tardías que siempre llegan cuando el daño ya está hecho.",
-        "real_world_impact": "Permite a los ministerios de agricultura y cooperativas agrarias actuar semanas antes de que los enjambres destruyan hectáreas de cultivo.",
+        "deep_analysis": "En el sector agrícola, el margen entre obtener beneficios o acumular deudas depende de la velocidad con la que se detectan las plagas antes de que arrasen una hectárea entera. Tradicionalmente, los agricultores han dependido de la inspección visual humana o de análisis de laboratorio lentos y costosos. Aquí es donde entra la lógica económica implacable de la inteligencia artificial aplicada al campo: quien detecta el hongo o el insecto invasor en el primer milímetro de la hoja ahorra miles de euros en tratamientos químicos innecesarios y evita la pérdida catastrófica de la cosecha. El sistema PlantDefender, desarrollado mediante una colaboración entre la Universidad Qassim y socios en Pakistán, ataca uno de los mayores dolores de cabeza de los agrónomos: la similitud visual entre diferentes patógenos del maíz. Al procesar fotografías comunes de campo, democratiza una tecnología de diagnóstico que antes exigía expertos presenciales altamente cualificados. El incentivo económico para los productores es evidente: maximizar el rendimiento por hectárea mientras se recortan costes en fitosanitarios en un contexto de costes inflados de materias primas agrícolas. La verdadera prueba de fuego para este tipo de iniciativas no es su precisión en entornos controlados de laboratorio, sino su adopción real por parte de agricultores con conectividad limitada en zonas rurales remotas.",
+        "pull_quote": "PlantDefender demuestra que la inteligencia artificial puede blindar las cosechas de maíz detectando plagas invisibles al ojo humano mediante una simple fotografía.",
+        "real_world_impact": "Facilita un uso más preciso de los productos fitosanitarios, reduciendo costes operativos para los agricultores y minimizando el impacto ambiental de los químicos agrícolas.",
         "smoke_detector": {
-          "sensational_headline": "La inteligencia artificial elimina para siempre el hambre en el mundo erradicando las plagas",
-          "reality_check": "Mejora la predicción de brotes de langostas, pero la eficacia final depende de que las autoridades locales dispongan de recursos para actuar."
+          "sensational_headline": "La inteligencia artificial elimina por completo el hambre en el mundo gracias al maíz.",
+          "reality_check": "Es una herramienta excelente de diagnóstico temprano, pero la seguridad alimentaria global depende de factores logísticos y económicos mucho más complejos."
         },
         "diplomacy_translator": {
-          "official_quote": "Este marco metodológico optimiza la integración de datos biológicos para la toma de decisiones agrícolas preventivas.",
-          "plain_spanish": "Hemos enseñado a la máquina cómo crecen las langostas para adivinar antes dónde van a atacar y poder fumigar a tiempo."
+          "official_quote": "Esta investigación bilateral refuerza la resiliencia de los sistemas alimentarios globales frente a las amenazas fitosanitarias.",
+          "plain_spanish": "Hemos entrenado a un algoritmo para que distinga manchas en las plantas antes de que echen a perder toda la cosecha."
         },
-        "blindspot_label": "Enfoque técnico centrado en la precisión algorítmica sin evaluar la infraestructura local de respuesta",
+        "blindspot_label": "Enfoque centrado en la innovación académica internacional con menor atención a los retos de despliegue en pequeños agricultores locales.",
         "double_compass": {
           "political": {
             "left_count": 0,
@@ -1125,114 +1140,178 @@
             "right_count": 0
           },
           "geographic": {
-            "west_angle": "Desarrollo metodológico analizado desde la perspectiva de centros de investigación occidentales.",
-            "non_west_angle": "Impacto directo sobre regiones del Sur Global afectadas tradicionalmente por estas plagas.",
+            "west_angle": "Análisis desde la perspectiva de la transferencia tecnológica global y la investigación aplicada.",
+            "non_west_angle": "Desarrollo liderado por instituciones de Oriente Medio y Asia del Sur enfocado en la seguridad alimentaria regional.",
             "lenses_present": []
           },
           "perspectives": {
-            "left_angle": "Subraya la importancia de democratizar estas herramientas tecnológicas para pequeños agricultores sin recursos.",
-            "center_angle": "Analiza la mejora de eficiencia en los modelos predictivos frente a metodologías tradicionales.",
-            "right_angle": "Destaca la oportunidad comercial para empresas agrotech y optimización de costes en grandes explotaciones."
+            "left_angle": "Enfoque hacia la sostenibilidad agrícola y la protección de pequeños productores.",
+            "center_angle": "Evaluación objetiva de la eficiencia del modelo de visión artificial.",
+            "right_angle": "Énfasis en la optimización de costes y la rentabilidad empresarial de las explotaciones."
           },
           "sources": [
             {
               "name": "Phys.org",
-              "url": "https://phys.org/news/2026-12-ai-boost-early-grasshopper-plagues.html",
+              "url": "https://phys.org/news/2026-12-ai-maize-leaf-diseases-pests.html",
               "political_bias": "center",
               "geo_lens": "west"
             }
           ]
         },
         "what_to_watch": [
-          "La adopción de estos modelos por parte de organizaciones internacionales como la FAO.",
-          "La resistencia de los agricultores locales a utilizar herramientas digitales complejas."
+          "La integración del algoritmo en aplicaciones móviles comerciales accesibles para agricultores sin conexión constante.",
+          "Su adaptación futura para proteger otros cultivos clave como el trigo o el arroz."
         ],
         "glossary": [
           {
-            "term": "Aprendizaje automático",
-            "definition": "Subcampo de la inteligencia artificial que se centra en el desarrollo de sistemas capaces de aprender a partir de datos."
+            "term": "Fitosanitarios",
+            "definition": "Productos químicos o biológicos destinados a prevenir, combatir o erradicar plagas y enfermedades en los cultivos agrícolas."
+          },
+          {
+            "term": "Visión artificial",
+            "definition": "Campo de la inteligencia artificial que entrena a los ordenadores para extraer información significativa y tomar decisiones a partir de imágenes digitales."
           }
         ]
       }
     ],
     "nota_bizarra": [
       {
-        "id": "c_pope_chow_chow_max",
+        "id": "mexico_dentist_pokemon_cards",
         "section": "nota_bizarra",
-        "kicker": "DIPLOMACIA Y COSTUMBRES",
-        "region": "Ciudad del Vaticano",
+        "kicker": "ECONOMÍA CREATIVA",
+        "region": "México",
         "tags": [
-          "vaticano",
+          "mexico",
+          "pokemon",
           "curiosidades",
-          "diplomacia"
+          "economia"
         ],
         "is_radar_personal": false,
         "estimated_read_min": 2,
-        "chapter_info": {
-          "storyline_id": "c_pope_chow_chow_max",
-          "chapter_number": 1,
-          "storyline_title": "Anécdotas y estilo de vida en la alta diplomacia y el Vaticano",
-          "recap_before": "Inicio del seguimiento sobre eventos insólitos y cotidianos en las altas esferas eclesiásticas."
-        },
-        "headline": "El nuevo inquilino del Vaticano: cuando el Papa adopta un cachorro Chow Chow",
-        "subheadline": "Max, un cachorro de seis meses regalado al pontífice, ya forma parte de la comitiva papal bajo el estricto cuidado del personal vaticano.",
-        "quick_summary": "La crónica internacional nos deja un momento entrañable y surrealista: la llegada de un cachorro Chow Chow llamado Max a la residencia papal en el Vaticano, demostrando que incluso la diplomacia milenaria tiene hueco para los peludos.",
+        "chapter_info": null,
+        "headline": "La consulta odontológica del Team Rocket: el dentista mexicano que cobra empastes con cartas de Pokémon",
+        "subheadline": "Crónica insólita desde México, donde un especialista acepta cartas coleccionables de Pokémon como moneda de cambio para incentivar la salud bucomental entre jóvenes y coleccionistas nostálgicos.",
+        "quick_summary": "Un dentista mexicano ha revolucionado el marketing local al aceptar naipes de la franquicia Pokémon como parte del pago por tratamientos dentales, demostrando que el valor monetario a veces se rige por la nostalgia friki.",
         "facts_only": [
-          "Un cachorro de Chow Chow de seis meses llamado Max se ha incorporado a la residencia del Papa en el Vaticano.",
-          "El animal fue entregado al pontífice en calidad de regalo.",
-          "El cuidado diario del cachorro corre a cargo del personal de la residencia papal."
+          "Un odontólogo en México implementó una inusual política de pago aceptando cartas coleccionables de Pokémon.",
+          "La iniciativa busca motivar a pacientes jóvenes y adultos coleccionistas a cuidar su salud dental.",
+          "El truco publicitario ha generado un gran revuelo en redes sociales y medios internacionales de lo absurdo."
         ],
-        "deep_analysis": "En el mundillo de la geopolítica y la diplomacia vaticana, donde los tratados se redactan en latín macarrónico y las tensiones entre potencias se miden en silencios milimétricos, de vez en cuando la realidad decide sacarse de la manga un chiste tierno. Que el máximo representante de la Iglesia Católica incorpore a su rutina a un cachorro de Chow Chow llamado Max es la prueba definitiva de que las altas esferas del poder también sucumben al encanto de un animal de compañía. Quien paga el pato aquí es el equipo de seguridad y protocolo del Vaticano, que ahora debe compaginar la agenda geopolítica global con los paseos rutinarios y las vacunas del nuevo inquilino peludo. Más allá del titular simpático, este tipo de gestos humanizan la maquinaria eclesiástica y demuestran que, por muchos siglos de historia que acumulen los muros apostólicos, un cachorro regordete siempre consigue robarle el protagonismo a cualquier cónclave cardenalicio.",
-        "pull_quote": "Mientras los gabinetes de crisis discuten el futuro del planeta, el Vaticano incorpora a Max a su organigrama informal.",
-        "real_world_impact": "Generación instantánea de simpatía mediática y un dolor de cabeza menor para los ujieres encargados de limpiar alfombras nobles.",
+        "deep_analysis": "Hay pocas cosas tan universales como el terror infantil a pisar la consulta del dentista y el impulso irrefrenable de los coleccionistas por acumular cartoncitos brillantes. Un audaz profesional de la odontología en México ha decidido unir ambos mundos mediante una jugada maestra de incentivos conductuales que harían enrojecer a cualquier manual de economía comportamental. Al aceptar cartas de Pokémon como moneda de curso legal en su consulta para empastes y limpiezas, no solo ha garantizado una clientela fiel dispuesta a revisar sus muelas con tal de dar salida a su baraja más cotizada, sino que ha convertido la salud bucodental en un activo de inversión friki. Desde una perspectiva estrictamente financiera, la jugada es brillante: el coste marginal de un empaste se compensa con un activo líquido en los mercados secundarios de coleccionismo que, según qué carta caiga en sus manos, podría llegar a valer más que la propia intervención médica. Al final, la economía real demuestra una vez más que el dinero es una ficción consensuada, y si la gente prefiere pagar la sanidad con Pikachu antes que con efectivo, el mercado se adapta con una sonrisa perfectamente perfilada.",
+        "pull_quote": "Cuando la economía tradicional falla, siempre nos quedará negociar la salud dental a golpe de cartas holográficas de Charizard.",
+        "real_world_impact": "Demuestra el poder del marketing creativo y las monedas alternativas basadas en el coleccionismo para movilizar a sectores de la población tradicionalmente reacios a visitar al médico.",
         "smoke_detector": {
-          "sensational_headline": "¡Giro radical en la política vaticana! Un cachorro toma el control de la Sede Apostólica",
-          "reality_check": "Es simplemente un cachorro de regalo que vive en la residencia papal y es atendido por el personal."
+          "sensational_headline": "¡El sistema financiero global colapsa y adopta el oro de Pokémon como nueva divisa!",
+          "reality_check": "Es una excelente campaña de marketing local y una curiosidad simpática sin impacto real en la política monetaria internacional."
         },
         "diplomacy_translator": {
-          "official_quote": "Su Santidad ha recibido con agrado la presencia del animal, que ya se encuentra integrado en la dinámica de la residencia.",
-          "plain_spanish": "Al Papa le regalaron el perro, le hace gracia y ahora corre por los pasillos mientras el personal le limpia los desperfectos."
+          "official_quote": "Esta medida innovadora fomenta la inclusión sanitaria a través de activos alternativos de alta demanda generacional.",
+          "plain_spanish": "Si me traes tus cartas raras de Pokémon, te quito esa caries sin que te duela tanto el bolsillo."
         },
-        "blindspot_label": "Perspectiva centrada en la anécdota sin analizar el impacto en la comunicación institucional",
+        "blindspot_label": "Mirada occidental occidentalizada sobre las iniciativas de comercio alternativo en América Latina.",
         "double_compass": {
           "political": {
             "left_count": 0,
             "center_count": 1,
-            "right_count": 1
+            "right_count": 0
           },
           "geographic": {
-            "west_angle": "Cobertura de medios occidentales y británicos sobre la vida cotidiana en el Vaticano.",
-            "non_west_angle": "Difusión de la noticia a través de medios de Oriente Medio como Arab News.",
+            "west_angle": "Crónica de color recogida por medios globales enfocada en la rareza cultural.",
+            "non_west_angle": "Fenómeno local en México que refleja la enorme penetración de la cultura pop japonesa.",
             "lenses_present": []
           },
           "perspectives": {
-            "left_angle": "Ve el gesto como una muestra de cercanía y sencillez humana por parte de la institución.",
-            "center_angle": "Trata la noticia como un suceso simpático de interés general sin pretensiones ideológicas.",
-            "right_angle": "Enfatiza la tradición milenaria de animales en cortes y residencias de alto nivel político-religioso."
+            "left_angle": "Énfasis en la accesibilidad a la salud mediante métodos no convencionales.",
+            "center_angle": "Relato irónico y directo de la ocurrencia comercial.",
+            "right_angle": "Valoración del ingenio capitalista individual para captar clientes en un mercado saturado."
           },
           "sources": [
             {
-              "name": "Arab News",
-              "url": "https://www.arabnews.com/world/pope-leo-welcomes-new-puppy-max-to-his-residence-3018150",
-              "political_bias": "right",
-              "geo_lens": "middle_east"
-            },
-            {
-              "name": "BBC News World",
-              "url": "https://www.bbc.co.uk/news/articles/cq7778nxlre4o?at_medium=RSS&at_campaign=rss",
+              "name": "UPI Odd News",
+              "url": "https://www.upi.com/Odd_News/2026/12/29/latam-mexico-dentist-pokemon-cards/5191798556971/",
               "political_bias": "center",
               "geo_lens": "west"
             }
           ]
         },
         "what_to_watch": [
-          "Futuras apariciones públicas de Max en los jardines vaticanos.",
-          "Posibles regalos diplomáticos similares enviados por líderes mundiales."
+          "Si la inflación de las cartas raras afecta al precio de las endodoncias en la clínica.",
+          "La posible imitación de la estrategia por parte de otros profesionales sanitarios con debilidad por el manga."
         ],
         "glossary": [
           {
-            "term": "Chow Chow",
-            "definition": "Raza de perro originaria de China, conocida por su distintiva lengua azul-negra y su abundante pelaje."
+            "term": "Economía comportamental",
+            "definition": "Rama de la economía que estudia los efectos de factores psicológicos, cognitivos y emocionales en las decisiones económicas de los individuos."
+          }
+        ]
+      },
+      {
+        "id": "idaho_balloon_punching_boxer",
+        "section": "nota_bizarra",
+        "kicker": "RÉCORDS ABSURDOS",
+        "region": "Estados Unidos",
+        "tags": [
+          "idaho",
+          "guinness",
+          "curiosidades",
+          "records"
+        ],
+        "is_radar_personal": false,
+        "estimated_read_min": 2,
+        "chapter_info": null,
+        "headline": "A puñetazo limpio: el récord mundial de reventar 747 globos en un minuto con guantes de boxeo",
+        "subheadline": "La hazaña de un ciudadano en Idaho que recuperó su título Guinness destrozando 747 globos de aire en sesenta segundos enfundado en guantes de boxeo profesionales.",
+        "quick_summary": "Un estadounidense aficionado a batir marcas insólitas ha vuelto a inscribir su nombre en la historia de los récords mundiales al pulverizar casi ochocientos globos a puñetazos en un tiempo récord.",
+        "facts_only": [
+          "Un residente de Idaho llamado David Rush recuperó un título oficial de Guinness World Records.",
+          "Consiguió reventar 747 globos en el espacio de exactamente sesenta segundos.",
+          "Para cumplir con las normas de la prueba, la hazaña debió ejecutarse utilizando guantes de boxeo."
+        ],
+        "deep_analysis": "Hay quienes dedican su vida a buscar la fusión fría, y luego está la estirpe de elegidos que decide que la cumbre de la realización personal consiste en comprar varios contenedores de látex, inflarlos con paciencia monacal y dedicarse a apalearlos con guantes de boxeo hasta que el vecindario no soporte más estruendo. Desde el frío estado de Idaho, el infatigable David Rush ha vuelto a reclamar su cetro en el panteón de los Guinness World Records tras triturar 747 globos en sesenta segundos cronometrados. Si se analiza con la fría óptica de la eficiencia económica, la hazaña carece de la más mínima utilidad práctica: no genera energía limpia, no optimiza cadenas de suministro y desde luego no reducirá la inflación subyacente. Sin embargo, en un ecosistema mediático saturado de catástrofes geopolíticas y discursos de políticos enfadados, la catarsis de ver a un ciudadano desfogarse contra globos inofensivos ofrece un alivio psicológico de primer orden. Al final, los récords absurdos son el recordatorio perfecto de que el ser humano es una criatura maravillosa y profundamente desconcertante capaz de dedicar un talento hiper especializado a las causas más perfectamente inútiles.",
+        "pull_quote": "Destrozar 747 globos en un minuto con guantes de boxeo es la prueba definitiva de que la humanidad siempre encuentra formas creativas de perder el tiempo.",
+        "real_world_impact": "Ninguno, salvo proporcionar un titular perfecto para arrancar una sonrisa escéptica al lector antes de cerrar el periódico.",
+        "smoke_detector": {
+          "sensational_headline": "¡Un peligroso boxeador profesional aterroriza a la población local armada con globos de helio!",
+          "reality_check": "Es un récord casero inofensivo protagonizado por un entusiasta profesional de acumular menciones insólitas en el libro Guinness."
+        },
+        "diplomacy_translator": {
+          "official_quote": "Este hito demuestra una capacidad inigualable de resistencia física y destreza cronometrada bajo presión extrema.",
+          "plain_spanish": "Me puse unos guantes grandes y me dediqué a dar puñetazos al aire como si no hubiera un mañana hasta reventar un montón de globos."
+        },
+        "blindspot_label": "Perspectiva anglosajona sobre el entretenimiento basado en la superación de marcas triviales.",
+        "double_compass": {
+          "political": {
+            "left_count": 0,
+            "center_count": 1,
+            "right_count": 0
+          },
+          "geographic": {
+            "west_angle": "Nota curiosa de alcance local en Estados Unidos difundida globalmente por agencias.",
+            "non_west_angle": "Absencia de repercusión geopolítica directa fuera del ámbito del entretenimiento viral.",
+            "lenses_present": []
+          },
+          "perspectives": {
+            "left_angle": "Mirada distendida sobre las pequeñas excentricidades individuales en la sociedad de masas.",
+            "center_angle": "Crónica directa y asombrada ante la persistencia del récordman.",
+            "right_angle": "Celebración de la iniciativa personal y el esfuerzo individual sin ayuda estatal."
+          },
+          "sources": [
+            {
+              "name": "UPI Odd News",
+              "url": "https://www.upi.com/Odd_News/2026/12/28/guinness-world-records-david-rush-balloons-boxing-gloves/2471798464444/",
+              "political_bias": "center",
+              "geo_lens": "west"
+            }
+          ]
+        },
+        "what_to_watch": [
+          "El inevitable contraataque de rivales internacionales dispuestos a inflar 800 globos para arrebatarle el título.",
+          "La paciencia infinita de los vecinos del protagonista."
+        ],
+        "glossary": [
+          {
+            "term": "Guinness World Records",
+            "definition": "Obra de referencia publicada anualmente que contiene una colección de récords mundiales reconocidos internacionalmente, tanto de los logros humanos como de los extremos del mundo natural."
           }
         ]
       }
