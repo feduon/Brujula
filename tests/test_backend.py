@@ -8,7 +8,16 @@ import pytest
 
 from google.genai import errors as genai_errors
 
-from backend.editorial import _is_retryable_gemini_error, clean_json_schema_for_gemini, _SCHEMA_STRIP_KEYS
+from tenacity import RetryCallState, Future
+
+from backend.editorial import (
+    _SCHEMA_STRIP_KEYS,
+    _call_gemini_structured,
+    _gemini_retry_wait,
+    _is_503_unavailable_error,
+    _is_retryable_gemini_error,
+    clean_json_schema_for_gemini,
+)
 from backend.fetcher import _clean_html, _is_noise, load_sources
 from backend.main import _compute_next_issue_number, load_editorial_config, run_pipeline
 from backend.memory import apply_storyline_updates, load_story_memory
@@ -254,3 +263,25 @@ def test_retryable_gemini_errors() -> None:
     assert _is_retryable_gemini_error(RuntimeError("429 RESOURCE_EXHAUSTED")) is True
     assert _is_retryable_gemini_error(RuntimeError("503 Service Unavailable")) is True
     assert _is_retryable_gemini_error(ValueError("bad input")) is False
+
+
+def test_503_patient_retry_backoff_up_to_90s() -> None:
+    err_503 = genai_errors.ServerError(503, {"error": {"message": "UNAVAILABLE"}}, None)
+    assert _is_503_unavailable_error(err_503) is True
+    assert _call_gemini_structured.retry.stop.max_attempt_number == 8
+
+    waits = []
+    for attempt in range(1, 8):
+        fut = Future(attempt)
+        fut.set_exception(err_503)
+        rs = RetryCallState(retry_object=_call_gemini_structured.retry, fn=None, args=(), kwargs={})
+        rs.attempt_number = attempt
+        rs.outcome = fut
+        w = _gemini_retry_wait(rs)
+        assert 8.0 <= w <= 90.0
+        waits.append(w)
+
+    # Later attempts cap at 90s while progressing patiently beyond 45s
+    assert waits[0] < 15.0
+    assert waits[3] >= 64.0
+    assert waits[-1] <= 90.0

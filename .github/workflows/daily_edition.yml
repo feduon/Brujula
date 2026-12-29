@@ -50,6 +50,7 @@ jobs:
       - name: Generar edición diaria (pipeline multipaso + EPUB)
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          PYTHONUNBUFFERED: "1"
         run: |
           ARGS=""
           if [ "${{ inputs.mock }}" = "true" ]; then

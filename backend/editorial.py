@@ -2,6 +2,7 @@ from __future__ import annotations
 
 import copy
 import json
+import random
 import re
 import time
 from collections import Counter
@@ -11,7 +12,7 @@ from google import genai
 from google.genai import errors as genai_errors
 from google.genai import types
 from pydantic import BaseModel
-from tenacity import retry, retry_if_exception, stop_after_attempt, wait_exponential
+from tenacity import RetryCallState, retry, retry_if_exception, stop_after_attempt
 
 from backend.memory import apply_storyline_updates, format_memory_for_prompt, get_storyline_map
 from backend.models import (
@@ -261,6 +262,40 @@ def _is_retryable_gemini_error(exc: BaseException) -> bool:
     return False
 
 
+def _is_503_unavailable_error(exc: Optional[BaseException]) -> bool:
+    """Return True when Gemini returns 503 / UNAVAILABLE capacity errors."""
+    if exc is None:
+        return False
+    code = getattr(exc, "code", None)
+    if code == 503:
+        return True
+    msg = str(exc).upper()
+    return "503" in msg or "UNAVAILABLE" in msg
+
+
+def _gemini_retry_wait(retry_state: RetryCallState) -> float:
+    """Compute retry wait seconds: patient backoff up to 90s on 503/UNAVAILABLE, up to 45s otherwise."""
+    exc = retry_state.outcome.exception() if retry_state.outcome else None
+    attempt = max(1, retry_state.attempt_number)
+    if _is_503_unavailable_error(exc):
+        base = min(90.0, 8.0 * (2 ** (attempt - 1)))
+        jitter = random.uniform(0.0, min(4.0, base * 0.1))
+        return min(90.0, base + jitter)
+    base = min(45.0, 4.0 * (2 ** (attempt - 1)))
+    jitter = random.uniform(0.0, min(2.0, base * 0.1))
+    return min(45.0, base + jitter)
+
+
+def _log_gemini_retry(retry_state: RetryCallState) -> None:
+    exc = retry_state.outcome.exception() if retry_state.outcome else None
+    wait_s = getattr(retry_state.next_action, "sleep", 0.0) if retry_state.next_action else 0.0
+    print(
+        f"[BRÚJULA] Error temporal Gemini ({type(exc).__name__}: {exc}); "
+        f"reintentando en {wait_s:.1f}s (intento {retry_state.attempt_number}/8)...",
+        flush=True,
+    )
+
+
 def _strip_json_fences(raw_text: str) -> str:
     text = raw_text.strip()
     if text.startswith("```"):
@@ -271,8 +306,9 @@ def _strip_json_fences(raw_text: str) -> str:
 
 @retry(
     retry=retry_if_exception(_is_retryable_gemini_error),
-    stop=stop_after_attempt(5),
-    wait=wait_exponential(multiplier=4, min=4, max=45),
+    stop=stop_after_attempt(8),
+    wait=_gemini_retry_wait,
+    before_sleep=_log_gemini_retry,
     reraise=True,
 )
 def _call_gemini_structured(
