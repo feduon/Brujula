@@ -1,6 +1,161 @@
 {
   "stories": [
     {
+      "storyline_id": "cuba_us_escalation_2026",
+      "title": "El giro militar de Washington en el Caribe y el pulso con La Habana",
+      "chapter_count": 2,
+      "last_updated": "2026-12-30",
+      "recap_3_lines": "EE. UU. ejecuta bombardeos aéreos contra objetivos navales en La Habana bajo pretextos de seguridad no verificados. La medida provoca la ruptura diplomática de Cuba, el rechazo de los aliados europeos y un pulso político inminente en el Congreso estadounidense.",
+      "keywords": [
+        "cuba",
+        "trump",
+        "onu",
+        "astillero",
+        "drones",
+        "geopolitica"
+      ]
+    },
+    {
+      "storyline_id": "c_bangladesh_hasina_return",
+      "title": "Transición de poder y tensiones fronterizas en el sur de Asia",
+      "chapter_count": 2,
+      "last_updated": "2026-12-30",
+      "recap_3_lines": "Daca lanza una ofensiva de seguridad y blinda sus fronteras tras el frustrado retorno de Sheikh Hasina. El episodio tensa las relaciones diplomáticas con Nueva Delhi y amenaza con generar cuellos de botella comerciales en la región.",
+      "keywords": [
+        "Bangladesh",
+        "Hasina",
+        "India",
+        "seguridad",
+        "frontera"
+      ]
+    },
+    {
+      "storyline_id": "portada-01-turkey-s400",
+      "title": "El giro geoestratégico de Ankara y la salida de los S-400 rusos",
+      "chapter_count": 1,
+      "last_updated": "2026-12-30",
+      "recap_3_lines": "Turquía saca de su territorio los sistemas de misiles S-400 de fabricación rusa. La medida elimina el veto de Washington y allana el camino para la compra de cazas F-35. Ankara reconfigura así su peso táctico en el flanco sur de la Alianza Atlántica.",
+      "keywords": [
+        "Turquía",
+        "S-400",
+        "F-35",
+        "OTAN",
+        "EEUU"
+      ]
+    },
+    {
+      "storyline_id": "portada-02-ukraine-truce-strikes",
+      "title": "Ofensivas energéticas y treguas de invierno en Europa del Este",
+      "chapter_count": 1,
+      "last_updated": "2026-12-30",
+      "recap_3_lines": "Rusia golpea la red eléctrica de Ucrania con más de 50 misiles y 350 drones en la antesala de una tregua de 48 horas. Los apagones masivos paralizan regiones enteras y atrapan a mineros bajo tierra. De forma paralela, Moscú y Kiev pactan un canje de 700 prisioneros.",
+      "keywords": [
+        "Ucrania",
+        "Rusia",
+        "energía",
+        "tregua",
+        "prisioneros"
+      ]
+    },
+    {
+      "storyline_id": "portada-03-south-china-sea-runway",
+      "title": "Militarización y dominio logístico en el mar de China Meridional",
+      "chapter_count": 1,
+      "last_updated": "2026-12-30",
+      "recap_3_lines": "Pekín avanza en la construcción de una nueva pista militar en el arrecife Antelope del mar de China Meridional. La infraestructura, operativa en 2027 y cercana a Vietnam, consolida el control logístico chino sobre rutas comerciales vitales.",
+      "keywords": [
+        "China",
+        "Vietnam",
+        "mar de China",
+        "militarización",
+        "rutas"
+      ]
+    },
+    {
+      "storyline_id": "mercados-01-spain-ai-gigafactory",
+      "title": "Infraestructuras de IA y gigafactorías en el sur de Europa",
+      "chapter_count": 1,
+      "last_updated": "2026-12-30",
+      "recap_3_lines": "España aparca el modelo multisede inicial para proponer Móra la Nova como epicentro de la gigafactoría de IA. El proyecto busca atraer inversión tecnológica pesada asegurando suministro eléctrico y suelo industrial. Madrid se mantiene a la espera con opciones complementarias en un pulso por el liderazgo digital.",
+      "keywords": [
+        "IA",
+        "gigafactoría",
+        "España",
+        "Móra la Nova",
+        "centros de datos"
+      ]
+    },
+    {
+      "storyline_id": "mercados-02-gold-and-inflation",
+      "title": "Desajustes monetarios, tipos de interés y refugios de inversión",
+      "chapter_count": 1,
+      "last_updated": "2026-12-30",
+      "recap_3_lines": "El oro sufre su peor año desde 2013 al ceder más del 30% presionado por los tipos altos de la Fed. La inflación en España se modera hasta el 3,5% gracias al abaratamiento de los carburantes. Los mercados globales cotizan con prudencia a la espera de las actas de los bancos centrales.",
+      "keywords": [
+        "oro",
+        "inflación",
+        "Fed",
+        "tipos de interés",
+        "IPC"
+      ]
+    },
+    {
+      "storyline_id": "mercados-03-china-subsidies-auto",
+      "title": "Límites del modelo de estímulo industrial y de consumo en China",
+      "chapter_count": 1,
+      "last_updated": "2026-12-30",
+      "recap_3_lines": "Pekín recorta las ayudas directas al consumo automovilístico ante el agotamiento del margen fiscal. Las acciones de BYD rebotan puntualmente, pero el consumo interno sigue debilitado. Los economistas revisan a la baja el crecimiento del PIB chino hasta el 4,4% para 2027.",
+      "keywords": [
+        "China",
+        "subsidios",
+        "automoción",
+        "PIB",
+        "BYD"
+      ]
+    },
+    {
+      "storyline_id": "radar-01-sahel-diplomacy",
+      "title": "El tablero disputado del Sahel: recursos, fronteras y pragmatismo europeo",
+      "chapter_count": 1,
+      "last_updated": "2026-12-30",
+      "recap_3_lines": "Bruselas tantea un acercamiento pragmático a las juntas militares de Malí, Níger y Burkina Faso para frenar el avance de Rusia y China. Las autoridades locales exigen soberanía absoluta mientras se producen expulsiones masivas de minorías como los Mahamid Arabs. Francia se opone a este giro diplomático que ignora la crisis humanitaria.",
+      "keywords": [
+        "Sahel",
+        "Europa",
+        "Rusia",
+        "China",
+        "Níger"
+      ]
+    },
+    {
+      "storyline_id": "radar-02-india-phone-cases-tariff",
+      "title": "Guerra de aranceles y cadenas de suministro tecnológicas entre India y China",
+      "chapter_count": 1,
+      "last_updated": "2026-12-30",
+      "recap_3_lines": "India impone un arancel antidumping de cinco años a las fundas de móviles procedentes de China para asfixiar el contrabando y la triangulación. Los exportadores chinos se debaten entre relocalizar fábricas fuera de su país o perder cuota de mercado. La medida refuerza el proteccionismo industrial en el sur de Asia.",
+      "keywords": [
+        "India",
+        "China",
+        "Aranceles",
+        "Tecnología",
+        "Comercio"
+      ]
+    },
+    {
+      "storyline_id": "radar-03-pakistan-digital-banking",
+      "title": "Vulnerabilidad digital y ciberseguridad en la infraestructura financiera de Asia del Sur",
+      "chapter_count": 1,
+      "last_updated": "2026-12-30",
+      "recap_3_lines": "El Banco Central de Pakistán ordena paradas preventivas y actualizaciones de urgencia en los servicios de banca online. Las entidades financieras combaten graves riesgos informáticos tras problemas detectados en pasarelas de pago. La crisis desnuda la fragilidad de la infraestructura digital en economías en desarrollo.",
+      "keywords": [
+        "Pakistán",
+        "Ciberseguridad",
+        "Banca",
+        "Digitalización",
+        "Asia"
+      ]
+    },
+    {
       "storyline_id": "semiconductor-chokepoints",
       "title": "Guerra tecnológica de semiconductores y nodos críticos",
       "chapter_count": 1,
@@ -43,21 +198,6 @@
       ]
     },
     {
-      "storyline_id": "cuba_us_escalation_2026",
-      "title": "El giro militar de Washington en el Caribe y el pulso con La Habana",
-      "chapter_count": 1,
-      "last_updated": "2026-12-29",
-      "recap_3_lines": "EE. UU. ejecuta bombardeos aéreos contra objetivos navales en La Habana bajo pretextos de seguridad no verificados. La medida provoca la ruptura diplomática de Cuba, el rechazo de los aliados europeos y un pulso político inminente en el Congreso estadounidense.",
-      "keywords": [
-        "cuba",
-        "eeuu",
-        "doctrina_monroe",
-        "marco_rubio",
-        "caribe",
-        "geopolitica"
-      ]
-    },
-    {
       "storyline_id": "c_putin_finland_missile",
       "title": "Incursiones y fricciones militares en el flanco oriental de la OTAN",
       "chapter_count": 1,
@@ -68,19 +208,6 @@
         "OTAN",
         "misil",
         "Putin"
-      ]
-    },
-    {
-      "storyline_id": "c_bangladesh_hasina_return",
-      "title": "Transición de poder y tensiones fronterizas en el sur de Asia",
-      "chapter_count": 1,
-      "last_updated": "2026-12-29",
-      "recap_3_lines": "El frustrado retorno de Sheikh Hasina desata disturbios mortales y colapsa el comercio fronterizo con India. Nueva Delhi afronta un dilema diplomático entre sus aliados históricos y el nuevo arco de poder en Daca.",
-      "keywords": [
-        "Bangladesh",
-        "Sheikh Hasina",
-        "India",
-        "disturbios"
       ]
     },
     {

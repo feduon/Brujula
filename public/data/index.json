@@ -1,6 +1,15 @@
 {
-  "latest_date": "2026-12-29",
+  "latest_date": "2026-12-30",
   "editions": [
+    {
+      "edition_date": "2026-12-30",
+      "issue_number": 2,
+      "edition_title": "Edición #2: De los astilleros de La Habana al tablero eléctrico europeo",
+      "total_word_count": 9341,
+      "reading_time_quick_min": 4,
+      "reading_time_deep_min": 50,
+      "path": "data/archive/2026-12-30.json"
+    },
     {
       "edition_date": "2026-12-29",
       "issue_number": 1,

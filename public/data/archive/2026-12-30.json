@@ -1,0 +1,1333 @@
+{
+  "meta": {
+    "edition_date": "2026-12-30",
+    "issue_number": 2,
+    "edition_title": "Edición #2: De los astilleros de La Habana al tablero eléctrico europeo",
+    "total_word_count": 9341,
+    "reading_time_quick_min": 4,
+    "reading_time_deep_min": 50
+  },
+  "executive_briefing": [
+    "Ankara saca de su territorio los sistemas de misiles S-400 rusos para desbloquear por fin la compra de los cazas F-35 con Washington.",
+    "Moscu golpea la red eléctrica de Ucrania con más de 50 misiles y 350 drones justo antes de la tregua de Año Nuevo y un masivo canje de presos.",
+    "Pekín ultima una nueva pista militar en el arrecife Antelope del mar de China Meridional para blindar su dominio aeronaval frente a Vietnam.",
+    "El gobierno interino de Bangladesh lanza una redada de seguridad tras el fallido intento de retorno de la ex primera ministra Sheikh Hasina.",
+    "Washington se asoma a la soledad diplomática en su pulso caribeño mientras refuerza la presión sobre el régimen de La Habana."
+  ],
+  "stat_of_the_day": {
+    "value": "700",
+    "unit": "prisioneros",
+    "label": "Canje masivo de prisioneros de guerra entre Rusia y Ucrania",
+    "context": "El intercambio se ejecuta en dos jornadas coincidiendo con la tregua temporal de 48 horas en las líneas del frente oriental.",
+    "source_note": "Africanews / BBC News",
+    "chart_type": "bar",
+    "chart_data": [
+      {
+        "label": "Soldados ucranianos liberados",
+        "value": 350.0
+      },
+      {
+        "label": "Soldados rusos liberados",
+        "value": 350.0
+      }
+    ]
+  },
+  "dossier": {
+    "id": "dossier-del-dia",
+    "kicker": "Geopolítica y Coacción en el Caribe",
+    "headline": "El pulso caribeño: la ofensiva de Trump en La Habana y la soledad diplomática de Washington",
+    "subheadline": "Los bombardeos contra el astillero de La Habana abren una crisis hemisférica mientras el Consejo de Seguridad de la ONU aísla a Washington y arrecian las dudas sobre la amenaza de los supuestos drones iraníes.",
+    "lead": "La política exterior estadounidense ha cruzado una línea roja que hacía décadas no se pisaba en el Caribe. Donald Trump ordenó un ataque aéreo limitado contra una instalación militar en La Habana, justificándolo bajo una supuesta amenaza de drones avanzados y nexos con Irán que los expertos internacionales y las agencias de inteligencia han recibido con profunda escepticismo. Mientras el inquilino de la Casa Blanca busca desesperadamente una victoria rápida al estilo de su intervención relámpago en Venezuela —donde capturó al líder Nicolás Maduro y se apegó al petróleo—, el régimen cubano se aferra a la supervivencia en medio de una asfixia económica crónica. La maniobra no solo ha unificado a la comunidad internacional en contra de Washington en el Consejo de Seguridad, sino que deja a la Casa Blanca políticamente aislada frente a sus propios aliados tradicionales europeos.",
+    "region": "América Latina y Caribe",
+    "tags": [
+      "smoke_detector",
+      "diplomacy_translator"
+    ],
+    "is_radar_personal": true,
+    "estimated_read_min": 5,
+    "chapter_info": {
+      "storyline_id": "cuba_us_escalation_2026",
+      "chapter_number": 2,
+      "storyline_title": "El giro militar de Washington en el Caribe y el pulso con La Habana",
+      "recap_before": "EE. UU. ejecuta bombardeos aéreos contra objetivos navales en La Habana bajo pretextos de seguridad no verificados. La medida provoca la ruptura diplomática de Cuba, el rechazo de los aliados europeos y un pulso político inminente en el Congreso estadounidense."
+    },
+    "sections": [
+      {
+        "subtitle": "El fantasma de los drones y la maquinaría de justificación geopolítica",
+        "body": "Todo relato intervencionista necesita una coartada de seguridad nacional, y la administración Trump ha rescatado el argumentario clásico para justificar el bombardeo contra el astillero naval cubano. La Casa Blanca asegura que La Habana estaba desarrollando un programa de drones altamente peligrosos con capacidad de amenazar directamente Florida, llegando a deslizar conexiones técnicas con Teherán. Sin embargo, analistas de defensa y expertos en armamento militar han calificado las pruebas fotográficas presentadas de rudimentarias y obsoletas, comparándolas con tecnología de uso comercial modificada más que con una amenaza existencial para una superpotencia.\n\nEn paralelo, filtraciones recientes apuntan a que el propio Trump habría consumido inteligencia facilitada por agencias israelíes para dar credibilidad a un escenario que muchos diplomáticos en Washington tachan de delirio tropical. La realidad económica y militar de la isla caribeña, sumida en apagones crónicos, escasez de combustible y una obsolescencia industrial galopante, choca frontalmente con la imagen de potencia militar ofensiva que intenta proyectar el despacho oval para justificar la agresión ante la opinión pública estadounidense."
+      },
+      {
+        "subtitle": "Soledad en la ONU y el aplauso de la ultraderecha hemisférica",
+        "body": "Si el objetivo de Washington era sumar apoyos internacionales bajo el paraguas del ansiado 'Escudo de las Américas', el tiro ha salido por la culata en el plano multilateral. Durante una sesión de emergencia del Consejo de Seguridad de la ONU, potencias como Rusia y China tacharon la acción de flagrante violación del derecho internacional, mientras que socios tradicionales de EE. UU. como el Reino Unido, Francia y Alemania optaron por un distanciamiento prudente y severas críticas. El secretario general de la ONU, António Guterres, no dudó en calificar el ataque de ilegal.\n\nEn la otra orilla, la respuesta reflejó las profundas fracturas ideológicas del continente. Durante una cena organizada en Mar-a-Lago para cortejar a sus aliados regionales, Trump encontró el respaldo entusiasta de figuras como el presidente argentino Javier Milei, apostando por una cruzada destinada a 'eliminar el comunismo del hemisferio'. No obstante, la cita cojeó por la ausencia de varios mandatarios clave de la región, evidenciando que el alineamiento automático con los bombardeos estadounidenses ya no genera el consenso sumiso de épocas pasadas."
+      },
+      {
+        "subtitle": "El frente interno: la trampa de Marco Rubio y el muro del Congreso",
+        "body": "A nivel doméstico, la ofensiva contra Cuba pone a prueba la arquitectura de poder en Washington y las ambiciones políticas de figuras clave como el secretario de Estado, Marco Rubio. Con décadas de campaña personal contra el régimen castrista, Rubio asume un coste político elevado de cara a una hipotética carrera presidencial en 2028, polarizando aún más a la clase política estadounidense. La jugada del ejecutivo choca de bruces con el calendario legislativo y la composición del Capitolio.\n\nLa próxima batalla librada por la Casa Blanca no será solo en las costas caribeñas, sino en las comisiones del Congreso, donde los demócratas preparan la implementación de una resolución de poderes de guerra destinada a recortar el margen de maniobra de la presidencia para desplegar acciones armadas en el extranjero. Mientras Trump necesita desesperadamente vender una victoria exterior contundente para desatascar un año de estancamiento negociador con La Habana, el régimen cubano aplica su manual histórico de resistencia, apostando a que el desgaste económico y la presión legal interna terminen por maniatar a la superpotencia antes de que la isla colapse definitivamente."
+      }
+    ],
+    "timeline": [
+      {
+        "date": "28 de diciembre de 2026",
+        "event": "Fuerzas de EE. UU. ejecutan ataques aéreos contra una instalación militar y un astillero en La Habana."
+      },
+      {
+        "date": "29 de diciembre de 2026",
+        "event": "La ONU convoca una reunión de emergencia del Consejo de Seguridad, donde el ataque es duramente condenado."
+      },
+      {
+        "date": "30 de diciembre de 2026",
+        "event": "Expertos militares y analistas independientes cuestionan la validez de las pruebas sobre el supuesto programa de drones cubano."
+      },
+      {
+        "date": "30 de diciembre de 2026",
+        "event": "Donald Trump defiende la ofensiva durante una cena en Mar-a-Lago ante líderes latinoamericanos afines como Javier Milei."
+      }
+    ],
+    "actors_table": [
+      {
+        "actor": "Donald Trump",
+        "stance": "Defiende el bombardeo como un paso necesario para expulsar el comunismo y neutralizar amenazas.",
+        "wins_or_loses": "Gana proyección de mano dura ante su base, pero pierde capital diplomático global."
+      },
+      {
+        "actor": "Gobierno de Cuba",
+        "stance": "Denuncia una agresión imperialista ilegítima y busca la supervivencia del sistema político.",
+        "wins_or_loses": "Gana solidaridad internacional y discurso de resistencia, pero pierde infraestructura crítica."
+      },
+      {
+        "actor": "Aliados Europeos (Reino Unido, Francia, Alemania)",
+        "stance": "Condenan o se distancian del ataque por considerarlo una violación del derecho internacional.",
+        "wins_or_loses": "Pierden confianza en la predictibilidad de la seguridad hemisferica de Washington."
+      },
+      {
+        "actor": "Congreso de EE. UU. (Oposición demócrata)",
+        "stance": "Impulsa resoluciones para frenar unilateralismos y recortar poderes de guerra presidenciales.",
+        "wins_or_loses": "Busca limitar jurídicamente al ejecutivo ante la falta de autorización congresual."
+      }
+    ],
+    "pull_quote": "El ataque de Trump busca destrabar un año de negociaciones estancadas con el régimen cubano, pero ha convertido a Washington en un paria temporal en el Consejo de Seguridad de la ONU.",
+    "double_compass": {
+      "political": {
+        "left_count": 2,
+        "center_count": 3,
+        "right_count": 0
+      },
+      "geographic": {
+        "west_angle": "Enfoque centrado en la legalidad internacional, las dudas sobre la inteligencia militar de EE. UU. y el impacto en la estabilidad de la región americana.",
+        "non_west_angle": "Lectura desde el sur global y potencias como Rusia y China que denuncian el unilateralismo de Washington.",
+        "lenses_present": [
+          "west",
+          "global_south",
+          "asia",
+          "economics"
+        ]
+      },
+      "perspectives": {
+        "left_angle": "Cuestionamiento profundo de las pruebas aportadas por la Casa Blanca, denunciando una agresión imperialista injustificada y un paralelismo fallido con el caso venezolano.",
+        "center_angle": "Análisis pragmático de los riesgos políticos de Marco Rubio, la soledad diplomática en la ONU y la presión asfixiante sobre la economía cubana.",
+        "right_angle": "Defensa sin matices de la intervención para erradicar el comunismo en el continente, respaldada por sectores de la ultraderecha latinoamericana."
+      },
+      "sources": [
+        {
+          "name": "The Guardian World",
+          "url": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
+          "political_bias": "left",
+          "geo_lens": "west"
+        },
+        {
+          "name": "Reuters World",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQVhLNlBlZ2ZfYnlxZEFMVV8wUXpGTl9wQmlYZUVfZzM4NW9CN0MxU0Frc1EzOEFzNXJrSWMybWJ6N1pGc0t3X2IxNHFWT1NWaEpCQ0Z0aHN4SlY0czVTSnJkQzA0ZXF1SFRHN3VsU3BkUXlGR3RwSkNiRGlyWGx2amdjeEhvQkJmU1BoTEk1UVdTVkdodzBDMzlCYXRpa19KNGtYWGhRY0doTnFBd09fSFo2ZUZUUGU0ZDU1bQ?oc=5",
+          "political_bias": "center",
+          "geo_lens": "west"
+        },
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/en/video/20261230-cubans-on-alert-as-fear-of-us-attacks-clouds-new-year-s-eve-preparations",
+          "political_bias": "center",
+          "geo_lens": "west"
+        },
+        {
+          "name": "NPR World",
+          "url": "https://www.npr.org/2026/12/30/nx-s1-6095287/experts-challenge-trumps-claims-about-cubas-drone-program-after-u-s-strike",
+          "political_bias": "left",
+          "geo_lens": "west"
+        },
+        {
+          "name": "Financial Times World",
+          "url": "https://www.ft.com/content/7b119ea3-322b-4245-82ff-5978c5077f46?syn-25a6b1a6=1",
+          "political_bias": "center",
+          "geo_lens": "economics"
+        }
+      ]
+    },
+    "what_to_watch": [
+      "La votación y el impacto real de la resolución de poderes de guerra impulsada por la oposición demócrata en el Congreso estadounidense.",
+      "La respuesta económica y diplomática de La Habana tras romper canales de entendimiento con la administración estadounidense.",
+      "El grado de cohesión real dentro del 'Escudo de las Américas' ante futuras acciones militares unilaterales de Washington."
+    ],
+    "glossary": [
+      {
+        "term": "Escudo de las Américas",
+        "definition": "Alianza de seguridad regional impulsada por Washington para alinear a gobiernos latinoamericanos afines bajo los intereses estratégicos de EE. UU."
+      },
+      {
+        "term": "Resolución de Poderes de Guerra",
+        "definition": "Mecanismo legislativo estadounidense diseñado para limitar la capacidad del presidente de ordenar acciones militares en el extranjero sin autorización expresa del Congreso."
+      }
+    ]
+  },
+  "sections": {
+    "portada": [
+      {
+        "id": "portada-01-turkey-s400",
+        "section": "portada",
+        "kicker": "Giro militar en el Egeo",
+        "region": "Turquía / Estados Unidos",
+        "tags": [
+          "diplomacy",
+          "otan",
+          "rusia",
+          "eeuu"
+        ],
+        "is_radar_personal": false,
+        "estimated_read_min": 4,
+        "chapter_info": {
+          "storyline_id": "portada-01-turkey-s400",
+          "chapter_number": 1,
+          "storyline_title": "El giro geoestratégico de Ankara y la salida de los S-400 rusos",
+          "recap_before": ""
+        },
+        "headline": "Ankara da carpetazo a los S-400 rusos para asegurar el reencuentro militar con Washington",
+        "subheadline": "Turquía confirma la salida de los sistemas de misiles S-400 rusos, allanando el terreno para desbloquear la compra de los F-35 y redefinir su papel en el flanco sur de la OTAN.",
+        "quick_summary": "Turquía ha sacado de su territorio los controversiales sistemas antiaéreos rusos S-400. Este movimiento elimina el principal escollo que paralizaba la venta de cazas F-35 estadounidenses a Ankara.",
+        "facts_only": [
+          "El gobierno turco confirmó oficialmente que los sistemas S-400 ya no se encuentran en territorio nacional.",
+          "La adquisición original de estos misiles rusos en 2017 provocó la ira de Washington y la expulsión de Turquía del programa de cazas F-35.",
+          "Informes de prensa señalan que el armamento militar podría haber sido transferido hacia Indonesia.",
+          "La medida busca recomponer de forma drástica las alianzas estratégicas de Ankara en el flanco sur de la Alianza Atlántica."
+        ],
+        "deep_analysis": "La salida de los sistemas de misiles rusos S-400 del suelo turco no es un simple movimiento logístico, sino una jugada maestra de realpolitik firmada por Recep Tayyip Erdogan. Cuando Ankara compró el escudo antimisiles a Moscú hace unos años, prefirió asumir las sanciones económicas y el veto tecnológico de Estados Unidos antes que ceder a las presiones de la OTAN. Sin embargo, la factura geopolítica y la necesidad imperiosa de modernizar una fuerza aérea que se está quedando rezagada frente a sus vecinos han cambiado las prioridades del Palacio Presidencial.\n\nPara Washington, la presencia de tecnología militar rusa interconectada con los estándares de la OTAN representaba una vía de agua inaceptable en su ciberseguridad, motivo por el cual expulsaron a los ingenieros y pilotos turcos del codiciado programa de aviones furtivos F-35. Al deshacerse de los S-400 —presuntamente redirigiéndolos hacia terceros socios como Yakarta—, Turquía limpia la pizarra con el Pentágono y recupera el acceso a un mercado de defensa occidental que garantiza el equilibrio de poder en el Mediterráneo oriental y el mar Negro.\n\nDesde una perspectiva económica y de incentivos industriales, el mantenimiento de los cazas F-35 y la integración en las cadenas de suministro aeroespacial de Lockheed Martin suponen miles de millones de dólares para la industria turca de defensa, que actúa como subcontratista clave. A nadie se le escapa que la supervivencia política y económica de Ankara pasa por mantener a raya tanto las ambiciones del Kremlin como las exigencias de la Casa Blanca, jugando con habilidad en el alambre de la diplomacia transatlántica sin perder autonomía táctica.",
+        "pull_quote": "Ankara limpia la pizarra con Washington para recuperar el acceso a los cazas F-35 y modernizar su flanco en la OTAN.",
+        "real_world_impact": "Desbloquea contratos multimillonarios para la industria aeroespacial turca y reconfigura el equilibrio de fuerzas aéreas en el Mediterráneo y Oriente Medio.",
+        "smoke_detector": null,
+        "diplomacy_translator": {
+          "official_quote": "Hemos dado un paso técnico decisivo para resolver las divergencias bilaterales en materia de defensa.",
+          "plain_spanish": "Nos hemos quitado los misiles rusos de encima para que los estadounidenses nos vendan de una vez los aviones de combate."
+        },
+        "blindspot_label": null,
+        "double_compass": {
+          "political": {
+            "left_count": 1,
+            "center_count": 3,
+            "right_count": 0
+          },
+          "geographic": {
+            "west_angle": "Restauración de la interoperabilidad militar dentro de los estándares de la OTAN.",
+            "non_west_angle": "Búsqueda de alternativas de venta y tránsito para un sistema que incomodaba a los socios orientales y occidentales por igual.",
+            "lenses_present": [
+              "west"
+            ]
+          },
+          "perspectives": {
+            "left_angle": "El País subraya el alivio de las sanciones y el posible destino indonesio del material bélico.",
+            "center_angle": "Reuters, France 24 y DW enfocan la noticia como el fin de la disputa histórica con el Pentágono.",
+            "right_angle": "Silencio relativo en las terminales conservadoras puras, centradas en la seguridad nacional."
+          },
+          "sources": [
+            {
+              "name": "El País Internacional",
+              "url": "https://elpais.com/internacional/2026-12-30/turquia-comunica-a-estados-unidos-que-los-misiles-rusos-s-400-ya-han-salido-de-su-territorio.html",
+              "political_bias": "left",
+              "geo_lens": "west"
+            },
+            {
+              "name": "Reuters World",
+              "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQM1VoRVRwMmNGX0U4ZVhSTy1YelUzcUN0ajN6WndZemNvWEdLQzdlU1g5anlMOEVmSjItRDRlTDVXTzZ0dHhnR1A0OFAxWDRjaVJqRGdmelQwWnI0RFJ3eUFNR0RFdm8zQWt5VzlOQm1fX3hTSVBIeU4zbGYxb3cyMzE3Qm5XNVFkWjRySFJoTU1iLTR3MmwtS1JDUHUzQWNVRk9RT2lLVUw3Yy16NV9kcmhYbENKZ1lD?oc=5",
+              "political_bias": "center",
+              "geo_lens": "west"
+            },
+            {
+              "name": "France 24",
+              "url": "https://www.france24.com/en/europe/20261230-turkey-removes-russian-s-400s-in-major-step-towards-ending-us-dispute",
+              "political_bias": "center",
+              "geo_lens": "west"
+            },
+            {
+              "name": "Deutsche Welle Top Stories",
+              "url": "https://www.dw.com/en/turkey-s-russian-s-400s-out-of-country-clearing-way-for-us-f-35-deal/a-80318841?maca=en-rss-en-top-1022-rdf",
+              "political_bias": "center",
+              "geo_lens": "west"
+            }
+          ]
+        },
+        "what_to_watch": [
+          "La confirmación oficial de la fecha de reingreso de Turquía en el programa de fabricación y compra de los F-35.",
+          "El anuncio definitivo del país receptor donde recalarán los sistemas de misiles S-400 exportados."
+        ],
+        "glossary": [
+          {
+            "term": "S-400 Triumf",
+            "definition": "Sistema de defensa antiaérea móvil de largo alcance desarrollado por Rusia, incompatible con los protocolos de seguridad de la OTAN."
+          },
+          {
+            "term": "Interoperabilidad",
+            "definition": "Capacidad de los sistemas militares de diferentes países aliados para operar conjuntamente sin fricciones técnicas."
+          }
+        ]
+      },
+      {
+        "id": "portada-02-ukraine-truce-strikes",
+        "section": "portada",
+        "kicker": "Guerra de desgaste energético",
+        "region": "Ucrania / Rusia",
+        "tags": [
+          "energia",
+          "europa_del_este",
+          "ucrania",
+          "rusia"
+        ],
+        "is_radar_personal": true,
+        "estimated_read_min": 4,
+        "chapter_info": {
+          "storyline_id": "portada-02-ukraine-truce-strikes",
+          "chapter_number": 1,
+          "storyline_title": "Ofensivas energéticas y treguas de invierno en Europa del Este",
+          "recap_before": ""
+        },
+        "headline": "Apagones masivos en Ucrania y tregua de Año Nuevo bajo el fuego cruzado",
+        "subheadline": "Bombardeos rusos masivos contra infraestructuras energéticas de Ucrania justo antes del alto el fuego de 48 horas y un gran intercambio de prisioneros. Quién gana y quién pierde en el desgaste energético de Kiev.",
+        "quick_summary": "Rusia ha lanzado una andanada de más de 50 misiles y 350 drones contra instalaciones críticas ucranianas, dejando sin luz ni agua a múltiples regiones y atrapando a mineros bajo tierra horas antes de una tregua temporal.",
+        "facts_only": [
+          "El ataque masivo ruso incluyó más de 50 misiles y unos 350 drones contra diversos óblasts ucranianos y la capital, Kiev.",
+          "Los bombardeos provocaron cortes totales de electricidad en Járkov y otras regiones, dejando a cientos de mineros atrapados temporalmente bajo tierra.",
+          "El asalto se produce de manera simultánea a la preparación de un canje de 700 prisioneros de guerra en total entre Moscú y Kiev.",
+          "La tregua acordada abarca un periodo limitado de 48 horas con motivo de las festividades de Año Nuevo."
+        ],
+        "deep_analysis": "La lógica militar detrás de los bombardeos masivos contra la red eléctrica ucraniana en pleno invierno responde a una estrategia puramente de desgaste asimétrico. A Moscú le importa poco el coste diplomático puntual de reventar subestaciones y centrales hidráulicas si con ello consigue doblar la resistencia moral de la retaguardia civil y obligar a Kiev a desviar recursos antiaéreos escasos hacia la defensa de ciudades en lugar de proteger el frente de combate. La andanada de más de 350 drones y medio centenar de misiles ejecutada horas antes de la tregua navideña demuestra que el Kremlin utiliza los altos el fuego tácticos como mera pausa operativa para reorganizar sus vectores de ataque.\n\nPor el lado ucraniano, el impacto sobre la infraestructura civil es devastador. Con la ciudad de Járkov a oscuras y cientos de mineros atrapados en los pozos subterráneos debido a los apagones, el coste humano de la contienda se dispara de nuevo. Sin embargo, la contrapartida inmediata es la materialización de un canje de prisioneros que devuelve a casa a 700 soldados de cada bando, un recordatorio de que las únicas negociaciones que avanzan sobre el terreno son aquellas donde el intercambio de carne de cañón cotiza al mismo valor para ambos contendientes.\n\nA nivel macroeconómico, esta guerra de infraestructuras obliga a los aliados occidentales a mantener una costosa inyección de generadores, equipos de alta tensión y ayuda financiera de emergencia para evitar el colapso total de la red de calefacción ucraniana. Cada transformador destruido es una factura más que entra en los presupuestos de la Unión Europea y Estados Unidos, demostrando que el conflicto energético se libra tanto en las salas de calderas de Kiev como en los ministerios de hacienda occidentales.",
+        "pull_quote": "El Kremlin utiliza los altos el fuego de 48 horas como una mera pausa operativa tras vaciar sus arsenales de drones sobre la red eléctrica.",
+        "real_world_impact": "Incrementa la presión financiera sobre los aliados europeos para financiar la reconstrucción constante de la red eléctrica ucraniana.",
+        "smoke_detector": {
+          "sensational_headline": "¡Rusia destruye por completo toda la red eléctrica de Ucrania en un ataque histórico sin precedentes!",
+          "reality_check": "Los bombardeos causaron apagones masivos y dejaron a mineros atrapados, pero las infraestructuras críticas sufren daños recurrentes que son reparados de manera sistemática por los operarios ucranianos."
+        },
+        "diplomacy_translator": null,
+        "blindspot_label": null,
+        "double_compass": {
+          "political": {
+            "left_count": 2,
+            "center_count": 4,
+            "right_count": 0
+          },
+          "geographic": {
+            "west_angle": "Enfoque centrado en la crisis humanitaria, el impacto en la capital y el colapso temporal de los servicios básicos.",
+            "non_west_angle": "Atención especial desde el Sur Global y Asia al canje masivo de prisioneros y a la logística de los cortes eléctricos en regiones industriales.",
+            "lenses_present": [
+              "asia",
+              "economics",
+              "global_south",
+              "middle_east",
+              "west"
+            ]
+          },
+          "perspectives": {
+            "left_angle": "The Hindu y Al Jazeera destacan el sufrimiento civil directo, los mineros atrapados y el balance de víctimas mortales.",
+            "center_angle": "France 24, BBC y Financial Times recalcan la simultaneidad de los ataques energéticos con la tregua y el intercambio de prisioneros.",
+            "right_angle": "Perspectivas de seguridad y defensa enfocadas en la efectividad de las defensas aéreas frente a enjambres masivos de drones."
+          },
+          "sources": [
+            {
+              "name": "France 24",
+              "url": "https://www.france24.com/en/russian-barrage-hits-ukraine-hours-before-new-year-truce",
+              "political_bias": "center",
+              "geo_lens": "west"
+            },
+            {
+              "name": "BBC News World",
+              "url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
+              "political_bias": "center",
+              "geo_lens": "west"
+            },
+            {
+              "name": "Financial Times World",
+              "url": "https://www.ft.com/content/dbae4c55-6e23-4605-9f81-a8155e555f5e",
+              "political_bias": "center",
+              "geo_lens": "economics"
+            },
+            {
+              "name": "Africanews",
+              "url": "http://www.africanews.com/2026/12/30/russia-and-ukraine-to-swap-hundreds-more-prisoners-of-war/",
+              "political_bias": "center",
+              "geo_lens": "global_south"
+            },
+            {
+              "name": "The Hindu International",
+              "url": "https://www.thehindu.com/news/international/ukraine-miners-trapped-by-blackout-rescue-efforts-underway/article71872049.ece",
+              "political_bias": "left",
+              "geo_lens": "asia"
+            },
+            {
+              "name": "Al Jazeera English",
+              "url": "https://www.aljazeera.com/news/2026/12/30/russian-attacks-on-ukraine-kill-at-least-one-trap-miners-underground?traffic_source=rss",
+              "political_bias": "left",
+              "geo_lens": "middle_east"
+            }
+          ]
+        },
+        "what_to_watch": [
+          "El grado de cumplimiento efectivo de la tregua de 48 horas en los distintos sectores del frente.",
+          "La velocidad de reposición de los transformadores eléctricos y el restablecimiento del suministro en Járkov y Kiev."
+        ],
+        "glossary": [
+          {
+            "term": "Guerra de desgaste",
+            "definition": "Estrategia militar en la que un bando intenta agotar las reservas materiales y morales del enemigo mediante ataques continuados de alta intensidad."
+          },
+          {
+            "term": "Canje de prisioneros",
+            "definition": "Intercambio simultáneo de combatientes capturados regulado por acuerdos bilaterales humanitarios entre los beligerantes."
+          }
+        ]
+      },
+      {
+        "id": "portada-03-south-china-sea-runway",
+        "section": "portada",
+        "kicker": "Dominio aeronaval asiático",
+        "region": "Mar de China Meridional / Vietnam",
+        "tags": [
+          "rutas_maritimas",
+          "china",
+          "vietnam",
+          "asia"
+        ],
+        "is_radar_personal": true,
+        "estimated_read_min": 4,
+        "chapter_info": {
+          "storyline_id": "portada-03-south-china-sea-runway",
+          "chapter_number": 1,
+          "storyline_title": "Militarización y dominio logístico en el mar de China Meridional",
+          "recap_before": ""
+        },
+        "headline": "Pekín ultima una nueva pista militar en el mar de China Meridional para cercar a Vietnam",
+        "subheadline": "Imágenes de satélite confirman el avance del arrecife Antelope. Pekín consolida su dominio aeronaval en rutas comerciales vitales mientras la ASEAN vigila con cautela.",
+        "quick_summary": "Nuevas imágenes de satélite muestran que China finalizará en 2027 una pista de aterrizaje militar de dos millas en el arrecife Antelope, reforzando su proyección de poder frente a las costas de Vietnam.",
+        "facts_only": [
+          "Las obras en el arrecife Antelope avanzan a ritmo constante para completar una pista de dos millas en el año 2027.",
+          "La nueva base militar insular se encuentra a menos de 200 millas de las costas de Vietnam.",
+          "El proyecto consolida el control de Pekín sobre una de las arterias de navegación comercial más transitadas del planeta.",
+          "Expertos militares señalan que la infraestructura busca coaccionar a Hanói y proyectar fuerza sobre el sudeste asiático."
+        ],
+        "deep_analysis": "La construcción acelerada de una pista de aterrizaje militar de dos millas en el arrecife Antelope es un recordatorio de que la geopolítica moderna se escribe con hormigón y dragas en alta mar. Pekín no necesita librar batallas navales abiertas para ganar terreno en el mar de China Meridional; le basta con transformar cayos y arrecifes disputados en fortalezas insulares insumergibles. A menos de 200 millas náuticas de Vietnam, esta nueva infraestructura aeronaval funcionará como un portaviones fijo dotado de cazas y baterías de misiles capaces de barrer cualquier intento de Hanói por disputar el control de los ricos bancos de pesca y los yacimientos energéticos submarinos.\n\nDesde el punto de vista de las rutas comerciales globales, el movimiento de Pekín ahoga aún más cualquier pretensión de soberanía compartida amparada por la Convención de la ONU sobre el Derecho del Mar. Por estas aguas transita una tercera parte del comercio marítimo mundial, equivalente a billones de dólares en mercancías, semiconductores y materias primas energéticas. Al colocar pistas aéreas estratégicas en puntos clave, el gigante asiático diseña un paraguas de exclusión militar que obliga a los petroleros y portacontenedores a navegar bajo la atenta mirada de los radares chinos.\n\nLa respuesta de la Asociación de Naciones del Sudeste Asiático (ASEAN) oscila entre la prudencia económica y la incomodidad diplomática. Vietnam, principal damnificado directo por esta expansión militar, carece de la pegada naval necesaria para competir con los presupuestos de defensa del gigante vecino. Mientras tanto, Washington observa cómo el tablero marítimo asiático se va cerrando palmo a palmo, demostrando que la supremacía logística en las cadenas de suministro globales se decide muy lejos de los despachos occidentales.",
+        "pull_quote": "Pekín transforma arrecifes remotos en portaviones fijos para dictar las reglas de navegación en las arterias del comercio mundial.",
+        "real_world_impact": "Consolida el control de Pekín sobre las rutas marítimas del sudeste asiático, incrementando la vulnerabilidad del tráfico comercial internacional.",
+        "smoke_detector": null,
+        "diplomacy_translator": null,
+        "blindspot_label": null,
+        "double_compass": {
+          "political": {
+            "left_count": 1,
+            "center_count": 0,
+            "right_count": 0
+          },
+          "geographic": {
+            "west_angle": "Análisis occidental centrado en la amenaza a la libre navegación y la coacción geopolítica sobre Vietnam.",
+            "non_west_angle": "Consolidación de infraestructuras soberanas en territorios reclamados por múltiples actores del arco asiático.",
+            "lenses_present": [
+              "west"
+            ]
+          },
+          "perspectives": {
+            "left_angle": "The Guardian detalla los avances cartográficos y satelitales, advirtiendo sobre el impacto directo en la seguridad de Hanói.",
+            "center_angle": "Sin cobertura significativa en agencias de centro en este clúster concreto.",
+            "right_angle": "Enfoque de disuasión militar y control estratégico de cuellos de botella comerciales."
+          },
+          "sources": [
+            {
+              "name": "The Guardian World",
+              "url": "https://www.theguardian.com/world/2026/dec/30/china-nearing-completion-military-runway-disputed-south-china-sea",
+              "political_bias": "left",
+              "geo_lens": "west"
+            }
+          ]
+        },
+        "what_to_watch": [
+          "El ritmo de asfaltado final de la pista en el arrecife Antelope de cara a su operatividad prevista para 2027.",
+          "Las posibles reacciones diplomáticas y patrullajes de respuesta por parte de Vietnam y otros estados ribereños de la ASEAN."
+        ],
+        "glossary": [
+          {
+            "term": "Arrecife Antelope",
+            "definition": "Formación coralina en disputa situada en el mar de China Meridional, actualmente militarizada por la República Popular China."
+          },
+          {
+            "term": "Proyección de poder",
+            "definition": "Capacidad de una nación para desplegar y mantener su fuerza militar fuera de sus fronteras nacionales."
+          }
+        ]
+      },
+      {
+        "id": "portada-04-bangladesh-crackdown",
+        "section": "portada",
+        "kicker": "Inestabilidad en el subcontinente",
+        "region": "Bangladesh / India",
+        "tags": [
+          "asia",
+          "seguridad",
+          "fronteriza",
+          "transicion"
+        ],
+        "is_radar_personal": false,
+        "estimated_read_min": 4,
+        "chapter_info": {
+          "storyline_id": "c_bangladesh_hasina_return",
+          "chapter_number": 2,
+          "storyline_title": "Transición de poder y tensiones fronterizas en el sur de Asia",
+          "recap_before": "El frustrado retorno de Sheikh Hasina desata disturbios mortales y colapsa el comercio fronterizo con India. Nueva Delhi afronta un dilema diplomático entre sus aliados históricos y el nuevo arco de poder en Daca."
+        },
+        "headline": "Daca despliega una ofensiva de seguridad tras el intento de retorno fallido de Hasina",
+        "subheadline": "El gobierno interino de Bangladesh blinda las fronteras e intensifica los controles tras los disturbios, situando a Nueva Delhi en un dilema diplomático con sus vecinos.",
+        "quick_summary": "Las autoridades interinas de Bangladesh han puesto en marcha una amplia ofensiva de seguridad para erradicar lo que denominan 'terrorismo', tras los altercados provocados por el intento de regreso de la exmandataria Sheikh Hasina.",
+        "facts_only": [
+          "El gobierno interino de Bangladesh ha ordenado una severa batida policial tras los disturbios desatados por el frustrado retorno de Sheikh Hasina.",
+          "La operación persigue la eliminación de células opositoras y elementos calificados como terroristas por el nuevo ejecutivo.",
+          "El episodio ha abierto un agrio enfrentamiento diplomático entre Daca y Nueva Delhi, donde Hasina mantiene refugio y vínculos históricos.",
+          "Los controles fronterizos entre India y Bangladesh se han visto reforzados para evitar infiltraciones y colapsos comerciales."
+        ],
+        "deep_analysis": "La crisis política en Bangladesh tras el derrocamiento y posterior intento de regreso de Sheikh Hasina ha entrado en una fase de endurecimiento autoritario por parte del gobierno interino. La necesidad de justificar redadas masivas bajo el paraguas de la seguridad nacional responde a la fragilidad de un ejecutivo que teme que las bases leales a la ex primera ministra aprovechen el descontento socioeconómico para desestabilizar las instituciones. Al catalogar cualquier conato de protesta como una amenaza terrorista, Daca blinda su narrativa de transición, pero arriesga con polarizar aún más a una sociedad ya fracturada.\n\nPara la India de Narendra Modi, el sainete diplomático es mayúsculo. Acoger en su territorio a una aliada histórica como Hasina mientras el nuevo gobierno interino en Daca exige su entrega o cese de actividad política coloca a Nueva Delhi en un callejón sin salida geopolítico. La frontera común de más de 4.000 kilómetros es una arteria vital para el comercio textil y el suministro eléctrico regional. Si las tensiones de seguridad escalan, el cierre de pasos fronterizos estrangulará las cadenas de suministro locales y perjudicará los intereses económicos de los estados indios fronterizos.\n\nEn última instancia, el pulso refleja la dificultad de gestionar transiciones post-autoritarias en el sur de Asia sin que las represalias políticas paralicen la economía. Mientras Daca limpia las calles de opositores bajo la excusa antiterrorista, Nueva Delhi sopesa si su lealtad a los viejos líderes compensa el coste de enemistarse con la nueva guardia que controla el delta del Ganges.",
+        "pull_quote": "El gobierno interino blinda las fronteras y lanza redadas masivas mientras Nueva Delhi sufre un doloroso dilema con su antigua aliada.",
+        "real_world_impact": "Genera cuellos de botella en el comercio fronterizo textil y eléctrico entre India y Bangladesh, afectando a la estabilidad económica regional.",
+        "smoke_detector": null,
+        "diplomacy_translator": null,
+        "blindspot_label": null,
+        "double_compass": {
+          "political": {
+            "left_count": 1,
+            "center_count": 2,
+            "right_count": 0
+          },
+          "geographic": {
+            "west_angle": "Cobertura institucional centrada en los riesgos de seguridad interior y el pulso diplomático con Nueva Delhi.",
+            "non_west_angle": "Perspectiva regional sobre la agitación en el delta del Ganges y la protección de intereses políticos en el subcontinente.",
+            "lenses_present": [
+              "middle_east",
+              "west"
+            ]
+          },
+          "perspectives": {
+            "left_angle": "Al Jazeera subraya los operativos de seguridad interior y las justificaciones del gobierno interino frente a la disidencia.",
+            "center_angle": "Reuters y DW inciden en el enfrentamiento diplomático directo entre India y Bangladesh por el estatus de Hasina.",
+            "right_angle": "Perspectivas de orden público y control estricto de fronteras para contener riesgos de inestabilidad regional."
+          },
+          "sources": [
+            {
+              "name": "Al Jazeera English",
+              "url": "https://www.aljazeera.com/news/2026/12/30/bangladesh-launches-security-crackdown-after-sheikh-hasinas-failed-return?traffic_source=rss",
+              "political_bias": "left",
+              "geo_lens": "middle_east"
+            },
+            {
+              "name": "Reuters World",
+              "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPZ1RSSWpfbUxwVHh3dUs0blFlZlNzT3hWdWpDLU5acVBfYVp3bzk4RmEtaVJ3SVBZcGNTRXhFQlFvMU4wNzdoQTFmS0V3czBZX2hwX19MQnVhZnpUMEJmS1NVdy13VHEydmNVVTdJMEZpWDhnOXFKVTZJN1FIbkd1UTFrRTA1UlJ6aks5NE5NN0N1eXk0VTBqM2ZXN2prbVpQUGxQUmjjUkM1OXlucVhuY1N0clRpRVdiUmg0cElQdTRhWFBWeFFTM21CQkxCLVE?oc=5",
+              "political_bias": "center",
+              "geo_lens": "west"
+            },
+            {
+              "name": "Deutsche Welle Top Stories",
+              "url": "https://www.dw.com/en/india-bangladesh-spar-over-hasina-s-bid-to-return/live-80318117?maca=en-rss-en-top-1022-rdf",
+              "political_bias": "center",
+              "geo_lens": "west"
+            }
+          ]
+        },
+        "what_to_watch": [
+          "El alcance y duración de las redadas de seguridad ordenadas por el gobierno interino en las principales ciudades bangladesíes.",
+          "La evolución de los pasos fronterizos terrestres y el impacto en los flujos comerciales con India."
+        ],
+        "glossary": [
+          {
+            "term": "Gobierno interino",
+            "definition": "Administración temporal establecida para gestionar el Estado tras la caída o dimisión abrupta de un ejecutivo titular."
+          },
+          {
+            "term": "Subcontinente indio",
+            "definition": "Región geográfica del sur de Asia que comprende a India, Pakistán, Bangladés, Nepal y otros estados colindantes."
+          }
+        ]
+      }
+    ],
+    "mercados": [
+      {
+        "id": "mercados-01-spain-ai-gigafactory",
+        "section": "mercados",
+        "kicker": "INFRAESTRUCTURA TECNOLÓGICA",
+        "region": "España",
+        "tags": [
+          "RADAR PERSONAL (semiconductores)",
+          "IA",
+          "Cataluña"
+        ],
+        "is_radar_personal": true,
+        "estimated_read_min": 4,
+        "chapter_info": {
+          "storyline_id": "mercados-01-spain-ai-gigafactory",
+          "chapter_number": 1,
+          "storyline_title": "Infraestructuras de IA y gigafactorías en el sur de Europa",
+          "recap_before": "España replantea su estrategia tecnológica inicial para pasar de un modelo difuso a una ubicación industrial prioritaria."
+        },
+        "headline": "España reorienta su gran apuesta por la IA y propone Móra la Nova para la gigafactoría",
+        "subheadline": "El Ejecutivo aparca el proyecto multisede para concentrar esfuerzos en Tarragona, sin cerrar del todo la puerta a Madrid.",
+        "quick_summary": "El Gobierno español modifica su plan inicial sobre la gigafactoría de inteligencia artificial, apostando por Móra la Nova como epicentro industrial y tecnológico, compitiendo directamente en el mercado europeo de centros de datos.",
+        "facts_only": [
+          "El Ejecutivo español ha propuesto formalmente la localidad tarraconense de Móra la Nova para albergar la gigafactoría de IA.",
+          "La nueva estrategia abandona el concepto puramente multisede anunciado en fases anteriores para concentrar recursos.",
+          "La opción de la Comunidad de Madrid se mantiene abierta de forma complementaria dentro del planteamiento industrial."
+        ],
+        "deep_analysis": "La carrera por dominar la infraestructura de inteligencia artificial en Europa ha dejado atrás las promesas políticas de reparto equitativo para entrar en la fría y dura realidad del suelo industrial, la energía y el agua. El Gobierno español ha decidido pivotar desde el modelo multisede inicial —aquel en el que todos querían cortar una cinta inaugural— hacia una ubicación concreta en Móra la Nova, Cataluña. ¿Quién pone la pasta y quién se forra? En este tablero, los gigantes tecnológicos globales buscan ubicaciones baratas con acceso directo a redes de alta tensión y refrigeración masiva, mientras los gobiernos locales compiten por atraer inversiones milmillonarias que prometen empleo cualificado y tracción para el sector semiconductor y de supercomputación.\n\nEl problema de los centros de datos masivos no es construir los galpones, sino alimentarlos. Un clúster de supercomputación para IA consume tanta electricidad como una ciudad mediana y exige garantías de suministro ininterrumpido. Al focalizar el proyecto en Tarragona, el Ejecutivo busca aprovechar sinergias energéticas y logísticas, pero también se arriesga a encender guerras intestinas entre autonomías sobre dónde recalan los fondos públicos y europeos. Madrid, que no piensa ceder terreno en el ecosistema digital, sigue en la recámara manteniendo viva su propia candidatura complementaria, demostrando que en el capitalismo de Estado moderno, descentralizar el gasto a menudo significa duplicar costes.\n\nAterrizar esta macroeconomía al mundo real significa entender que las gigafactorías de IA no reparten suculentos dividendos en el bar de la esquina, sino que transforman radicalmente el mercado inmobiliario local, tensionan las redes eléctricas regionales y exigen una reconversión brutal de la formación profesional. Si España quiere dejar de ser un mero consumidor de tecnología estadounidense y asiática para convertirse en el 'data center' de Europa meridional, necesitará algo más que buenas intenciones sobre plano: hará falta una alianza férrea entre capital privado y seguridad energética que evite que estos proyectos se queden en meros titulares de telediario.",
+        "pull_quote": "Los gigantes tecnológicos buscan ubicaciones con acceso directo a redes de alta tensión, dejando atrás los repartos políticos equitativos.",
+        "real_world_impact": "¿Y esto cómo se nota en el mundo real? En la factura eléctrica a medio plazo, la presión sobre las redes de transporte de energía de alta tensión y en la revalorización del suelo industrial y residencial en los municipios elegidos, que verán cambiar su tejido económico tradicional hacia los servicios tecnológicos avanzados.",
+        "smoke_detector": null,
+        "diplomacy_translator": null,
+        "blindspot_label": null,
+        "double_compass": {
+          "political": {
+            "left_count": 1,
+            "center_count": 0,
+            "right_count": 0
+          },
+          "geographic": {
+            "west_angle": "España busca posicionarse como el hub digital de referencia en el sur de Europa frente a la competencia de los socios comunitarios.",
+            "non_west_angle": "La dependencia de proveedores tecnológicos externos condiciona el diseño de estas infraestructuras locales.",
+            "lenses_present": []
+          },
+          "perspectives": {
+            "left_angle": "El Estado debe intervenir directamente y planificar la ubicación para asegurar cohesión territorial y retorno público.",
+            "center_angle": "La inversión privada requiere agilidad burocrática y terrenos con costes competitivos sin interferencias políticas.",
+            "right_angle": "La descentralización excesiva diluye el impacto industrial; se debe apostar por los hubs más eficientes sin complejos."
+          },
+          "sources": [
+            {
+              "name": "Cinco Días",
+              "url": "https://elpais.com/economia/2026-12-30/espana-propone-mora-la-nova-para-la-gigafactoria-de-ia-y-deja-abierta-la-opcion-de-madrid.html",
+              "political_bias": "left",
+              "geo_lens": "economics"
+            }
+          ]
+        },
+        "what_to_watch": [
+          "La firma de los acuerdos definitivos de financiación y los plazos de ejecución de las obras en Móra la Nova.",
+          "La reacción de la Comunidad de Madrid y otros gobiernos autonómicos ante la concentración de la inversión."
+        ],
+        "glossary": [
+          {
+            "term": "Gigafactoría de IA",
+            "definition": "Centro masivo de procesamiento de datos equipado con miles de aceleradores y GPUs dedicados al entrenamiento de modelos de inteligencia artificial."
+          }
+        ]
+      },
+      {
+        "id": "mercados-02-gold-and-inflation",
+        "section": "mercados",
+        "kicker": "MERCADOS FINANCIEROS",
+        "region": "Global / España",
+        "tags": [
+          "RADAR PERSONAL (bancos_centrales)",
+          "Oro",
+          "Inflación",
+          "Fed"
+        ],
+        "is_radar_personal": true,
+        "estimated_read_min": 4,
+        "chapter_info": {
+          "storyline_id": "mercados-02-gold-and-inflation",
+          "chapter_number": 1,
+          "storyline_title": "Desajustes monetarios, tipos de interés y refugios de inversión",
+          "recap_before": "Los mercados cierran el año con el oro sufriendo su peor caída desde 2013 y el IPC español moderándose al 3,5%."
+        },
+        "headline": "El oro se desploma un 30% desde máximos y rompe las expectativas de refugio seguro",
+        "subheadline": "El metal precioso sufre su peor año desde 2013 por las subidas de tipos en EE. UU., mientras el IPC español cede al 3,5%.",
+        "quick_summary": "Los inversores que buscaron refugio en el oro se han llevado un varapalo histórico. Un 30% de caída en plena resaca de tipos altos de la Reserva Federal descoloca a los mercados, que también digieren una inflación española estabilizada en el 3,5%.",
+        "facts_only": [
+          "El oro registra su peor ejercicio desde 2013, perdiendo más del 30% desde sus máximos históricos recientes.",
+          "La inflación en España se moderó al 3,5% en diciembre, impulsada principalmente por la caída de los carburantes.",
+          "Los mercados globales cotizan planos a la espera de conocer las actas de la Reserva Federal estadounidense."
+        ],
+        "deep_analysis": "Pocos dogmas económicos han hecho aguas de forma tan sonada como el mito del oro como refugio infalible contra la tormenta. Cuando el dinero cuesta caro y los tipos de interés reales se mantienen elevados en Estados Unidos, tener lingotes guardados en una cámara acorazada deja de ser un negocio brillante para convertirse en un pozo sin fondo de coste de oportunidad. ¿Quién paga el pato? Los pequeños ahorradores y fondos que entraron en la cúspide de la euforia alcista creyendo que el apocalipsis inflacionario iba a durar para siempre. Con la Reserva Federal manteniendo su mano dura y el dólar cerrando un año estelar, los inversores institucionales han preferido la liquidez y los bonos soberanos.\n\nEn la economía real doméstica, la gran noticia llega por el lado de la cesta de la compra y el depósito de gasolina. El IPC español ha cedido hasta el 3,5% en diciembre gracias al abaratamiento de los carburantes, un alivio temporal que no oculta el hecho de que la vida se ha encarecido estructuralmente en los últimos tres años. Los bancos centrales lo saben y por eso no van a regalar el dinero: las actas de la Fed que esperan los mercados confirmarán que la lucha contra la subida de precios no ha terminado de despejar todos sus fantasmas. Las bolsas globales navegan a la deriva hacia el cierre de año, atrapadas entre el vértigo de la inteligencia artificial y la resaca monetaria.\n\nPara el ciudadano de a pie, la combinación de un oro hundido y una inflación del 3,5% manda un mensaje cristalino: los cuentos de hadas financieros no existen. La macroeconomía global se rige por la ley de los incentivos del dinero caro. Cuando el banco central sube los tipos para enfriar la economía, el capital huye hacia activos que rentan intereses tangibles y abandona los valores refugio tradicionales. Quien ignore esta lógica básica en sus finanzas personales seguirá pagando comisiones a intermediarios que venden humo mientras el mercado ajusta las cuentas sin piedad.",
+        "pull_quote": "Cuando el dinero cuesta caro, tener lingotes en una cámara acorazada deja de ser un negocio brillante.",
+        "real_world_impact": "¿Y esto cómo se nota en el mundo real? En que llenar el depósito del coche duele algo menos gracias al respiro de los carburantes, pero la financiación de hipotecas y préstamos sigue tensionada porque los tipos de interés bancarios no van a volver al chollo del dinero gratis.",
+        "smoke_detector": {
+          "sensational_headline": "¡Caída histórica del oro! El fin definitivo de los metales preciosos y el colapso monetario global",
+          "reality_check": "No estamos ante el fin del oro, sino ante un clásico ajuste de mercado provocado por el coste de oportunidad frente a unos tipos de interés en EE. UU. que premian la liquidez y los bonos."
+        },
+        "diplomacy_translator": null,
+        "blindspot_label": null,
+        "double_compass": {
+          "political": {
+            "left_count": 1,
+            "center_count": 2,
+            "right_count": 0
+          },
+          "geographic": {
+            "west_angle": "Los mercados occidentales vigilan con lupa las decisiones de la Reserva Federal y la fortaleza del dólar.",
+            "non_west_angle": "Los flujos globales de materias primas reaccionan con volatilidad a las políticas monetarias de Washington.",
+            "lenses_present": []
+          },
+          "perspectives": {
+            "left_angle": "La persistencia de la inflación demuestra que la pérdida de poder adquisitivo exige proteger los salarios y el consumo interno.",
+            "center_angle": "Los mercados se estabilizan de forma racional a medida que los bancos centrales alcanzan su tasa terminal de tipos.",
+            "right_angle": "El desplome del oro evidencia que los inversores vuelven a confiar en los fundamentales del dólar y los activos productivos."
+          },
+          "sources": [
+            {
+              "name": "Cinco Días",
+              "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-30/la-bolsa-y-el-ibex-35.html",
+              "political_bias": "left",
+              "geo_lens": "economics"
+            },
+            {
+              "name": "Bloomberg Markets",
+              "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTEhrNWZPcVU2VkNFTW5kZzRHMkcxd084cjRPRUlxREFEdXRTdTVkam02d0E1eFVieDVRX0RGbDBTQkRUeGJBcDZFSUNNT0pqc1g3VTJ1YzNyNHVyRERlbTVYcTRfY1d1VFhLVjJjNW5iSUxEeFhlSXZISkJtU3BLSV9JYUZsZVpLcU44VFlIY1c2NlNI?oc=5",
+              "political_bias": "center",
+              "geo_lens": "economics"
+            },
+            {
+              "name": "Reuters World",
+              "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOX2ZFRTRnSWEybC1qbFg4bnlIa25fTmFJQTNLa2dobUlSRjBZay1JOTNJYVpCM2dMNE1QME9QLUxtNnNITzhoV2JScVZOV0RuMURhTk5UUVZoZjJ2NWJ3Z3d4TWJ5QjRFQkZzcHdUMWtwQzdhaTFzUm1Xby1ENVJUcG52OA?oc=5",
+              "political_bias": "center",
+              "geo_lens": "west"
+            }
+          ]
+        },
+        "what_to_watch": [
+          "La publicación de las actas de la Reserva Federal y las pistas sobre recortes de tipos en 2027.",
+          "La evolución de la subyacente del IPC en España para confirmar si la moderación de precios se consolida."
+        ],
+        "glossary": [
+          {
+            "term": "Coste de oportunidad",
+            "definition": "Renuncia a un beneficio económico al elegir una opción de inversión frente a otra que ofrece mayor rentabilidad segura."
+          }
+        ]
+      },
+      {
+        "id": "mercados-03-china-subsidies-auto",
+        "section": "mercados",
+        "kicker": "GIGANTE ASIÁTICO",
+        "region": "China",
+        "tags": [
+          "China",
+          "Automoción",
+          "Subsidios",
+          "PIB"
+        ],
+        "is_radar_personal": false,
+        "estimated_read_min": 4,
+        "chapter_info": {
+          "storyline_id": "mercados-03-china-subsidies-auto",
+          "chapter_number": 1,
+          "storyline_title": "Límites del modelo de estímulo industrial y de consumo en China",
+          "recap_before": "Pekín frena sus ayudas directas al consumo de vehículos mientras los economistas revisan a la baja el crecimiento del PIB para 2027."
+        },
+        "headline": "Pekín frena los subsidios 'cash-for-clunkers' ante los límites del estímulo fiscal interno",
+        "subheadline": "BYD y los fabricantes de VE rebotan en bolsa, pero la retirada de ayudas desvela la debilidad crónica del consumo chino.",
+        "quick_summary": "El modelo de subvenciones masivas para comprar coches en China empieza a mostrar costuras. Pekín recorta el plan 'cash-for-clunkers' mientras las previsiones apuntan a un frenazo del PIB hasta el 4,4% para 2027.",
+        "facts_only": [
+          "Las acciones de BYD y otros fabricantes chinos de vehículos eléctricos han rebotado temporalmente tras anuncios de nuevas ayudas puntuales.",
+          "Pekín ha decidido frenar parcialmente el programa de subsidios conocido como 'cash-for-clunkers' por agotamiento del margen fiscal.",
+          "Los economistas prevén que la tasa de crecimiento del PIB chino se decelere hasta el 4,4% de cara a 2027."
+        ],
+        "deep_analysis": "Añadir azúcar al café en vena funciona un rato, pero a la larga destroza el metabolismo. Eso es exactamente lo que le pasa a la economía china con sus paquetes de estímulo industrial. Los fabricantes de vehículos eléctricos y gigantes como BYD experimentan subidas bursátiles eufóricas cada vez que Pekín agita la varita de los subsidios, pero la realidad bajo el capó es mucho menos lustrosa. El Gobierno ha comenzado a frenar el conocido programa de ayudas 'cash-for-clunkers' porque las arcas públicas y los gobiernos locales ya no pueden permitirse financiar indefinidamente la compra masiva de automóviles mediante chequera estatal.\n\n¿Quién pone la pasta y quién se forra? Hasta ahora, el Estado chino ha subvencionado la sobrecapacidad industrial para inundar el mercado nacional y exportar el excedente a precio de saldo, provocando un cortocircuito comercial con Europa y Estados Unidos. Sin embargo, cuando el consumo interno se resiente y el sector inmobiliario sigue lastrando los balances de las familias, las ayudas públicas dejan de ser un motor de crecimiento sostenible para convertirse en un parche insostenible. Los analistas ya apuntan a que el crecimiento del PIB chino caerá al 4,4% en 2027, un frenazo monumental para los estándares a los que el gigante asiático nos tenía acostumbrados.\n\nAterrizar esta dinámica al mundo real demuestra que la superpotencia asiática no es inmune a las leyes de la gravedad económica. La obsesión por fabricar sin parar coches eléctricos que los propios ciudadanos, con su renta disponible estancada, no pueden absorber de forma orgánica obliga a Pekín a elegir entre más deuda galopante o aceptar un aterrizaje suave de su economía. Para los mercados occidentales, el mensaje es claro: la competencia feroz de los VE chinos seguirá presionando los márgenes, pero el gigante asiático afronta un lustro de digestión obligatoria de sus propios excesos industriales.",
+        "pull_quote": "Añadir azúcar al café en vena funciona un rato, pero subvencionar la sobrecapacidad industrial sin consumo interno destroza el metabolismo económico.",
+        "real_world_impact": "¿Y esto cómo se nota en el mundo real? En la estrategia comercial de los fabricantes europeos de automóviles, que observan cómo la sobreproducción china busca salida desesperada en los mercados exteriores ante el enfriamiento del consumo en su propio país.",
+        "smoke_detector": null,
+        "diplomacy_translator": null,
+        "blindspot_label": null,
+        "double_compass": {
+          "political": {
+            "left_count": 0,
+            "center_count": 3,
+            "right_count": 0
+          },
+          "geographic": {
+            "west_angle": "Occidente vigila con recelo la exportación del exceso de capacidad industrial china hacia los mercados internacionales.",
+            "non_west_angle": "Pekín ajusta sus palancas fiscales internas ante la desaceleración estructural de su modelo económico.",
+            "lenses_present": []
+          },
+          "perspectives": {
+            "left_angle": "El Estado debe mantener el apoyo industrial para garantizar el empleo y el liderazgo tecnológico frente a las sanciones occidentales.",
+            "center_angle": "Los subsidios prolongados distorsionan el mercado y obligan a una corrección fiscal inevitable ante la caída del crecimiento.",
+            "right_angle": "El modelo intervencionista chino choca contra sus propios límites de deuda y la falta de confianza del consumidor."
+          },
+          "sources": [
+            {
+              "name": "Nikkei Asia",
+              "url": "https://asia.nikkei.com/spotlight/electric-cars-in-china/byd-and-chinese-ev-stocks-rally-on-beijing-s-new-subsidies",
+              "political_bias": "center",
+              "geo_lens": "asia"
+            },
+            {
+              "name": "Nikkei Asia",
+              "url": "https://asia.nikkei.com/economy/china-s-gdp-growth-to-decelerate-to-4.4-in-2027-economists-say",
+              "political_bias": "center",
+              "geo_lens": "asia"
+            },
+            {
+              "name": "Bloomberg Markets",
+              "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPbndQajVXemEtWmlHa1dZUE05NnJwWmhuQlYwdUhLMHpPLWFsbEVGSEVSaHJjV0NKZDg2OFRobURfNktNNUNiT0xYams0aU5TZHFkYV8tbGt6T0pFWGFjb21IZ0l0eWhXWVJvUy0yV0NUZGdTVHB4akZYVEE3SklhZGVsTkhZTkI0VzBtMTY4NlVNU3dCYXltWVRLMjdTSTE0cEtjLWJFQWczU1hEdUtmTW9R?oc=5",
+              "political_bias": "center",
+              "geo_lens": "economics"
+            }
+          ]
+        },
+        "what_to_watch": [
+          "La evolución de las cifras de exportación de vehículos eléctricos chinos hacia la Unión Europea.",
+          "Los nuevos anuncios de estímulo fiscal del Politburó chino para evitar que el crecimiento baje del umbral previsto."
+        ],
+        "glossary": [
+          {
+            "term": "Cash-for-clunkers",
+            "definition": "Programa de subvenciones estatales destinado a incentivar que los ciudadanos chatarreen vehículos antiguos y adquieran modelos nuevos, típicamente eléctricos."
+          }
+        ]
+      }
+    ],
+    "radar_oculto": [
+      {
+        "id": "radar-01-sahel-diplomacy",
+        "section": "radar_oculto",
+        "kicker": "BLINDSPOT / PUNTO CIEGO",
+        "region": "África Occidental",
+        "tags": [
+          "Sahel",
+          "Diplomacia",
+          "Rusia",
+          "China",
+          "Crisis humanitaria"
+        ],
+        "is_radar_personal": false,
+        "estimated_read_min": 3,
+        "chapter_info": {
+          "storyline_id": "radar-01-sahel-diplomacy",
+          "chapter_number": 1,
+          "storyline_title": "El tablero disputado del Sahel: recursos, fronteras y pragmatismo europeo",
+          "recap_before": "Inicio del seguimiento sobre la pugna geopolítica en el Sahel y el acercamiento europeo."
+        },
+        "headline": "Europa tantea el acercamiento a las juntas militares del Sahel ante el avance de Moscú y Pekín",
+        "subheadline": "Bruselas busca rescatar la cooperación en Malí, Níger y Burkina Faso mientras las comunidades locales sufren expulsiones masivas al borde del año nuevo.",
+        "quick_summary": "La Unión Europea intenta recomponer sus lazos diplomáticos en el Sahel para frenar la creciente influencia de Rusia y China, ignorando en gran medida el drama humanitario sobre el terreno.",
+        "facts_only": [
+          "Níger ordenó la expulsión de familias de árabes Mahamid con un ultimátum fijado para el 31 de diciembre.",
+          "Las autoridades de Malí, Níger y Burkina Faso exigen soberanía plena para cualquier colaboración con Bruselas.",
+          "Francia mantiene una postura de férrea oposición a este giro pragmático impulsado por otros socios europeos."
+        ],
+        "deep_analysis": "El Sahel se ha convertido en el cementerio particular de la influencia occidental en África. Mientras los despachos de Bruselas debaten cómo frenar el avance de las redes de seguridad rusas y las chequeras chinas, la realidad sobre el terreno atropella cualquier cálculo diplomático. Las juntas militares de Malí, Níger y Burkina Faso han demostrado que el viejo enfoque paternalista ya no funciona, exigiendo que cualquier cooperación se pliegue estrictamente a sus condiciones de soberanía nacional. Quien pone la pasta y controla el territorio cambia de manos a marchas forzadas, dejando a Europa atrapada entre su tradicional retórica de condicionalidad democrática y el miedo absoluto a perder el acceso a minerales críticos y barreras migratorias.\n\nEn este tablero de ajedrez geopolítico, los daños colaterales recaen sobre las poblaciones más vulnerables. La decisión de Níger de expulsar a comunidades de árabes Mahamid antes de que termine el año, obligándoles a huir con lo puesto hacia campamentos improvisados, apenas genera un parpadeo en las cancillerías occidentales. El drama humanitario es monumental, pero la gran prensa europea sigue hipnotizada por los frentes de Ucrania y Oriente Medio, relegando el hundimiento institucional y social del Sahel a una nota al pie de página sin consecuencias aparentes para el ciudadano de a pie.\n\nEn última instancia, el pragmatismo europeo se mueve por puro instinto de supervivencia estratégica ante la constatación de que Moscú y Pekín no piden pasaportes éticos para hacer negocios ni para suministrar armamento. Las juntas militares lo saben y exprimen esa debilidad occidental. La gran pregunta es si este giro a última hora servirá para recuperar algo de terreno perdido o si solo servirá para legitimar regímenes cada vez más expeditivos con sus propias minorías bajo la excusa de la seguridad nacional.",
+        "pull_quote": "Bruselas intenta recomponer sus lazos diplomáticos en el Sahel para frenar la influencia de Rusia y China, ignorando el drama humanitario.",
+        "real_world_impact": "La pérdida definitiva de influencia occidental en el Sahel consolida la presencia militar rusa y el control inversor chino sobre recursos estratégicos, reconfigurando las rutas migratorias y de seguridad hacia el sur de Europa.",
+        "smoke_detector": null,
+        "diplomacy_translator": null,
+        "blindspot_label": "Punto Ciego Occidente",
+        "double_compass": {
+          "political": {
+            "left_count": 1,
+            "center_count": 1,
+            "right_count": 0
+          },
+          "geographic": {
+            "west_angle": "Europa debate su pérdida de influencia y la necesidad de negociar con dictaduras militares para frenar a competidores globales.",
+            "non_west_angle": "Las juntas del Sahel priorizan su soberanía absoluta y expulsan a comunidades enteras sin rendir cuentas a los estándares occidentales.",
+            "lenses_present": [
+              "global_south",
+              "west"
+            ]
+          },
+          "perspectives": {
+            "left_angle": "El País destaca la urgencia geopolítica de recuperar la cooperación para evitar el vacío que llenan potencias autoritarias.",
+            "center_angle": "Africanews pone el foco humano en las expulsiones masivas y la precariedad de los desplazados en Níger.",
+            "right_angle": "Silencio generalizado o crítica a legitimar regímenes militares que expulsan minorías."
+          },
+          "sources": [
+            {
+              "name": "El País Internacional",
+              "url": "https://elpais.com/internacional/2026-12-30/europa-busca-retomar-la-cooperacion-con-las-juntas-militares-del-sahel-ante-el-avance-de-rusia-y-china-en-africa.html",
+              "political_bias": "left",
+              "geo_lens": "west"
+            },
+            {
+              "name": "Africanews",
+              "url": "http://www.africanews.com/2026/12/29/niger-expels-mahamid-arabs-as-thousands-flee-ahead-of-december-31-deadline/",
+              "political_bias": "center",
+              "geo_lens": "global_south"
+            }
+          ]
+        },
+        "what_to_watch": [
+          "La evolución de los flujos migratorios en la frontera sur de Níger tras los plazos de expulsión.",
+          "El grado de resistencia de Francia dentro de la Unión Europea ante los acuerdos bilaterales con las juntas militares."
+        ],
+        "glossary": [
+          {
+            "term": "Mahamid Arabs",
+            "definition": "Comunidad pastoral nómada árabe asentada históricamente en la región fronteriza entre Chad, Níger y Sudán."
+          }
+        ]
+      },
+      {
+        "id": "radar-02-india-phone-cases-tariff",
+        "section": "radar_oculto",
+        "kicker": "RADAR PERSONAL / COMERCIO GLOBAL",
+        "region": "Asia del Sur",
+        "tags": [
+          "India",
+          "China",
+          "Aranceles",
+          "Semiconductores",
+          "Comercio global"
+        ],
+        "is_radar_personal": true,
+        "estimated_read_min": 3,
+        "chapter_info": {
+          "storyline_id": "radar-02-india-phone-cases-tariff",
+          "chapter_number": 1,
+          "storyline_title": "Guerra de aranceles y cadenas de suministro tecnológicas entre India y China",
+          "recap_before": "Comienzo del seguimiento sobre el impacto de los gravámenes indios en los accesorios tecnológicos asiáticos."
+        },
+        "headline": "El arancel cruzado de Nueva Delhi a las fundas de móvil chinas asfixia el contrabando",
+        "subheadline": "India impone nuevas tasas antidumping a los accesorios fabricados en China, obligando a los exportadores a relocalizar plantas.",
+        "quick_summary": "La imposición de aranceles punitivos de Nueva Delhi sobre las fundas de móviles chinas busca cortar de raíz el desvío de mercancías a través de terceros países.",
+        "facts_only": [
+          "Nueva Delhi fijó un arancel antidumping de 72 dólares por cada 1.000 piezas de fundas móviles de origen chino.",
+          "La medida se prolongará durante cinco años para proteger la industria manufacturera local.",
+          "Los exportadores chinos valoran trasladar su producción fuera de su territorio para esquivar el gravamen."
+        ],
+        "deep_analysis": "A primera vista, una tasa de poco más de siete céntimos de dólar por cada funda de móvil puede parecer una anécdota burocrática sin mayor recorrido. Sin embargo, en el tablero de la guerra comercial entre los dos gigantes más poblados del planeta, cada tornillo cuenta. India ha decidido golpear con dureza un sector aparentemente menor pero muy lucrativo para bloquear una práctica muy extendida: el contrabando y la triangulación de mercancías chinas a través de terceros países para burlar los controles aduaneros de Nueva Delhi. Quien pone la pasta es el consumidor indio y el fabricante chino que ve cómo sus márgenes se evaporan.\n\nLos analistas económicos señalan que esta medida forma parte de la estrategia nacionalista de Narendra Modi para convertir al país en una alternativa manufacturera global, obligando a los gigantes tecnológicos a montar factorías físicas en suelo indio en lugar de limitarse a inundar el mercado con importaciones baratas. Para los exportadores chinos, el dilema es de libro de texto: o mueven las máquinas de coser y moldes de plástico a países amigos o pierden un mercado de cientos de millones de usuarios que devoran smartphones a velocidad de vértigo.\n\nLos medios occidentales suelen pasar por alto estas fricciones comerciales del sur de Asia porque no afectan directamente a los parqués bursátiles de Fráncfort o Nueva York, ignorando que el hardware móvil es el sistema circulatorio de la economía digital contemporánea. Este arancel cruzado es un recordatorio cristalino de que la desglobalización no ocurre solo en los grandes astilleros o en las fábricas de chips avanzados, sino también en los accesorios más humildes que protegen nuestros teléfonos.",
+        "pull_quote": "India impone un arancel punitivo a las fundas de móvil chinas para asfixiar el contrabando y forzar la producción local.",
+        "real_world_impact": "Los fabricantes chinos de accesorios tecnológicos se verán obligados a reestructurar sus cadenas de suministro y trasladar plantas de ensamblaje fuera de sus fronteras para mantener cuota de mercado en el sur de Asia.",
+        "smoke_detector": null,
+        "diplomacy_translator": null,
+        "blindspot_label": "Cobertura Regional",
+        "double_compass": {
+          "political": {
+            "left_count": 0,
+            "center_count": 1,
+            "right_count": 0
+          },
+          "geographic": {
+            "west_angle": "Occidente desatiende los conflictos comerciales asiáticos de escala menor que redefinen silenciosamente las cadenas de valor.",
+            "non_west_angle": "India endurece su protección industrial frente a China para evitar la triangulación comercial y potenciar su propio tejido fabril.",
+            "lenses_present": [
+              "asia"
+            ]
+          },
+          "perspectives": {
+            "left_angle": "Preocupación por el coste final para los consumidores de rentas bajas que compran accesorios económicos.",
+            "center_angle": "SCMP detalla el dilema estratégico de los exportadores chinos ante los aranceles quinquenales.",
+            "right_angle": "Apoyo incondicional a la protección del mercado nacional y la soberanía industrial frente al gigante asiático."
+          },
+          "sources": [
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/economy/global-economy/article/3379816/chinese-exporters-face-choice-india-tariffs-phone-cases-relocate-or-risk-losing-out",
+              "political_bias": "center",
+              "geo_lens": "asia"
+            }
+          ]
+        },
+        "what_to_watch": [
+          "El volumen de desvío de exportaciones chinas de hardware hacia otros países del Sudeste Asiático.",
+          "Los datos de inversión extranjera directa en fábricas de componentes móviles dentro de territorio indio."
+        ],
+        "glossary": [
+          {
+            "term": "Derecho antidumping",
+            "definition": "Arancel adicional que impone un Estado para contrarrestar los efectos negativos de la importación de productos a precios inferiores al coste de producción."
+          }
+        ]
+      },
+      {
+        "id": "radar-03-pakistan-digital-banking",
+        "section": "radar_oculto",
+        "kicker": "BLINDSPOT / PUNTO CIEGO",
+        "region": "Asia del Sur",
+        "tags": [
+          "Pakistán",
+          "Ciberseguridad",
+          "Banca digital",
+          "Infraestructura",
+          "Riesgo sistémico"
+        ],
+        "is_radar_personal": false,
+        "estimated_read_min": 3,
+        "chapter_info": {
+          "storyline_id": "radar-03-pakistan-digital-banking",
+          "chapter_number": 1,
+          "storyline_title": "Vulnerabilidad digital y ciberseguridad en la infraestructura financiera de Asia del Sur",
+          "recap_before": "Inicio del seguimiento sobre las alertas del Banco Central de Pakistán relativas a la estabilidad de sus pasarelas de pago online."
+        },
+        "headline": "Pakistán advierte de apagones bancarios digitales por riesgos extremos de ciberseguridad",
+        "subheadline": "El Banco Central ordena paradas preventivas en servicios online y pasarelas de pago ante una oleada de vulnerabilidades informáticas.",
+        "quick_summary": "Las autoridades financieras pakistaníes fuerzan a la banca comercial a suspender temporalmente servicios digitales para instalar parches urgentes de ciberseguridad.",
+        "facts_only": [
+          "El Banco Central de Pakistán alertó de interrupciones inminentes en pasarelas de pago móvil.",
+          "Las entidades financieras ejecutan actualizaciones de urgencia ante brechas y fallos reportados en plataformas digitales.",
+          "La medida busca prevenir robos masivos de datos y ataques coordinados contra la red de pagos del país."
+        ],
+        "deep_analysis": "La digitalización a marcha forzada de las economías en desarrollo tiene un reverso tenebroso que rara vez sale en las portadas financieras de occidente: cimentar un sistema financiero ultramoderno sobre bases de ciberseguridad hechas de cartón piedra. El Banco Central de Pakistán ha tenido que dar la voz de alarma tras detectar una oleada de vulnerabilidades críticas que amenazan con colapsar las pasarelas de pago móvil del país. Cuando el dinero en efectivo desaparece de las calles pero los cortafuegos informáticos fallan, el resultado es un apagón económico instantáneo que deja a millones de ciudadanos sin poder comprar ni un mendrugo de pan.\n\nLos incentivos perversos de la banca comercial pasan por recortar presupuestos en seguridad digital para maximizar beneficios a corto plazo, dejando que el contribuyente y el usuario final paguen el pato cuando los ciberdelincuentes o actores estatales extranjeros encuentran la puerta trasera abierta. Las instituciones financieras han tenido que ordenar suspensiones preventivas y correr a instalar parches de emergencia, demostrando que la infraestructura crítica de los países emergentes es un flanco extraordinariamente vulnerable en las tensiones geopolíticas contemporáneas.\n\nLa prensa generalista occidental ignora sistemáticamente estos avisos porque prefiere centrarse en los ciberataques que afectan a corporaciones del índice S&P 500. Sin embargo, la fragilidad digital de estados con arsenales nucleares y tensiones internas crónicas como Pakistán es un polvorín con capacidad de desestabilizar regiones enteros. Un colapso bancario por falta de parches informáticos no es ciencia ficción, sino el pan nuestro de cada día en economías donde el salto tecnológico se ha hecho sin red de seguridad.",
+        "pull_quote": "El Banco Central de Pakistán ordena paradas preventivas en la banca digital ante una oleada de riesgos críticos de ciberseguridad.",
+        "real_world_impact": "Los usuarios de servicios financieros móviles en Pakistán sufren interrupciones imprevisibles, obligando a los bancos a gastar de urgencia en infraestructuras de seguridad informática.",
+        "smoke_detector": {
+          "sensational_headline": "¡Colapso total del sistema financiero pakistaní tras un ciberataque masivo a nivel nacional!",
+          "reality_check": "El Banco Central ordenó suspensiones preventivas y actualizaciones técnicas programadas para mitigar vulnerabilidades, no un colapso irreversible del Estado."
+        },
+        "diplomacy_translator": null,
+        "blindspot_label": "Punto Ciego Occidente",
+        "double_compass": {
+          "political": {
+            "left_count": 0,
+            "center_count": 1,
+            "right_count": 0
+          },
+          "geographic": {
+            "west_angle": "Los medios occidentales desprecian las crisis de ciberseguridad en economías en desarrollo mientras no afecten a mercados globales.",
+            "non_west_angle": "Pakistán reconoce las costuras frágiles de su transformación digital financiera bajo la presión de ciberamenazas crecientes.",
+            "lenses_present": [
+              "asia"
+            ]
+          },
+          "perspectives": {
+            "left_angle": "Énfasis en la indefensión del consumidor frente a los recortes de las entidades financieras en ciberseguridad.",
+            "center_angle": "SCMP expone las advertencias del banco central pakistaní y el parón técnico de los pagos online.",
+            "right_angle": "Reclamación de mayor disciplina de mercado y auditorías privadas obligatorias para la banca digital."
+          },
+          "sources": [
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/news/asia/south-asia/article/3379841/pakistan-central-bank-says-financial-firms-may-suspend-online-services-over-cyber-risks",
+              "political_bias": "center",
+              "geo_lens": "asia"
+            }
+          ]
+        },
+        "what_to_watch": [
+          "Nuevos comunicados del Banco Central de Pakistán sobre la estabilización de las pasarelas de pago.",
+          "Indicadores de adopción del dinero en efectivo como refugio ante la desconfianza en los canales digitales."
+        ],
+        "glossary": [
+          {
+            "term": "Pasarela de pago móvil",
+            "definition": "Servicio tecnológico que autoriza pagos para e-commerce o transacciones minoristas a través de teléfonos inteligentes."
+          }
+        ]
+      }
+    ],
+    "buenas_noticias": [
+      {
+        "id": "buenas-01-antarctic-icebreaker",
+        "section": "buenas_noticias",
+        "kicker": "Logística Polar",
+        "region": "Antártida",
+        "tags": [
+          "antartida",
+          "navegacion",
+          "ciencia",
+          "logistica"
+        ],
+        "is_radar_personal": false,
+        "estimated_read_min": 2,
+        "chapter_info": {
+          "storyline_id": "buenas-01-antarctic-icebreaker",
+          "chapter_number": 1,
+          "storyline_title": "Logística y expediciones científicas extremas en la Antártida",
+          "recap_before": "Inicio del seguimiento sobre las rutas de suministro y los desafíos de navegación en el océano antártico."
+        },
+        "headline": "El rompehielos 'L'Astrolabe' completa con éxito su travesía hacia la base Dumont d'Urville",
+        "subheadline": "Seis días sorteando olas de 12 metros para asegurar el avituallamiento científico en el círculo polar sur.",
+        "quick_summary": "La tripulación del rompehielos francés L'Astrolabe ha logrado atracar tras una travesía límite por aguas antárticas, garantizando el suministro crítico para la investigación.",
+        "facts_only": [
+          "El buque francés L'Astrolabe completó una travesía de seis días hacia la base Dumont d'Urville.",
+          "Las condiciones meteorológicas incluyeron olas de hasta 12 metros de altura.",
+          "El objetivo principal es entregar carga y suministros para la estación de investigación en el círculo polar."
+        ],
+        "deep_analysis": "Llegar a la Antártida no es un crucero de placer, por mucho que los folletos turísticos intenten venderlo. Detrás de cada base científica hay una maquinaria logística implacable donde el dinero público y privado se juega la viabilidad en función del clima. En esta ocasión, el rompehielos francés L'Astrolabe ha demostrado su valía frente al invierno austral y un océano caprichoso que levantó murallas de agua de doce metros. Aquí no hay espacio para la épica de pacotilla: quien pone la pasta es el contribuyente europeo para sostener una presencia científica que permite medir el cambio climático, y quien paga el pato si la misión falla son los propios investigadores, que se quedan sin repuestos ni víveres frescos. Una gesta de navegación pura y dura que mantiene a flote la ciencia en el confín del mundo.",
+        "pull_quote": "Tras seis días navegando mares donde las olas alcanzaban los 12 metros, el rompehielos y su carga se acercaron por fin a la base.",
+        "real_world_impact": "Permite mantener operativas las estaciones de investigación y garantiza los datos meteorológicos globales que se recogen en la zona.",
+        "smoke_detector": {
+          "sensational_headline": "¡Barco desafía al fin del mundo en una batalla épica contra el mar!",
+          "reality_check": "Es la ruta de suministro habitual que se realiza con un barco diseñado específicamente para romper hielo y soportar temporales."
+        },
+        "diplomacy_translator": {
+          "official_quote": "Nuestra misión logística ha demostrado la resiliencia de la flota y el compromiso continuo con la investigación antártica.",
+          "plain_spanish": "El barco ha aguantado el temporal de milagro y los científicos por fin tienen comida y repuestos."
+        },
+        "blindspot_label": "Perspectiva exclusivamente occidental y científica sobre la Antártida.",
+        "double_compass": {
+          "political": {
+            "left_count": 0,
+            "center_count": 1,
+            "right_count": 0
+          },
+          "geographic": {
+            "west_angle": "Enfoque centrado en la logística científica europea en el polo sur.",
+            "non_west_angle": "Ausencia de perspectivas de potencias emergentes en la región antártica.",
+            "lenses_present": [
+              "west"
+            ]
+          },
+          "perspectives": {
+            "left_angle": "Énfasis en la importancia de preservar la investigación científica internacional.",
+            "center_angle": "Crónica técnica de la travesía y superación de los elementos naturales.",
+            "right_angle": "Valoración de la eficiencia operativa y el coste de mantener infraestructuras remotas."
+          },
+          "sources": [
+            {
+              "name": "Phys.org",
+              "url": "https://phys.org/news/2026-12-antarctica-ice-frozen-ocean.html",
+              "political_bias": "center",
+              "geo_lens": "west"
+            }
+          ]
+        },
+        "what_to_watch": [
+          "Las condiciones meteorológicas en el océano Austral para las próximas rotaciones de suministro.",
+          "El estado de los corredores de hielo para los siguientes convoyes de la temporada."
+        ],
+        "glossary": [
+          {
+            "term": "Círculo Polar Antártico",
+            "definition": "Paralelo situado a una latitud de 66° 33′ 44″ al sur del ecuador, que delimita la zona polar antártica."
+          }
+        ]
+      },
+      {
+        "id": "buenas-02-arizona-jaguar",
+        "section": "buenas_noticias",
+        "kicker": "Conservación Natural",
+        "region": "Norteamérica",
+        "tags": [
+          "biodiversidad",
+          "mexico",
+          "arizona",
+          "fauna"
+        ],
+        "is_radar_personal": false,
+        "estimated_read_min": 2,
+        "chapter_info": {
+          "storyline_id": "buenas-02-arizona-jaguar",
+          "chapter_number": 1,
+          "storyline_title": "Recuperación de ecosistemas y corredores biológicos en Norteamérica",
+          "recap_before": "Comienzo del seguimiento sobre el retorno de grandes felinos a sus hábitats históricos en la frontera sur de EE. UU."
+        },
+        "headline": "Nuevo avistamiento de un jaguar en Arizona reaviva la esperanza de reintroducción en EE. UU.",
+        "subheadline": "Ejemplares procedentes de México cruzan la frontera y consolidan corredores biológicos naturales en el suroeste.",
+        "quick_summary": "La detección de un nuevo jaguar merodeando por el sur de Arizona demuestra que los corredores naturales desde México siguen activos y viables para la especie.",
+        "facts_only": [
+          "Un nuevo jaguar ha sido avistado en el sur del estado de Arizona.",
+          "El ejemplar proviene de poblaciones situadas en el norte de México.",
+          "El hallazgo impulsa las expectativas de restablecer una población estable de felinos en el suroeste de EE. UU."
+        ],
+        "deep_analysis": "A la naturaleza le importan bastante poco los muros fronterizos y las patrullas de aduanas cuando hay comida y territorio disponible al otro lado. El reciente avistamiento de un jaguar en el sur de Arizona, cruzando desde México, demuestra que los corredores biológicos siguen latiendo a pesar de la intervención humana. Desde el punto de vista de los incentivos ecológicos, esto es una pequeña victoria para la biodiversidad regional, aunque también abre debates complejos sobre la gestión del suelo entre ganaderos locales y conservacionistas. Aquí nadie regala nada: los animales se desplazan porque los hábitats mexicanos actúan como fuente demográfica. La gran pregunta es si el suroeste estadounidense está dispuesto a poner los incentivos económicos necesarios para convivir con el mayor felino de América sin dispararle a la primera de cambio.",
+        "pull_quote": "Otro jaguar ha vagado hasta el sur de Arizona desde México, un signo alentador para restablecer su presencia en EE. UU.",
+        "real_world_impact": "Fuerza la revisión de las políticas de protección de hábitats y la cooperación transfronteriza en materia medioambiental entre EE. UU. y México.",
+        "smoke_detector": {
+          "sensational_headline": "¡Invasión de temibles bestias salvajes en las fronteras americanas!",
+          "reality_check": "Se trata de un ejemplar aislado que utiliza rutas migratorias históricas de la especie, no de una plaga descontrolada."
+        },
+        "diplomacy_translator": {
+          "official_quote": "Este avistamiento refleja la importancia vital de mantener la conectividad de los ecosistemas a lo largo de nuestra frontera compartida.",
+          "plain_spanish": "Los animales cruzan la frontera como les da la gana y nos obligan a ponernos de acuerdo con los vecinos."
+        },
+        "blindspot_label": "Enfoque centrado en la fauna estadounidense con menor atención a las políticas agrarias locales en México.",
+        "double_compass": {
+          "political": {
+            "left_count": 0,
+            "center_count": 1,
+            "right_count": 0
+          },
+          "geographic": {
+            "west_angle": "Análisis de la conservación enfocado en la frontera entre EE. UU. y México.",
+            "non_west_angle": "Perspectiva de la biodiversidad mesoamericana y su expansión norteña.",
+            "lenses_present": [
+              "west"
+            ]
+          },
+          "perspectives": {
+            "left_angle": "Énfasis en la necesidad de proteger corredores ecológicos frente al desarrollo humano.",
+            "center_angle": "Reporte objetivo del avistamiento y su relevancia para la recuperación de la especie.",
+            "right_angle": "Preocupación por el impacto potencial en la ganadería local y la propiedad privada."
+          },
+          "sources": [
+            {
+              "name": "Phys.org",
+              "url": "https://phys.org/news/2026-12-jaguar-arizona-species.html",
+              "political_bias": "center",
+              "geo_lens": "west"
+            }
+          ]
+        },
+        "what_to_watch": [
+          "Nuevos registros de cámaras de fotatrampa en los condados fronterizos de Arizona.",
+          "Posibles iniciativas legislativas conjuntas sobre conservación en la franja fronteriza."
+        ],
+        "glossary": [
+          {
+            "term": "Corredor biológico",
+            "definition": "Área geográfica que conecta hábitats naturales fragmentados, permitiendo el movimiento de la fauna."
+          }
+        ]
+      }
+    ],
+    "nota_bizarra": [
+      {
+        "id": "bizarra-01-pisa-parachutist",
+        "section": "nota_bizarra",
+        "kicker": "Turismo Extremo",
+        "region": "Italia",
+        "tags": [
+          "italia",
+          "pisa",
+          "paracaidismo",
+          "viral"
+        ],
+        "is_radar_personal": false,
+        "estimated_read_min": 2,
+        "chapter_info": {
+          "storyline_id": "bizarra-01-pisa-parachutist",
+          "chapter_number": 1,
+          "storyline_title": "Aventuras virales y actos vandálicos extravagantes en Europa",
+          "recap_before": "Inicio del seguimiento sobre las excentricidades turísticas y saltos ilegales en monumentos históricos europeos."
+        },
+        "headline": "Detenido tras saltar en paracaídas desde lo alto de la Torre de Pisa ante los turistas atónitos",
+        "subheadline": "Un hombre de 32 años elige el monumento más inclinado de Italia para un salto base ilegal antes de huir a la carrera.",
+        "quick_summary": "La policía italiana ha arrestado a un atrevido paracaidista que decidió saltar desde la cumbre de la Torre de Pisa, convirtiendo un monumento medieval en su plataforma personal.",
+        "facts_only": [
+          "Un hombre de 32 años realizó un salto base desde la Torre de Pisa en Italia.",
+          "El individuo huyó corriendo del lugar tras aterrizar frente a la sorpresa de los turistas.",
+          "La policía italiana logró localizar y detener al autor de la acrobacia ilegal."
+        ],
+        "deep_analysis": "Hay quien visita Florencia para ver arte, quien va a Roma a comer pasta y quien decide que la mejor forma de pasar a la historia es tirarse al vacío desde un campanario medieval inclinado. Un ciudadano de 32 años protagonizó una escena digna de película de acción al coronar la Torre de Pisa, saltar en paracaídas y salir por patas ante la cara de incredulidad de cientos de turistas que esperaban hacerse la típica foto sosteniendo el monumento. Desde la perspectiva de los incentivos absurdos de la era digital, la búsqueda de visualizaciones y adrenalina barata sigue superando con creces al sentido común y al respeto por el patrimonio histórico. Al final, quien paga el pato es el infeliz que tendrá que explicárselo al juez italiano, mientras los turistas se llevan una anécdota mucho más emocionante de lo que pagaron en su entrada.",
+        "pull_quote": "La policía italiana detuvo a un hombre de 32 años tras saltar en paracaídas desde la Torre de Pisa y huir ante turistas atónitos.",
+        "real_world_impact": "Refuerza los debates sobre la necesidad de aumentar la seguridad y el control de accesos en los monumentos históricos más visitados de Europa.",
+        "smoke_detector": {
+          "sensational_headline": "¡Atentado aéreo contra la Torre de Pisa por un comando paracaidista!",
+          "reality_check": "Fue una travesura individual de salto base sin ánimo destructivo, más allá de saltarse las normas de seguridad."
+        },
+        "diplomacy_translator": {
+          "official_quote": "Hemos actuado con firmeza para sancionar una conducta que pone en riesgo tanto la seguridad pública como la integridad de nuestro patrimonio.",
+          "plain_spanish": "El listo de turno se ha querido hacer viral y le va a caer un puro monumental."
+        },
+        "blindspot_label": "Perspectiva policial y turística occidental sin atender a los vacíos de seguridad en monumentos.",
+        "double_compass": {
+          "political": {
+            "left_count": 0,
+            "center_count": 1,
+            "right_count": 0
+          },
+          "geographic": {
+            "west_angle": "Enfoque centrado en el vandalismo turístico dentro de la Europa occidental.",
+            "non_west_angle": "Sin perspectiva internacional relevante fuera del eco mediático occidental.",
+            "lenses_present": [
+              "west"
+            ]
+          },
+          "perspectives": {
+            "left_angle": "Crítica hacia la falta de civismo y el peligro generado en zonas de alta masificación turística.",
+            "center_angle": "Crónica factual de la gamberrada y la posterior intervención de las autoridades locales.",
+            "right_angle": "Exigencia de mayor mano dura y sanciones ejemplares contra la erosión del patrimonio."
+          },
+          "sources": [
+            {
+              "name": "UPI Odd News",
+              "url": "https://www.upi.com/Odd_News/2026/12/29/italy-leaning-tower-pisa-BASE-jump/9481798584228/",
+              "political_bias": "center",
+              "geo_lens": "west"
+            }
+          ]
+        },
+        "what_to_watch": [
+          "Posibles multas o medidas cautelares impuestas por los tribunales italianos al infractor.",
+          "Nuevas restricciones de acceso a las cúpulas y torres monumentales en Italia."
+        ],
+        "glossary": [
+          {
+            "term": "Salto base",
+            "definition": "Modalidad de paracaidismo que consiste en saltar desde un objeto fijo, como un edificio, antena o puente."
+          }
+        ]
+      },
+      {
+        "id": "bizarra-02-pokemon-dentist",
+        "section": "nota_bizarra",
+        "kicker": "Economía Friki",
+        "region": "México",
+        "tags": [
+          "mexico",
+          "pokemon",
+          "odontologia",
+          "economia"
+        ],
+        "is_radar_personal": false,
+        "estimated_read_min": 2,
+        "chapter_info": {
+          "storyline_id": "bizarra-02-pokemon-dentist",
+          "chapter_number": 1,
+          "storyline_title": "Innovaciones monetarias alternativas y cromos de colección en el mundo real",
+          "recap_before": "Comienzo del seguimiento sobre métodos de pago alternativos basados en coleccionismo y cultura pop."
+        },
+        "headline": "Clínica dental en México acepta cartas de Pokémon como método de pago para empastes y limpiezas",
+        "subheadline": "Cuando la economía real se encuentra con la nostalgia: un dentista cambia limpiezas de boca por cartas holográficas.",
+        "quick_summary": "Un dentista en México ha revolucionado el sector al aceptar cartas coleccionables de Pokémon como moneda de cambio para financiar tratamientos odontológicos.",
+        "facts_only": [
+          "Un consultorio dental en México acepta cartas de Pokémon para pagar procedimientos médicos.",
+          "La iniciativa busca incentivar que los pacientes acudan a revisión dental mediante un formato de pago alternativo.",
+          "Se priorizan cartas coleccionables de valor contrastado en el mercado friki."
+        ],
+        "deep_analysis": "El dinero fiat tradicional lleva tiempo sufriendo competencia extraña, pero lo de este dentista mexicano supera cualquier manual de economía monetaria de Milton Friedman. ¿Para qué cobrar en efectivo devaluado cuando puedes aceptar una carta holográfica de Charizard a cambio de una endodoncia? Desde el punto de vista de los incentivos, es una jugada maestra de marketing: atraes a una legión de nostálgicos dispuestos a sacrificar sus tesoros de la infancia con tal de quitarse una caries sin gastar liquidez. Quien pone la pasta es el paciente friki que invierte su capital en cartoncitos de colores, y quien se forra, literalmente, es el dentista, que consigue llenar la consulta y hacerse con una colección valorada en miles de dólares en el mercado secundario. Una genialidad capitalista envuelta en nostalgia friki.",
+        "pull_quote": "Un dentista en México anima a sus pacientes a priorizar su salud aceptando una forma de pago inusual: cartas de Pokémon.",
+        "real_world_impact": "Ilustra cómo el valor de los activos de colección puede penetrar en la economía real de servicios básicos.",
+        "smoke_detector": {
+          "sensational_headline": "¡Colapso financiero: los empastes dentales ya se pagan con monstruos de bolsillo!",
+          "reality_check": "Es una creativa campaña de marketing y trueque local llevada a cabo por un profesional aficionado al coleccionismo."
+        },
+        "diplomacy_translator": {
+          "official_quote": "Estamos adaptándonos a las nuevas formas de valor y facilitando el acceso a la salud dental de nuestra comunidad.",
+          "plain_spanish": "Si no tienes dinero pero tienes un cromo caro, te arreglo los dientes y me quedo con tu carta."
+        },
+        "blindspot_label": "Mirada puramente anecdótica sin profundizar en la fiscalidad de los pagos en especie con coleccionables.",
+        "double_compass": {
+          "political": {
+            "left_count": 0,
+            "center_count": 1,
+            "right_count": 0
+          },
+          "geographic": {
+            "west_angle": "Perspectiva del fenómeno global del coleccionismo aplicado en Latinoamérica.",
+            "non_west_angle": "Impacto de la cultura pop japonesa en la economía local mexicana.",
+            "lenses_present": [
+              "west"
+            ]
+          },
+          "perspectives": {
+            "left_angle": "Visión simpática de cómo facilitar servicios sanitarios básicos mediante alternativas populares.",
+            "center_angle": "Crónica de la curiosa iniciativa comercial y su repercusión en redes sociales.",
+            "right_angle": "Análisis del ingenio mercantil y el libre acuerdo entre particulares para fijar precios."
+          },
+          "sources": [
+            {
+              "name": "UPI Odd News",
+              "url": "https://www.upi.com/Odd_News/2026/12/29/latam-mexico-dentist-pokemon-cards/5191798556971/",
+              "political_bias": "center",
+              "geo_lens": "west"
+            }
+          ]
+        },
+        "what_to_watch": [
+          "La cotización de las cartas aceptadas en las plataformas de reventa especializadas.",
+          "Posibles imitaciones de esta estrategia de marketing por parte de otros profesionales sanitarios."
+        ],
+        "glossary": [
+          {
+            "term": "Trueque",
+            "definition": "Sistema comercial en el que se intercambian bienes y servicios sin la mediación de dinero en efectivo."
+          }
+        ]
+      }
+    ]
+  }
+}
