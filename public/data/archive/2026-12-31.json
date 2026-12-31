@@ -1,0 +1,1367 @@
+{
+  "meta": {
+    "edition_date": "2026-12-31",
+    "issue_number": 3,
+    "edition_title": "Brújula Edición #3: Entre Misiles, Metales y Cuentas Pendientes",
+    "total_word_count": 9684,
+    "reading_time_quick_min": 4,
+    "reading_time_deep_min": 52
+  },
+  "executive_briefing": [
+    "Ankara saca de su territorio los sistemas rusos S-400 para reactivar su compra de cazas F-35 con el beneplácito de Washington.",
+    "Rusia y Ucrania pactan un respiro invernal con una tregua de 48 horas en Abu Dabi que incluye el canje masivo de 700 prisioneros.",
+    "El frustrado retorno de Sheikh Hasina desata una ola de inestabilidad que amenaza el músculo textil y las exportaciones de Bangladesh.",
+    "Las nevadas más extremas en medio siglo sepultan aldeas en Cachemira y dejan más de 65 muertos atrapados en el Himalaya.",
+    "Washington y La Habana encallan en un callejón sin salida diplomático mientras cruzan acusaciones sobre el control fronterizo."
+  ],
+  "stat_of_the_day": {
+    "value": "700",
+    "unit": "prisioneros",
+    "label": "Canje humanitario de fin de año entre Moscú y Kiev",
+    "context": "El intercambio de prisioneros negociado bajo mediación estadounidense en Abu Dabi supone el mayor flujo de liberaciones simultáneas desde el arranque del conflicto, elevando a 1.400 el total de canjes ejecutados en una sola semana.",
+    "source_note": "Datos oficiales de los ministerios de Defensa de Ucrania y Rusia procesados por agencias internacionales.",
+    "chart_type": "bar",
+    "chart_data": [
+      {
+        "label": "Lote 1 (Navidad)",
+        "value": 350.0
+      },
+      {
+        "label": "Lote 2 (Año Nuevo)",
+        "value": 700.0
+      },
+      {
+        "label": "Objetivo Total",
+        "value": 3404.0
+      }
+    ]
+  },
+  "dossier": {
+    "id": "dossier-del-dia",
+    "kicker": "DOSSIER INTERNACIONAL",
+    "headline": "El callejón sin salida de Washington en La Habana y el choque de relatos",
+    "subheadline": "Los bombardeos de EE. UU. contra el astillero de La Habana abren una crisis imprevisible mientras los informes de inteligencia desmontan las prisas de la Casa Blanca.",
+    "lead": "La historia rara vez se repite de forma exacta, pero a veces rinde un tributo grotesco a la farsa. Donald Trump ha decidido que el manual aplicado en Venezuela —coacción máxima, operaciones quirúrgicas y la búsqueda de un relevo sumiso— funciona como un reloj suizo en el Caribe. El problema es que Cuba no es Venezuela y el aparato del Partido Comunista no se pliega con un par de comunicados en redes sociales y la captura de recursos energéticos. Tras el bombardeo estadounidense contra el astillero naval en La Habana, justificado por la Casa Blanca bajo la supuesta amenaza inminente de un programa militar clandestino, la realidad ha chocado contra los informes de la propia CIA y de agencias aliadas que descartan tal peligro. Entre el delirio de un cambio de régimen exprés y el bloqueo logístico que deja a miles de estadounidenses atrapados en la isla, Washington se adentra en un callejón sin salida diplomático y militar.",
+    "region": "Caribe / América Latina",
+    "tags": [
+      "BLINDSPOT",
+      "PUNTO CIEGO",
+      "smoke_detector",
+      "diplomacy_translator"
+    ],
+    "is_radar_personal": false,
+    "estimated_read_min": 5,
+    "chapter_info": {
+      "storyline_id": "cuba_us_escalation_2026",
+      "chapter_number": 3,
+      "storyline_title": "El giro militar de Washington en el Caribe y el pulso con La Habana",
+      "recap_before": "EE. UU. ejecuta bombardeos aéreos contra objetivos navales en La Habana bajo pretextos de seguridad no verificados. La medida provoca la ruptura diplomática de Cuba, el rechazo de los aliados europeos y un pulso político inminente en el Congreso estadounidense."
+    },
+    "sections": [
+      {
+        "subtitle": "La coartada de los misiles y el informe de la discordia",
+        "body": "Toda intervención militar necesita un relato urgente para consumo interno. En este caso, la administración Trump agitó el fantasma de un programa clandestino de drones y misiles en suelo cubano que amenazaba directamente la seguridad de Estados Unidos. El problema radica en que los servicios de inteligencia estadounidenses, encabezados por la CIA, han desmentido de forma tajante al presidente al concluir que los ingenios de la isla ni siquiera cuentan con el alcance operativo para alcanzar territorio estadounidense. Esta brecha entre la propaganda oficial y los informes técnicos recuerda a los peores episodios de la geopolítica contemporánea, donde la justificación precede a la evidencia. Con los demócratas preparándose para asumir el control del Congreso en enero, la aventura militar se perfila como un campo de minas judicial y legislativo para la Casa Blanca. Los legisladores ya han anunciado comisiones de investigación para auditar las razones reales de una ofensiva lanzada a las puertas de Florida sin el respaldo de un peligro tangible y actual."
+      },
+      {
+        "subtitle": "El espejo venezolano que no encaja en el Caribe",
+        "body": "El núcleo de la estrategia estadounidense descansa en la premisa de que el régimen castrista se desmoronará al aplicar la presión financiera y militar adecuada, replicando el libreto aplicado tras la caída de Nicolás Maduro. Sin embargo, congresistas de origen cubano como el republicano por Florida Mario Díaz-Balart han reconocido públicamente la falacia de esta comparación. En Caracas existían fisuras internas y figuras de transición dispuestas a negociar con Washington; en La Habana, la nomenclatura del partido mantiene un control férreo del aparato de seguridad y el discurso de trinchera. El presidente cubano, Miguel Díaz-Canel, ha respondido con una retórica de resistencia inquebrantable, prometiendo que el país jamás se inclinará ante el imperio. Mientras tanto, la población civil sufre el coste real de este pulso geopolítico: calles en tensa calma en ciudades como Matanzas, familias divididas y una economía de supervivencia que se estrangula un poco más con cada decisión adoptada en despachos ajenos."
+      },
+      {
+        "subtitle": "El caos logístico y la factura para los ciudadanos",
+        "body": "Más allá de la grandilocuencia diplomática y la ruptura formal de relaciones por parte del gobierno cubano, la crisis ha inyectado un caos inmediato en las conexiones de transporte. Las aerolíneas estadounidenses, que operaban de forma rutinaria hasta veinticinco vuelos diarios entre Florida y la isla, suspendieron de inmediato las conexiones tras el bombardeo al astillero. El resultado práctico ha sido el bloqueo de entre cinco mil y doce mil ciudadanos estadounidenses que se encontraban de visita o por motivos familiares en Cuba y que se han visto atrapados en medio de las hostilidades. Aunque la Administración Federal de Aviación levantó parcialmente las restricciones permitiendo la llegada con cuentagotas de vuelos chárter y de carga, las escenas de tensión en el aeropuerto de Miami evidencian que los incentivos de la alta política rara vez contemplan la logística cotidiana de los ciudadanos de a pie, que terminan pagando los platos rotos de una partida de ajedrez donde nadie parece saber cuál es el siguiente movimiento seguro."
+      }
+    ],
+    "timeline": [
+      {
+        "date": "Lunes",
+        "event": "Fuerzas estadounidenses ejecutan bombardeos aéreos contra objetivos navales y el astillero en La Habana."
+      },
+      {
+        "date": "Lunes",
+        "event": "El gobierno de Cuba rompe de manera formal las relaciones diplomáticas con Estados Unidos."
+      },
+      {
+        "date": "Martes",
+        "event": "Informes de la CIA trascienden públicamente desmintiendo la existencia de una amenaza real de drones o misiles cubanos."
+      },
+      {
+        "date": "Miércoles",
+        "event": "La FAA levanta parcialmente restricciones aéreas mientras llegan los primeros vuelos chárter con estadounidenses evacuados a Miami."
+      },
+      {
+        "date": "Miércoles",
+        "event": "China se une a la condena internacional contra el ataque de Washington, elevando la tensión geopolítica global."
+      }
+    ],
+    "actors_table": [
+      {
+        "actor": "Administración Trump",
+        "stance": "Busca un cambio de régimen mediante la presión militar y discursos de seguridad nacional.",
+        "wins_or_loses": "Gana iniciativa política a corto plazo, pero arriesga una crisis institucional con el Congreso."
+      },
+      {
+        "actor": "Gobierno de Cuba (Díaz-Canel)",
+        "stance": "Resistencia frontal, ruptura de relaciones y apelación a la soberanía revolucionaria.",
+        "wins_or_loses": "Pierde infraestructura militar clave y estabilidad económica, pero unifica filas internas."
+      },
+      {
+        "actor": "Comunidad de Inteligencia de EE. UU.",
+        "stance": "Mantiene criterios técnicos que descartan el peligro inminente de los supuestos vectores de ataque.",
+        "wins_or_loses": "Pierde influencia frente a la narrativa política de la Casa Blanca."
+      },
+      {
+        "actor": "Ciudadanos atrapados",
+        "stance": "Buscan salir de la isla en medio de la cancelación masiva de vuelos y la incertidumbre.",
+        "wins_or_loses": "Pierden seguridad, tiempo y recursos económicos."
+      }
+    ],
+    "pull_quote": "La CIA desmiente a Trump al concluir que los drones cubanos no pueden alcanzar territorio estadounidense, dinamitando la coartada oficial del ataque.",
+    "double_compass": {
+      "political": {
+        "left_count": 5,
+        "center_count": 6,
+        "right_count": 0
+      },
+      "geographic": {
+        "west_angle": "Enfoque centrado en la presión diplomática de Washington, la seguridad del Estrecho de Florida y las repercusiones políticas internas para la Casa Blanca y el Congreso.",
+        "non_west_angle": "Atención a la condena abierta desde Pekín, el impacto humanitario en el tejido social cubano y el rechazo generalizado en el Sur Global.",
+        "lenses_present": [
+          "west",
+          "global_south",
+          "asia"
+        ]
+      },
+      "perspectives": {
+        "left_angle": "Critica la falta de bases reales para el ataque, pone el foco en el informe contradictorio de la CIA y subraya el impacto humanitario y el rechazo internacional.",
+        "center_angle": "Analiza con neutralidad táctica el cierre de vuelos, la ruptura de relaciones y la dificultad de replicar el modelo venezolano ante un régimen hermético.",
+        "right_angle": "Ausente en el muestreo analítico directo, representado de forma indirecta por figuras republicanas que dudan de la viabilidad de la estrategia a largo plazo."
+      },
+      "sources": [
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/en/video/20261231-us-strikes-on-cuba-trump-sets-his-sights-on-regime-change",
+          "political_bias": "center",
+          "geo_lens": "west"
+        },
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/en/video/20261231-i-escaped-americans-arrive-in-miami-on-charter-flights-from-cuba",
+          "political_bias": "center",
+          "geo_lens": "west"
+        },
+        {
+          "name": "Africanews",
+          "url": "http://www.africanews.com/2026/12/31/cuba-some-flights-to-havana-resume-after-us-military-strikes/",
+          "political_bias": "center",
+          "geo_lens": "global_south"
+        },
+        {
+          "name": "The Guardian World",
+          "url": "https://www.theguardian.com/world/2026/dec/31/cuban-american-congressman-cuba-government-trump",
+          "political_bias": "left",
+          "geo_lens": "west"
+        },
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/en/video/20261231-cuba-vows-never-to-kneel-before-us-in-wake-of-airstrike",
+          "political_bias": "center",
+          "geo_lens": "west"
+        },
+        {
+          "name": "El País Internacional",
+          "url": "https://elpais.com/us/2026-12-31/diez-cubanos-diez-miradas-sobre-hechos-ataque.html",
+          "political_bias": "left",
+          "geo_lens": "west"
+        },
+        {
+          "name": "BBC News World",
+          "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo",
+          "political_bias": "center",
+          "geo_lens": "west"
+        },
+        {
+          "name": "El País Internacional",
+          "url": "https://elpais.com/internacional/2026-12-31/la-cia-desmiente-a-trump-al-concluir-que-los-drones-cubanos-no-pueden-llegar-a-estados-unidos.html",
+          "political_bias": "left",
+          "geo_lens": "west"
+        },
+        {
+          "name": "The Hindu International",
+          "url": "https://www.thehindu.com/news/international/us-intelligence-has-not-found-cuba-developing-missiles-cited-by-trump-report/article71875622.ece",
+          "political_bias": "left",
+          "geo_lens": "asia"
+        },
+        {
+          "name": "Global Voices",
+          "url": "https://globalvoices.org/2026/12/31/an-uneasy-calm-inside-the-cuban-city-of-matanzas-after-us-attack/",
+          "political_bias": "left",
+          "geo_lens": "global_south"
+        },
+        {
+          "name": "Reuters World",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNXk2VGtpWkRqOW9GbTItMDdfRXB5cmFsVVcxMWY3dGdLRHZBSHBVNVl5SDZ3RzhPX1pGcXBEWGk5RWJ4YXpKcnk5a1ZSMW9wT1VYNmp4SEpjWjJSdjdmX25Xd21TN3NxTHpPS3cwb19lM1k4VHl2NXQzdG5EbWVMU1JZd2szUFJKdWtTeE1vb1VNZTJvR3JfTkIxazgwbE85Q0xINnMzaEF0ZHN6OUJYVWlZMktYV0gxMWc",
+          "political_bias": "center",
+          "geo_lens": "west"
+        }
+      ]
+    },
+    "what_to_watch": [
+      "Las investigaciones formales del Congreso estadounidense sobre la veracidad de los informes de inteligencia presentados por la Casa Blanca.",
+      "La evolución del bloqueo de vuelos comerciales entre Florida y Cuba y la situación de los ciudadanos extranjeros en la isla.",
+      "Las posibles medidas de respuesta económica o diplomática adicionales por parte de potencias aliadas del bloque oriental como China."
+    ],
+    "glossary": [
+      {
+        "term": "FAA (Administración Federal de Aviación)",
+        "definition": "Agencia gubernamental de Estados Unidos con autoridad para regular y supervisar todos los aspectos de la aviación civil en el país y su espacio aéreo circundante."
+      },
+      {
+        "term": "Cambio de régimen",
+        "definition": "Estrategia geopolítica orientada al derrocamiento o sustitución de un gobierno soberano mediante presión económica, coacción diplomática o intervención militar directa."
+      }
+    ]
+  },
+  "sections": {
+    "portada": [
+      {
+        "id": "portada-01-turkey-s400",
+        "section": "portada",
+        "kicker": "Giro militar en el Bósforo",
+        "region": "Turquía / Oriente Medio",
+        "tags": [
+          "RADAR PERSONAL",
+          "europa_del_este",
+          "OTAN",
+          "defensa"
+        ],
+        "is_radar_personal": true,
+        "estimated_read_min": 4,
+        "chapter_info": {
+          "storyline_id": "portada-01-turkey-s400",
+          "chapter_number": 2,
+          "storyline_title": "El giro geoestratégico de Ankara y la salida de los S-400 rusos",
+          "recap_before": "Turquía saca de su territorio los sistemas de misiles S-400 de fabricación rusa. La medida elimina el veto de Washington y allana el camino para la compra de cazas F-35. Ankara reconfigura así su peso táctico en el flanco sur de la Alianza Atlántica."
+        },
+        "headline": "Ankara despeja el tablero: fuera los S-400 rusos y vía libre a los F-35",
+        "subheadline": "Turquía materializa la retirada del armamento ruso para desbloquear su reingreso al programa militar estadounidense en una jugada estrictamente pragmática.",
+        "quick_summary": "Turquía retira de su territorio los sistemas de misiles rusos S-400, cumpliendo la exigencia de la Casa Blanca para levantar el veto histórico. Con este movimiento táctico, Ankara busca reinsertarse en la cadena de suministro y adquisición de los cazas F-35, optimizando su peso militar en la OTAN.",
+        "facts_only": [
+          "Turquía ha completado la retirada de los componentes del sistema antiaéreo S-400 de origen ruso.",
+          "El movimiento busca el levantamiento formal de las sanciones y restricciones estadounidenses impuestas bajo la ley CAATSA.",
+          "Ankara espera recuperar su estatus de socio industrial y comprador dentro del programa del caza furtivo F-35."
+        ],
+        "deep_analysis": "La diplomacia de chequera y misiles vuelve a demostrar que en geopolítica no hay amigos eternos, sino inventarios de defensa compatibles. Durante años, la adquisición por parte de Ankara del sistema antimisiles ruso S-400 fue el elefante en la habitación dentro de la OTAN. Washington argumentaba con razón que integrar tecnología militar rusa junto a los sistemas de alerta occidental era una vía directa para que Moscú espiara las capacidades del caza invisible F-35. El castigo económico no tardó en llegar: expulsión del programa aeronáutico, pérdida de contratos industriales millonarios para empresas turcas y sanciones comerciales selectivas.\n\nSin embargo, la cruda realidad económica y las necesidades de modernización de la Fuerza Aérea Turca han impuesto el pragmatismo por encima del orgullo estratégico de Recep Tayyip Erdogan. Mantener unos S-400 que apenas podían integrarse en la arquitectura de la Alianza Atlántica se convirtió en un lujo demasiado caro frente al coste de obsolescencia de su flota aérea. Al mover las baterías rusas fuera de sus bases activas, Ankara le entrega a Washington la coartada burocrática perfecta para cerrar el expediente de sanciones sin perder la cara ante el Capitolio.\n\nQuién paga el pato en esta historia es la industria de defensa rusa, que ve cómo uno de sus clientes más desafiantes en el umbral euroasiático cede ante las palancas financieras y tecnológicas de Occidente. Para la Casa Blanca, recuperar el control sobre el flanco sur del mar Negro compensa con creces las turbulencias diplomáticas del pasado. Al final, los contratos de mantenimiento, la interoperabilidad de los escuadrones y los flujos industriales del sector aeroespacial vuelven a gravitar hacia los estándares de la OTAN.",
+        "pull_quote": "En geopolítica no hay amigos eternos, sino inventarios de defensa compatibles que dictan el precio del poder.",
+        "real_world_impact": "El desbloqueo de la venta de F-35 revitalizará a los proveedores aeroespaciales turcos que participan en su cadena de montaje, al tiempo que reconfigura el equilibrio de fuerzas aéreas en el Mediterráneo oriental y el mar Negro.",
+        "smoke_detector": null,
+        "diplomacy_translator": {
+          "official_quote": "Turkiye expects the United States to lift sanctions and restrictions after the removal of the Russian systems.",
+          "plain_spanish": "Ya hemos quitado los trastos rusos que os molestaban; ahora devuélvannos el acceso a los cazas y descongelen las cuentas."
+        },
+        "blindspot_label": null,
+        "double_compass": {
+          "political": {
+            "left_count": 1,
+            "center_count": 0,
+            "right_count": 0
+          },
+          "geographic": {
+            "west_angle": "Reintegrar a un aliado clave de la OTAN bajo estándares de seguridad occidentales.",
+            "non_west_angle": "La pérdida de influencia tecnológica de Moscú en el tablero de venta de armas a potencias regionales.",
+            "lenses_present": [
+              "middle_east"
+            ]
+          },
+          "perspectives": {
+            "left_angle": "Enfatiza el pragmatismo militar turco para asegurar contratos de alta tecnología.",
+            "center_angle": "Analiza la jugada como un ajuste técnico indispensable para la cohesión interna de la Alianza.",
+            "right_angle": "Destaca la victoria diplomática de la disuasión occidental frente a la penetración rusa."
+          },
+          "sources": [
+            {
+              "name": "Al Jazeera English",
+              "url": "https://www.aljazeera.com/news/2026/12/31/turkiye-expects-return-to-f-35-programme-after-removal-of-s-400s?traffic_source=rss",
+              "political_bias": "left",
+              "geo_lens": "middle_east"
+            }
+          ]
+        },
+        "what_to_watch": [
+          "El anuncio oficial del Departamento de Estado sobre el levantamiento de las restricciones de la ley CAATSA.",
+          "Los plazos para la reincorporación de empresas turcas de aviación a las cadenas de ensamblaje del F-35."
+        ],
+        "glossary": [
+          {
+            "term": "Ley CAATSA",
+            "definition": "Legislación estadounidense que impone sanciones a entidades que realicen transacciones significativas con los sectores de defensa e inteligencia de Rusia."
+          }
+        ]
+      },
+      {
+        "id": "portada-02-ukraine-truce-strikes",
+        "section": "portada",
+        "kicker": "Invierno en el frente oriental",
+        "region": "Ucrania / Rusia",
+        "tags": [
+          "RADAR PERSONAL",
+          "europa_del_este",
+          "energia",
+          "defensa"
+        ],
+        "is_radar_personal": true,
+        "estimated_read_min": 4,
+        "chapter_info": {
+          "storyline_id": "portada-02-ukraine-truce-strikes",
+          "chapter_number": 2,
+          "storyline_title": "Ofensivas energéticas y treguas de invierno en Europa del Este",
+          "recap_before": "Rusia golpea la red eléctrica de Ucrania con más de 50 misiles y 350 drones en la antesala de una tregua de 48 horas. Los apagones masivos paralizan regiones enteras y atrapan a mineros bajo tierra. De forma paralela, Moscú y Kiev pactan un canje de 700 prisioneros."
+        },
+        "headline": "Treguas de Año Nuevo en Ucrania: 700 prisioneros de vuelta y un respiro bajo cero",
+        "subheadline": "El contraste entre la devastación energética previa y el alto el fuego temporal de 48 horas mediado en Abu Dabi que permite el mayor canje de la guerra.",
+        "quick_summary": "Un alto el fuego temporal de 48 horas impulsado por mediación estadounidense entra en vigor en vísperas de Año Nuevo, permitiendo un canje masivo de 700 prisioneros de guerra. La tregua llega precedida por una intensa oleada de bombardeos contra infraestructuras críticas y uso masivo de drones con componentes externos.",
+        "facts_only": [
+          "Rusia y Ucrania han completado un intercambio de 700 prisioneros de guerra divididos en dos tandas de 350 efectivos cada una.",
+          "Una tregua de 48 horas auspiciada por Estados Unidos entró en vigor coincidiendo con el cambio de año.",
+          "Informes de inteligencia militar señalan el uso de drones rusos de última generación equipados con motores de fabricación china."
+        ],
+        "deep_analysis": "La guerra de desgaste en Europa del Este opera bajo un termómetro implacable: cuando el mercurio cae bajo cero, las centrales eléctricas y las subestaciones de transformación se convierten en los objetivos prioritarios de los misiles de crucero. Antes de que el acuerdo de tregua mediado en Abu Dabi entrara en vigor, los cielos ucranianos sufrieron una de las mayores saturaciones de drones y proyectiles de la temporada, dejando a regiones enteras a oscuras y paralizando labores industriales críticas. Es la clásica aritmética de la coerción bélica: destruir el suministro calorífico y lumínico para erosionar la retaguardia civil mientras se negocian futuros mapas de influencia.\n\nSin embargo, la diplomacia paralela de despachos silenciosos ha logrado materializar un alivio humanitario tangible con el intercambio de 700 prisioneros de guerra. Para los gobiernos de Kiev y Moscú, estos canjes masivos no responden a impulsos caritativos, sino a la imperiosa necesidad de apaciguar la presión social interna generada por las familias de los combatientes capturados. Mantener la moral de las tropas y de la población civil exige mostrar victorias tangibles de vez en cuando, aunque sea en forma de rostros conocidos cruzando la línea de demarcación bajo la atenta vigilancia de los intermediarios internacionales.\n\nQuien paga el pato de esta arquitectura de treguas cortas es la población urbana ucraniana, condenada a vivir en una montaña rusa de apagones masivos y reconstrucciones exprés. Mientras tanto, la cadena de suministros militar sigue adaptándose a las restricciones globales: informes recientes revelan que la nueva generación de drones rápidos que sobrevuelan el frente recurre de forma masiva a componentes y motores industriales procedentes de Asia. La maquinaria bélica se alimenta de cadenas de valor globales que esquivan con soltura las sanciones occidentales, demostrando que en la economía de guerra actual, los circuitos impresos y los propulsores terminan encontrando siempre el camino hacia el mejor postor.",
+        "pull_quote": "La economía de guerra actual demuestra que los circuitos y propulsores industriales siempre encuentran el camino al frente, esquivando cualquier sanción.",
+        "real_world_impact": "Las pausas humanitarias permiten aliviar de forma muy temporal la presión sobre la red eléctrica dañada, aunque la incertidumbre logística sigue disparando los costes de reposición para los aliados occidentales de Kiev.",
+        "smoke_detector": {
+          "sensational_headline": "¡Paz histórica definitiva en Ucrania tras el acuerdo milagroso de Año Nuevo!",
+          "reality_check": "Es una tregua técnica de apenas 48 horas ideada para intercambiar prisioneros y reorganizar posiciones, no un tratado de paz permanente."
+        },
+        "diplomacy_translator": null,
+        "blindspot_label": null,
+        "double_compass": {
+          "political": {
+            "left_count": 4,
+            "center_count": 4,
+            "right_count": 1
+          },
+          "geographic": {
+            "west_angle": "Destaca la eficacia de la mediación diplomática estadounidense y la urgencia de proteger la infraestructura energética.",
+            "non_west_angle": "Analiza las rutas comerciales de suministros tecnológicos duales que alimentan la nueva generación de drones en el frente.",
+            "lenses_present": [
+              "asia",
+              "west"
+            ]
+          },
+          "perspectives": {
+            "left_angle": "Pone el foco en el coste humanitario de los bombardeos y la urgencia de consolidar canales de intercambio de prisioneros.",
+            "center_angle": "Examina con cautela la fragilidad de los altos el fuego temporales frente a la inercia de los combates en el terreno.",
+            "right_angle": "Subraya la necesidad de mantener el pulso militar y la vigilancia sobre las capacidades logísticas de Moscú."
+          },
+          "sources": [
+            {
+              "name": "Deutsche Welle Top Stories",
+              "url": "https://www.dw.com/en/russia-ukraine-exchange-350-pows-each-in-latest-swap/a-80325254?maca=en-rss-en-top-1022-rdf",
+              "political_bias": "center",
+              "geo_lens": "west"
+            },
+            {
+              "name": "France 24",
+              "url": "https://www.france24.com/en/video/20261231-russia-ukraine-new-year-s-truce-appears-to-hold",
+              "political_bias": "center",
+              "geo_lens": "west"
+            },
+            {
+              "name": "BBC News World",
+              "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+              "political_bias": "center",
+              "geo_lens": "west"
+            },
+            {
+              "name": "El Mundo Internacional",
+              "url": "https://www.elmundo.es/internacional/2026/12/31/6b362c9ae4d4d8e72b8b45c1.html",
+              "political_bias": "right",
+              "geo_lens": "west"
+            },
+            {
+              "name": "France 24",
+              "url": "https://www.france24.com/en/video/20261231-russia-ukraine-swap-350-pows-each-in-us-brokered-exchange",
+              "political_bias": "center",
+              "geo_lens": "west"
+            },
+            {
+              "name": "NPR World",
+              "url": "https://www.npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire",
+              "political_bias": "left",
+              "geo_lens": "west"
+            },
+            {
+              "name": "The Hindu International",
+              "url": "https://www.thehindu.com/news/international/russian-governor-says-ukrainian-attacks-killed-five-in-border-region/article71876010.ece",
+              "political_bias": "left",
+              "geo_lens": "asia"
+            },
+            {
+              "name": "The Hindu International",
+              "url": "https://www.thehindu.com/news/international/russia-ukraine-new-year-ceasefire/article71875093.ece",
+              "political_bias": "left",
+              "geo_lens": "asia"
+            },
+            {
+              "name": "The Guardian World",
+              "url": "https://www.guardian.com/world/2026/dec/31/russia-drones-engines-made-china-ukraine",
+              "political_bias": "left",
+              "geo_lens": "west"
+            }
+          ]
+        },
+        "what_to_watch": [
+          "El cumplimiento de las siguientes ventanas de tregua previstas para la Navidad ortodoxa en enero.",
+          "La evolución de los daños en la red de distribución eléctrica tras el cese temporal de hostilidades."
+        ],
+        "glossary": [
+          {
+            "term": "Tecnología de doble uso",
+            "definition": "Componentes industriales y electrónicos que pueden emplearse tanto para aplicaciones comerciales civiles como para sistemas de armamento militar."
+          }
+        ]
+      },
+      {
+        "id": "c_bangladesh_hasina_return",
+        "section": "portada",
+        "kicker": "Inestabilidad en el delta",
+        "region": "Bangladesh / Sur de Asia",
+        "tags": [
+          "RADAR PERSONAL",
+          "comercio_global",
+          "industria_textil",
+          "geopolitica"
+        ],
+        "is_radar_personal": true,
+        "estimated_read_min": 3,
+        "chapter_info": {
+          "storyline_id": "c_bangladesh_hasina_return",
+          "chapter_number": 3,
+          "storyline_title": "Transición de poder y tensiones fronterizas en el sur de Asia",
+          "recap_before": "Daca lanza una ofensiva de seguridad y blinda sus fronteras tras el frustrado retorno de Sheikh Hasina. El episodio tensa las relaciones diplomáticas con Nueva Delhi y amenaza con generar cuellos de botella comerciales en la región."
+        },
+        "headline": "El fantasma de Hasina sacude la industria textil de Bangladesh y su frontera",
+        "subheadline": "El frustrado intento de retorno de la exmandataria paraliza la confianza de los compradores internacionales y beneficia a sus competidores regionales.",
+        "quick_summary": "La intentona de regreso de la depuesta primera ministra Sheikh Hasina desata disturbios en Daca y obliga a las autoridades a blindar las fronteras. La incertidumbre política golpea de lleno al sector textil bengalí, pilar exportador del país, justo cuando India busca arrebatarle cuota de mercado en Occidente.",
+        "facts_only": [
+          "El intento fallido de retorno político de Sheikh Hasina ha provocado nuevas protestas callejeras y altercados en Bangladesh.",
+          "El sector de la confección representa más del 80 por ciento de los ingresos por exportación del país y da empleo a 4 millones de personas.",
+          "Analistas internacionales advierten que la inestabilidad puede desviar contratos textiles hacia industrias competidoras como la india."
+        ],
+        "deep_analysis": "En el tablero del comercio global, el inversor extranjero es una criatura profundamente cobarde: huye del ruido político con la misma rapidez con la que busca costes laborales baratos. Bangladesh es el claro ejemplo de este delicado equilibrio. Con una industria textil que sostiene el 10 por cent de su producto interior bruto y genera cuatro millones de empleos directos, cualquier sobresalto en las calles de Daca se traduce inmediatamente en dudas en las juntas directivas de las grandes marcas de moda occidentales. El frustrado retorno de la exmandataria Sheikh Hasina ha reabierto cicatrices institucionales que el gobierno provisional aspiraba a cerrar con una fachada de orden y continuidad económica.\n\nQuien observa este pulso con una sonrisa disimulada es su gran vecino del subcontinente. Mientras Daca despliega controles de seguridad en las fronteras y desvía recursos hacia el control del orden público, la industria textil india se relame ante la posibilidad de ganar acceso preferente a los mercados occidentales gracias a nuevos acuerdos comerciales. Las cadenas de suministro globales odian la fricción burocrática y los cierres de fronteras imprevistos; si una fábrica en Chittagong no puede garantizar plazos de entrega estables debido a huelgas o altercados, el pedido viaja de inmediato a Gujarat o Tamil Nadu.\n\nAl final, la supervivencia política de las élites locales choca contra la implacable ley de la oferta y la demanda global. Si los disturbios persisten, la fuga de pedidos internacionales no tardará en vaciar los talleres de costura, convirtiendo una crisis institucional en una emergencia macroeconómica que afectará directamente a los bolsillos de millones de trabajadores bengalíes que solo intentan llegar a fin de mes.",
+        "pull_quote": "El inversor extranjero huye del ruido político con la misma rapidez con la que busca costes laborales baratos.",
+        "real_world_impact": "Los retrasos en los envíos de prendas textiles y la pérdida de confianza compradora pueden forzar a las marcas globales a diversificar sus proveedores hacia Vietnam e India.",
+        "smoke_detector": null,
+        "diplomacy_translator": null,
+        "blindspot_label": null,
+        "double_compass": {
+          "political": {
+            "left_count": 0,
+            "center_count": 1,
+            "right_count": 0
+          },
+          "geographic": {
+            "west_angle": "Monitorea el impacto sobre las cadenas de suministro de marcas minoristas occidentales de ropa.",
+            "non_west_angle": "Analiza la competencia directa entre los gigantes textiles del sur de Asia por capturar cuota exportadora.",
+            "lenses_present": [
+              "asia"
+            ]
+          },
+          "perspectives": {
+            "left_angle": "Pone el acento en la vulnerabilidad social y laboral de los millones de empleados del sector de la confección.",
+            "center_angle": "Evalúa el riesgo macroeconómico derivado de la inestabilidad política para la balanza comercial bengalí.",
+            "right_angle": "Destaca la oportunidad comercial para competidores regionales ante los tropiezos logísticos de Daca."
+          },
+          "sources": [
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/week-asia/economics/article/3379968/why-unrest-bangladesh-over-hasinas-failed-return-may-hurt-its-garment-sector",
+              "political_bias": "center",
+              "geo_lens": "asia"
+            }
+          ]
+        },
+        "what_to_watch": [
+          "Los índices de cancelación de pedidos en los puertos de exportación textil de Bangladesh durante el primer trimestre de 2027.",
+          "Los movimientos diplomáticos entre Daca y Nueva Delhi respecto a la gestión de fronteras."
+        ],
+        "glossary": [
+          {
+            "term": "Industria de la confección",
+            "definition": "Sector económico enfocado en la fabricación masiva de prendas de vestir, caracterizado por su alta dependencia de la mano de obra intensiva."
+          }
+        ]
+      },
+      {
+        "id": "portada-04-kashmir-avalanche",
+        "section": "portada",
+        "kicker": "Catástrofe en el Himalaya",
+        "region": "Cachemira / India",
+        "tags": [
+          "clima",
+          "humanitario",
+          "asia",
+          "infraestructura"
+        ],
+        "is_radar_personal": false,
+        "estimated_read_min": 3,
+        "chapter_info": {
+          "storyline_id": "portada-04-kashmir-avalanche",
+          "chapter_number": 1,
+          "storyline_title": "El colapso invernal y aludes extremos en el Himalaya",
+          "recap_before": "NUEVO HILO EN SEGUIMIENTO"
+        },
+        "headline": "Tragedia en el Himalaya: aludes históricos sepultan comunidades en Cachemira",
+        "subheadline": "Las mayores nevadas en medio siglo dejan más de 65 muertos y decenas de desaparecidos, colapsando los rescates en valles remotos.",
+        "quick_summary": "Una serie de avaludes masivos provocados por las peores nevadas en cincuenta años sepultan aldeas enteras en la Cachemira administrada por India. El balance provisional supera los 65 fallecidos mientras las tormentas invernales bloquean el acceso de los equipos de rescate.",
+        "facts_only": [
+          "Más de 65 personas han perdido la vida a causa de una cadena de avaludes en la región de Cachemira.",
+          "Las nevadas y lluvias torrenciales constituyen el temporal más severo registrado en el Himalaya en más de medio siglo.",
+          "Decenas de personas continúan desaparecidas bajo metros de nieve en valles de difícil acceso como Gurez."
+        ],
+        "deep_analysis": "La naturaleza suele recordarle a los Estados sus límites operativos con una brutalidad inapelable. En los valles remotos de Cachemira, donde la geografía montañosa ya impone de por sí barreras logísticas formidables durante el invierno, el peor temporal de los últimos cincuenta años ha transformado las laderas en trampas mortales. Aldeas enteras han quedado sepultadas bajo masas ingentes de nieve y lodo, dejando a las autoridades locales sin capacidad operativa inmediata para desplegar maquinaria pesada en carreteras bloqueadas.\n\nDesde una perspectiva económica y de gestión pública, estos desastres extremos ponen a prueba la capacidad de respuesta de los gobiernos centrales en regiones periféricas altamente militarizadas y sensibles. Desplegar helicópteros de rescate y equipos de emergencia en medio de ventiscas continuas no es solo un desafío técnico, sino un recordatorio de la vulnerabilidad de las infraestructuras básicas frente a fenómenos meteorológicos extremos. La prioridad inmediata es salvar vidas en las zonas aisladas, pero la factura de reconstrucción de viales, puentes y redes eléctricas recaerá pesadamente sobre los presupuestos regionales.\n\nQuienes pagan el pato, una vez más, son las comunidades locales de pastores y agricultores de montaña, cuya subsistencia queda arrasada en cuestión de minutos. Mientras los despachos políticos en Nueva Delhi evalúan los daños materiales y coordinan la ayuda humanitaria de urgencia, los habitantes del Himalaya sufren las consecuencias directas de un colapso invernal que vuelve a evidenciar la fragilidad humana ante la furia de los elementos.",
+        "pull_quote": "La naturaleza recuerda con brutalidad los límites de la logística estatal cuando el invierno golpea los valles más remotos.",
+        "real_world_impact": "El corte prolongado de las comunicaciones terrestres en Cachemira afectará al suministro de bienes básicos y combustible para las poblaciones locales durante las semanas más frizas del invierno.",
+        "smoke_detector": null,
+        "diplomacy_translator": null,
+        "blindspot_label": null,
+        "double_compass": {
+          "political": {
+            "left_count": 2,
+            "center_count": 3,
+            "right_count": 1
+          },
+          "geographic": {
+            "west_angle": "Informa sobre el impacto humanitario y las operaciones de rescate desde la perspectiva de la prensa internacional.",
+            "non_west_angle": "Detalla la respuesta de las autoridades locales en el Himalaya y la gravedad del fenómeno meteorológico regional.",
+            "lenses_present": [
+              "asia",
+              "west"
+            ]
+          },
+          "perspectives": {
+            "left_angle": "Enfatiza la magnitud de la crisis humanitaria y la urgencia de asistencia para las comunidades sepultadas.",
+            "center_angle": "Ofrece un recuento detallado de los daños materiales y las dificultades logísticas de los equipos de rescate.",
+            "right_angle": "Subraya el impacto sobre la infraestructura vial y la respuesta de los servicios de emergencia estatales."
+          },
+          "sources": [
+            {
+              "name": "El Mundo Internacional",
+              "url": "https://www.elmundo.es/internacional/2026/12/31/6b3633affc6c83dc318b4591.html",
+              "political_bias": "right",
+              "geo_lens": "west"
+            },
+            {
+              "name": "BBC News World",
+              "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+              "political_bias": "center",
+              "geo_lens": "west"
+            },
+            {
+              "name": "NPR World",
+              "url": "https://www.npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir",
+              "political_bias": "left",
+              "geo_lens": "west"
+            },
+            {
+              "name": "El País Internacional",
+              "url": "https://elpais.com/internacional/2026-12-31/una-avalancha-causa-decenas-de-muertos-en-cachemira.html",
+              "political_bias": "left",
+              "geo_lens": "west"
+            },
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/news/asia/south-asia/article/3379961/more-60-feared-killed-avalanche-indian-kashmir",
+              "political_bias": "center",
+              "geo_lens": "asia"
+            },
+            {
+              "name": "Deutsche Welle Top Stories",
+              "url": "https://www.dw.com/en/india-news-scores-feared-dead-after-avalanche-buries-kashmir-village/live-80323748?maca=en-rss-en-top-1022-rdf",
+              "political_bias": "center",
+              "geo_lens": "west"
+            }
+          ]
+        },
+        "what_to_watch": [
+          "El avance de las labores de desescombro y rescate en el valle de Gurez a medida que amainen las tormentas.",
+          "Los informes meteorológicos sobre nuevas alertas de aludes en el arco occidental del Himalaya."
+        ],
+        "glossary": [
+          {
+            "term": "Alud",
+            "definition": "Masa de nieve que se desliza con violencia por la ladera de un monte, frecuentemente arrastrando rocas y vegetación."
+          }
+        ]
+      }
+    ],
+    "mercados": [
+      {
+        "id": "mercados-01-copper-tariffs-us",
+        "section": "mercados",
+        "kicker": "Guerra del metal rojo",
+        "region": "Global",
+        "tags": [
+          "comercio_global",
+          "materias_primas",
+          "aranceles"
+        ],
+        "is_radar_personal": true,
+        "estimated_read_min": 4,
+        "chapter_info": {
+          "storyline_id": "mercados-01-copper-tariffs-us",
+          "chapter_number": 1,
+          "storyline_title": "Guerra arancelaria del cobre y reestructuración de suministros mineros",
+          "recap_before": "La Casa Blanca amplía el arsenal proteccionista con un gravamen severo a las importaciones de cobre refinado, tensionando las cadenas de suministro globales y disparando la cotización del metal en las principales bolsas."
+        },
+        "headline": "El arancel del 15% al cobre de Trump descoloca las cadenas industriales globales",
+        "subheadline": "Washington golpea el mercado mundial del metal con gravámenes que duplicarán su presión en 2028, disparando la volatilidad en Wall Street y forzando a los gigantes mineros de Chile, Canadá y Perú a recalcular sus márgenes.",
+        "quick_summary": "La imposición de un arancel del 15% al cobre refinado por parte de Estados Unidos busca blindar la producción local, pero encarece de inmediato los costes para la industria manufacturera norteamericana y sacude las exportaciones de los mayores productores mundiales.",
+        "facts_only": [
+          "Estados Unidos ha decretado un arancel del 15% sobre las importaciones de cobre refinado que entrará en vigor de forma inminente.",
+          "El gravamen sobre el metal rojo tiene previsto duplicarse de cara al año 2028.",
+          "Países exportadores clave como Chile, Canadá y Perú figuran entre los principales afectados por la nueva barrera comercial.",
+          "Los precios del cobre reaccionaron en las bolsas internacionales con fuertes repuntes y episodios de alta volatilidad."
+        ],
+        "deep_analysis": "La decisión de la administración estadounidense de aplicar un arancel del 15% al cobre refinado responde a la clásica lógica mercantilista de proteger la producción doméstica frente a la competencia exterior, ignorando por completo la realidad de unas cadenas de suministro globales profundamente entrelazadas. Estados Unidos no produce todo el metal que sus industrias de automoción, construcción y tecnología necesitan, por lo que este impuesto no actúa como un escudo mágico, sino como un impuesto directo sobre los fabricantes norteamericanos. En términos de incentivos económicos, ¿quién pone la pasta y quién paga el pato? La factura la pagan las empresas de transformación industrial de EE. UU., que verán sus costes de aprodisionamiento disparados, erosionando sus márgenes o trasladando la subida al consumidor final en plena lucha inflacionaria.\n\nPor el lado de la oferta, los grandes productores latinoamericanos y globales como Chile, Canadá y Perú se enfrentan a un tablero de ajedrez completamente alterado. Aunque el metal experimenta un repunte temporal en su cotización bursátil por el pánico a la escasez inmediata, el desvío de flujos comerciales hacia otros mercados como Europa o Asia generará distorsiones a medio plazo. Las mineras globales tendrán que reconfigurar sus rutas logísticas y contratos a largo plazo para sortear el muro arancelario estadounidense, lo que encarece el transporte y reduce la eficiencia del mercado global de materias primas. Al final, fragmentar el comercio del cobre mediante decretos políticos solo añade fricción a un sector que ya sufre para cubrir la demanda verde de la transición energética.\n\nEsta medida demuestra una vez más cómo la geopolítica manda sobre la racionalidad económica. Mientras los inversores especulan con los vaivenes de precios a corto plazo, la industria real se adentra en un escenario de costes impredecibles. La promesa de resnear la producción nacional choca con la cruda realidad de que las minas y refinerías no se construyen de la noche a la mañana. El resultado neto es una economía global más cara, menos eficiente y permanentemente anestesiada a base de parches proteccionistas que terminan asfixiando al propio eslabón que pretendían defender.",
+        "pull_quote": "El arancel al cobre no protege la industria norteamericana; la obliga a comprar más caro en un mercado global fragmentado por la política.",
+        "real_world_impact": "¿Y esto cómo se nota en el mundo real? Se traduce en un encarecimiento inmediato de cualquier producto que requiera cableado eléctrico, componentes electrónicos o piezas de automoción. Las empresas estadounidenses trasladarán este sobrecoste a los hogares, inflando de rebote la cesta de la compra y complicando la tarea de los bancos centrales para enfriar los precios.",
+        "smoke_detector": {
+          "sensational_headline": "¡Colapso total del cobre! El suministro mundial se congela por los aranceles de EE. UU.",
+          "reality_check": "No hay un colapso físico del metal; lo que hay es un cambio artificial en las rutas comerciales y un encarecimiento fiscal para entrar en el mercado estadounidense que obliga a desviar los cargamentos hacia otros continentes."
+        },
+        "diplomacy_translator": null,
+        "blindspot_label": null,
+        "double_compass": {
+          "political": {
+            "left_count": 1,
+            "center_count": 2,
+            "right_count": 0
+          },
+          "geographic": {
+            "west_angle": "Impacto directo en la política comercial de Washington y sus aliados tradicionales.",
+            "non_west_angle": "Repercusión en los países exportadores del Sur Global y reorientación de flujos hacia Asia.",
+            "lenses_present": [
+              "asia",
+              "economics",
+              "west"
+            ]
+          },
+          "perspectives": {
+            "left_angle": "Enfatiza el riesgo de desestabilización en los países productores y el impacto inflacionario sobre la industria.",
+            "center_angle": "Analiza con frialdad los movimientos bursátiles, los plazos de aplicación y la reorganización de las rutas de importación.",
+            "right_angle": "Justifica la medida como un instrumento legítimo de defensa comercial y soberanía industrial frente a distorsiones externas."
+          },
+          "sources": [
+            {
+              "name": "Bloomberg Markets",
+              "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTVpucy1uMWxGRkFKOWg5QlRoN1hteWhaakMwTFZlYjN0b2J4YUcwQVppSlp0Z2pSVFBKejdXX1lYc1VfNERyUWZ4cW12YWMxU1dIeDduRnNaTVdOQndsRVlGNk01NzF4a1F6NFk0LWdUT3dLOFpPMUlxY1QzVUMybFNMMUpPU09JSVk2dk11UHV6aWVE?oc=5",
+              "political_bias": "center",
+              "geo_lens": "economics"
+            },
+            {
+              "name": "Cinco Días",
+              "url": "https://elpais.com/economia/2026-12-31/trump-impone-aranceles-del-15-al-cobre-y-sacude-el-mercado-mundial-del-metal.html",
+              "political_bias": "left",
+              "geo_lens": "economics"
+            },
+            {
+              "name": "Reuters World",
+              "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWXpIMlZpQVJEd0Z3Rm10UmxQY3Awd2JFejFxdHR3cTlrazg3VzdGMjFFRzhVcDU5M2xWOWVjbHdFekhRb2dQSDFUNllibXBBWWNCX3cyaTJKakYyWlJIMWFaTzVRdURSLUhoNDg5amh2Q29XZHdiRGljY0hFQWhCM2hpWGlWSVE2alljVkhsZUF4UjZEVFJZdHFmRlhsbG1YUXhYRDVMMUtYNjVOR1ZUQVd6MA?oc=5",
+              "political_bias": "center",
+              "geo_lens": "west"
+            }
+          ]
+        },
+        "what_to_watch": [
+          "La evolución de los inventarios de cobre en las bolsas de metales de Londres y Nueva York.",
+          "Las posibles represalias comerciales o demandas ante la OMC por parte de Chile y Perú.",
+          "El ritmo de inversión en nuevas fundiciones dentro de Estados Unidos para sustituir el metal importado."
+        ],
+        "glossary": [
+          {
+            "term": "Cobre refinado",
+            "definition": "Metal sometido a procesos químicos y electrolíticos para eliminar impurezas, alcanzando el grado de pureza necesario para su uso industrial y eléctrico."
+          },
+          {
+            "term": "Sección 232",
+            "definition": "Mecanismo legal de la legislación comercial estadounidense que permite imponer restricciones a las importaciones bajo el pretexto de proteger la seguridad nacional."
+          }
+        ]
+      },
+      {
+        "id": "mercados-02-gold-and-inflation",
+        "section": "mercados",
+        "kicker": "Resaca monetaria",
+        "region": "Estados Unidos / Global",
+        "tags": [
+          "bancos_centrales",
+          "inflacion",
+          "oro"
+        ],
+        "is_radar_personal": true,
+        "estimated_read_min": 4,
+        "chapter_info": {
+          "storyline_id": "mercados-02-gold-and-inflation",
+          "chapter_number": 2,
+          "storyline_title": "Desajustes monetarios, tipos de interés y refugios de inversión",
+          "recap_before": "El oro sufre su peor año desde 2013 al ceder más del 30% presionado por los tipos altos de la Fed. La inflación en España se modera hasta el 3,5% gracias al abaratamiento de los carburantes. Los mercados globales cotizan con prudencia a la espera de las actas de los bancos centrales."
+        },
+        "headline": "El peor año del oro desde 2013 y el coste de la resaca monetaria de la Fed",
+        "subheadline": "El metal precioso cede más de un 30% acorralado por unos tipos de interés en máximos de 25 años en EE. UU., mientras las actas de la Reserva Federal confirman que el dinero seguirá caro durante 2027.",
+        "quick_summary": "La combinación de tipos de interés en máximos históricos y un dólar fuerte ha castigado al oro con su peor ejercicio en más de una década, desbaratando el refugio tradicional de los inversores ante un panorama monetario implacable.",
+        "facts_only": [
+          "El oro acumula una caída superior al 30% en su peor año bursátil desde 2013.",
+          "Los rendimientos de referencia en Estados Unidos se sitúan en máximos de los últimos 25 años.",
+          "Las actas de la Reserva Federal confirman la disposición de la autoridad monetaria a mantener o incluso endurecer los tipos ante la persistencia inflacionaria.",
+          "Los inversores globales se ven obligados a replantear sus carteras defensivas ante la escasa rentabilidad de los activos refugio tradicionales."
+        ],
+        "deep_analysis": "El desplome del oro superior al 30% durante este ejercicio es la consecuencia directa de una ecuación financiera elemental: cuando los bancos centrales pagan tipos de interés elevados por la deuda pública libre de riesgo, el oro —un activo que no ofrece ningún tipo de cupón ni dividendo— deja de ser atractivo para el gran capital institucional. Con los rendimientos de los bonos estadounidenses anclados en máximos de veinticinco años, mantener dinero en metal precioso implica un coste de oportunidad gigantesco. ¿Quién pone la pasta? Los fondos de inversión y los grandes patrimonios que han vaciado sus posiciones en oro para capturar rentabilidades seguras en la renta fija soberana norteamericana, dejando a los pequeños ahorradores atrapados en el vagón de cola de la corrección.\n\nPor su parte, las actas de la Reserva Federal publicadas recientemente han terminado de disipar cualquier esperanza de recortes rápidos de tipos. La retórica de los gobernadores sigue siendo firmemente restrictiva, con un sector de la autoridad monetaria dispuesto a mantener la presión para evitar que el fantasma de la inflación resurja. En este contexto, la resaca monetaria global castiga no solo a los metales preciosos, sino a cualquier economía endeudada que dependa de la financiación en dólares. Los países emergentes y las empresas con balances apalancados sufren el castigo de un precio del dinero que no cede al ritmo que los mercados optimistas descontaban a principios de año.\n\nAterrizando la macroeconomía al asfalto, esta política monetaria de tipos altos actúa como un torniquete. Si bien en Europa la inflación se modera tímidamente gracias al alivio puntual de los carburantes, el coste de la financiación hipotecaria y empresarial sigue estrangulando el crecimiento real. Los bancos centrales han optado por priorizar la estabilidad de precios a costa de enfriar la actividad económica, demostrando que la borrachera de estímulos de la década pasada se paga ahora con una resaca larga, dolorosa y cargada de restricciones para el ciudadano de a pie.",
+        "pull_quote": "Cuando el dinero rinde al máximo en la deuda pública, el oro deja de ser un refugio para convertirse en un lujo muy caro.",
+        "real_world_impact": "¿Y esto cómo se nota en el mundo real? Se refleja directamente en las cuotas de las hipotecas a tipo variable y en los préstamos corporativos, que siguen encarecidos. Aunque la inflación general dé tregua en partidas concretas como la gasolina, financiarse para comprar una vivienda o abrir un negocio continúa costando un ojo de la cara.",
+        "smoke_detector": null,
+        "diplomacy_translator": null,
+        "blindspot_label": null,
+        "double_compass": {
+          "political": {
+            "left_count": 0,
+            "center_count": 3,
+            "right_count": 0
+          },
+          "geographic": {
+            "west_angle": "Enfoque centrado en la política monetaria de la Reserva Federal y el impacto en los mercados occidentales.",
+            "non_west_angle": "Efecto dominó sobre las reservas de divisas de economías emergentes y flujos de capital globales.",
+            "lenses_present": [
+              "economics"
+            ]
+          },
+          "perspectives": {
+            "left_angle": "Destaca el impacto social de los tipos altos sobre el acceso al crédito y la necesidad de proteger a las economías familiares.",
+            "center_angle": "Se centra en el análisis técnico de los mercados de deuda, el comportamiento del oro y las actrices de la banca central.",
+            "right_angle": "Defiende la ortodoxia monetaria y la necesidad de mantener tipos elevados para aniquilar cualquier rebrote inflacionario."
+          },
+          "sources": [
+            {
+              "name": "Bloomberg Markets",
+              "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMll0QzRTRlA5VWt6ZWJ4VDBxNU55d2YyTVZhYlg0dmpsYVg0MWI1Ti1fX1J6ZXNFZ3VEWXRqMFVWcHBwZUp4dTdGMU1ESDYySk85bVRXckZsczE2VHJOTFVDZ2JpVWtxWGtland3TC14ME94Yi1jV0NqSjlXOHI5N0RtT2RNRlprSFlncHJJWkZyMElyOUFIOXVfbGNPUEVUaVR1RTFrODhzRE5lc2JnaWxR?oc=5",
+              "political_bias": "center",
+              "geo_lens": "economics"
+            },
+            {
+              "name": "Financial Times World",
+              "url": "https://www.ft.com/content/2aaffb47-efd1-45f4-ba46-36ed8a76c866",
+              "political_bias": "center",
+              "geo_lens": "economics"
+            },
+            {
+              "name": "CNBC Finance",
+              "url": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html",
+              "political_bias": "center",
+              "geo_lens": "economics"
+            }
+          ]
+        },
+        "what_to_watch": [
+          "Las próximas comparecencias de los miembros de la Reserva Federal en busca de pistas sobre un posible cambio de rumbo en los tipos.",
+          "La evolución de los flujos de inversión hacia los fondos cotizados (ETF) respaldados por oro.",
+          "Los datos de empleo e inflación en EE. UU., que dictarán la paciencia o urgencia del banco central."
+        ],
+        "glossary": [
+          {
+            "term": "Acta de la Fed",
+            "definition": "Informe detallado que publica la Reserva Federal semanas después de sus reuniones de política monetaria, revelando los debates internos y la inclinación de sus miembros hacia la subida o bajada de tipos."
+          },
+          {
+            "term": "Coste de oportunidad",
+            "definition": "Valor de la mejor opción a la que se renuncia al tomar una decisión económica específica, como invertir en oro en lugar de comprar bonos soberanos con alta rentabilidad."
+          }
+        ]
+      },
+      {
+        "id": "mercados-03-china-car-ban-us",
+        "section": "mercados",
+        "kicker": "Bloqueo automotriz",
+        "region": "Estados Unidos / China",
+        "tags": [
+          "comercio_global",
+          "automocion",
+          "tecnologia"
+        ],
+        "is_radar_personal": true,
+        "estimated_read_min": 4,
+        "chapter_info": {
+          "storyline_id": "mercados-03-china-car-ban-us",
+          "chapter_number": 1,
+          "storyline_title": "El bloqueo comercial y de automoción entre EE. UU. y China",
+          "recap_before": "Washington aprueba una legislación histórica con amplio respaldo bipartidista para prohibir la venta de vehículos chinos en el mercado estadounidense durante al menos quince años, alegando motivos de seguridad nacional y protección industrial."
+        },
+        "headline": "Cierre total: Washington prohíbe los coches chinos en EE. UU. hasta 2042",
+        "subheadline": "La legislación bipartidista firmada en la Casa Blanca blinda a los gigantes automotrices estadounidenses frente a la ofensiva de los vehículos eléctricos chinos, elevando la tensión geopolítica con Pekín.",
+        "quick_summary": "Estados Unidos ha cerrado oficialmente su mercado a la automoción procedente de China mediante una ley drástica que se prolongará hasta 2042, invocando la seguridad nacional y la urgencia de proteger el empleo industrial local frente a la competencia asiática.",
+        "facts_only": [
+          "Donald Trump ha firmado una ley que prohíbe la venta, importación y fabricación de coches chinos en Estados Unidos hasta al menos 2042.",
+          "La medida contó con un sólido apoyo bipartidista en el Congreso y el respaldo explícito de la industria automotriz norteamericana.",
+          "Pekín ha criticado duramente la decisión y ha anunciado que tomará medidas para defender los intereses de sus empresas.",
+          "Esta prohibición se suma a las recientes restricciones sobre semiconductores y componentes tecnológicos avanzados."
+        ],
+        "deep_analysis": "La promulgación de la ley que destierra a los vehículos chinos del mercado estadounidense hasta 2042 marca un antes y un después en la desglobalización del sector industrial. Los fabricantes de automóviles tradicionales de Detroit, incapaces de competir en costes y eficiencia tecnológica con el ecosistema de vehículos eléctricos de Pekín, han encontrado en la bandera de la seguridad nacional el salvavidas perfecto. ¿Quién pone la pasta y quién paga el pato? Los fabricantes chinos pierden el acceso al segundo mercado automovilístico más grande del planeta, mientras que el consumidor estadounidense pagará el pato al quedarse sin alternativas de movilidad eléctrica económica, subvencionando indirectamente la ineficiencia de los gigantes automotrices locales.\n\nDesde una perspectiva económica, esta barrera de quince años actúa como un monopolio protegido por decreto ley. En lugar de forzar a la industria nacional a innovar y abaratar costes mediante la competencia, Washington prefiere levantar un foso medieval amparándose en el espionaje digital y la vulnerabilidad de las redes de datos conectadas. Los coches modernos son ordenadores con ruedas, y la excusa de que los datos de telemetría terminen en servidores asiáticos ha servido de coartada perfecta para blindar los puestos de trabajo del cinturón industrial estadounidense de cara a citas electorales futuras.\n\nPor su parte, Pekín no se quedará de brazos cruzados. El gobierno chino ha advertido que defenderá sus intereses comerciales, lo que anticipa una escalada en la guerra de represalias tecnológicas. Si Estados Unidos bloquea coches, es probable que China endurezca el acceso a tierras raras y minerales críticos indispensables para la transición energética occidental. El tablero comercial global se fragmenta definitivamente en bloques estancos, donde la eficiencia del libre mercado ha sido sacrificada en el altar de la geopolítica defensiva y el miedo mutuo.",
+        "pull_quote": "Cuando no puedes ganar al coche chino en la carretera de la libre competencia, lo prohíbes en los despachos bajo la bandera de la seguridad nacional.",
+        "real_world_impact": "¿Y esto cómo se nota en el mundo real? Se traduce en precios de los vehículos artificialmente inflados para los conductores norteamericanos, que no podrán acceder a coches eléctricos baratos. A su vez, estimula una carrera de subsidios y aranceles cruzados que encarece la tecnología verde a escala global.",
+        "smoke_detector": {
+          "sensational_headline": "¡Invasión detenida! EE. UU. blinda sus carreteras frente al espionaje sobre ruedas de Pekín",
+          "reality_check": "Más allá de los riesgos teóricos de ciberseguridad, el motor principal de la prohibición es la incapacidad de los fabricantes tradicionales estadounidenses para competir con los precios y la tecnología de los vehículos eléctricos chinos."
+        },
+        "diplomacy_translator": {
+          "official_quote": "Esta legislación responde estrictamente a la imperiosa necesidad de salvaguardar nuestra infraestructura crítica y proteger los puestos de trabajo de nuestros sufridos trabajadores frente a prácticas de mercado desleales.",
+          "plain_spanish": "Nuestros fabricantes locales se están quedando atrás frente a los chinos y, como no podemos competir con sus precios, vamos a prohibirles la entrada al mercado durante quince años."
+        },
+        "blindspot_label": null,
+        "double_compass": {
+          "political": {
+            "left_count": 2,
+            "center_count": 1,
+            "right_count": 0
+          },
+          "geographic": {
+            "west_angle": "Perspectiva de protección industrial y defensa de los estándares de seguridad nacional en Occidente.",
+            "non_west_angle": "Respuesta airada de Pekín ante un veto comercial calificado de discriminatorio y proteccionista.",
+            "lenses_present": [
+              "asia",
+              "economics",
+              "west"
+            ]
+          },
+          "perspectives": {
+            "left_angle": "Subraya el riesgo de escalada comercial y el impacto sobre los precios de la transición energética para los consumidores.",
+            "center_angle": "Informa sobre el consenso bipartidista en el Congreso y las reacciones oficiales de ambos gobiernos.",
+            "right_angle": "Enfatiza la urgencia de defender la soberanía tecnológica y el empleo industrial frente al dumping asiático."
+          },
+          "sources": [
+            {
+              "name": "Cinco Días",
+              "url": "https://elpais.com/economia/2026-12-31/trump-cierra-el-mercado-estadounidense-a-los-coches-chinos-al-menos-hasta-2042.html",
+              "political_bias": "left",
+              "geo_lens": "economics"
+            },
+            {
+              "name": "The Guardian World",
+              "url": "https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill",
+              "political_bias": "left",
+              "geo_lens": "west"
+            },
+            {
+              "name": "Deutsche Welle Top Stories",
+              "url": "https://www.dw.com/en/us-trump-signs-bill-banning-chinese-cars-until-2042/a-80324155?maca=en-rss-en-top-1022-rdf",
+              "political_bias": "center",
+              "geo_lens": "west"
+            }
+          ]
+        },
+        "what_to_watch": [
+          "Las posibles contramedidas comerciales de China sobre los fabricantes de automóviles occidentales instalados en su territorio.",
+          "El impacto en los planes de expansión global de los gigantes chinos del coche eléctrico hacia Europa y América Latina.",
+          "Los litigios legales que puedan presentar los importadores afectados ante los tribunales federales de EE. UU."
+        ],
+        "glossary": [
+          {
+            "term": "Vehículo conectado",
+            "definition": "Automóvil equipado con sistemas de comunicación inalámbrica que permiten el intercambio constante de datos de navegación, diagnóstico y entretenimiento con servidores externos."
+          },
+          {
+            "term": "Legislación bipartidista",
+            "definition": "Normativa que recibe el voto favorable tanto del partido gobernante como de la oposición en el poder legislativo, reflejando un consenso estratégico nacional."
+          }
+        ]
+      }
+    ],
+    "radar_oculto": [
+      {
+        "id": "radar-01-sahel-expulsion-arabs",
+        "section": "radar_oculto",
+        "kicker": "Éxodo en el Sahel",
+        "region": "África Occidental",
+        "tags": [
+          "Níger",
+          "Chad",
+          "Sahel",
+          "Refugiados",
+          "Blidspot"
+        ],
+        "is_radar_personal": false,
+        "estimated_read_min": 4,
+        "chapter_info": {
+          "storyline_id": "radar-01-sahel-diplomacy",
+          "chapter_number": 2,
+          "storyline_title": "El tablero disputado del Sahel: recursos, fronteras y pragmatismo europeo",
+          "recap_before": "Bruselas tantea un acercamiento pragmático a las juntas militares de Malí, Níger y Burkina Faso para frenar el avance de Rusia y China. Las autoridades locales exigen soberanía absoluta mientras se producen expulsiones masivas de minorías como los Mahamid Arabs. Francia se opone a este giro diplomático que ignora la crisis humanitaria."
+        },
+        "headline": "Éxodo silencioso en Níger: decenas de miles de nómadas árabes huyen de la junta militar",
+        "subheadline": "La expulsión masiva de los Mahamid Arabs amenaza con dejar apátridas a miles de personas bajo acusaciones sin contrastar de apoyo al yihadismo.",
+        "quick_summary": "La junta militar de Níger expulsa a miles de nómadas árabes, provocando una crisis humanitaria ignorada en las cancillerías europeas, más ocupadas en mantener canales abiertos con los golpistas.",
+        "facts_only": [
+          "El ministro del Interior nigerino, general Mohamed Toumba, anunció la orden de expulsión en abril de 2026.",
+          "La fecha límite para la salida de los Mahamid Arabs se fijó para el 31 de diciembre.",
+          "Las autoridades acusan a la minoría nómada de connivencia con grupos armados en la cuenca del lago Chad."
+        ],
+        "deep_analysis": "Mientras las cancillerías occidentales hacen equilibrios diplomáticos para no perder comba frente a Rusia y China en el Sahel, la junta militar de Níger ejecuta una purga demográfica a la callada. El ultimátum impuesto por Niamey para expulsar a decenas de miles de miembros de la comunidad Mahamid Arabs demuestra que el discurso de soberanía nacional de los nuevos hombres fuertes de África suele traducirse en persecución de minorías cuando apretuja el zapato de la seguridad interior. La coartada oficial apunta a supuestos vínculos con el yihadismo en el lago Chad, pero organizaciones de derechos humanos denuncian que se trata de una medida arbitraria que aboca al limbo jurídico y a la intemperie a miles de nómadas sin permitirles un juicio justo.\n\nA los despachos de Bruselas, París o Berlín este drama humanitario les llega con sordina. Europa negocia con las juntas golpistas porque necesita frenar los flujos migratorios y asegurar el suministro de materias primas críticas, prefiriendo mirar hacia otro lado ante las vulneraciones flagrantes de derechos fundamentales. La cruda realidad geopolítica dicta que los intereses de seguridad superan cualquier dilema ético. Si hay que pactar con generales que deportan poblaciones enteras para mantener una frágil estabilidad en la región, se hace y punto, relegando el sufrimiento de los nómadas árabes a una simple nota a pie de página en los informes consulares.\n\nEste punto ciego mediático e institucional revela la hipocresía estructural con la que Occidente mide sus intervenciones o silencios en el Sur Global. Cuando conviene comercializar uranio o contener el avance de mercenarios rusos, las violaciones de los derechos humanos se archivan en el cajón de los daños colaterales. El éxodo masivo hacia la frontera con Chad no solo desestabiliza a un vecindario ya de por sí al borde del colapso, sino que saca a relucir la absoluta falta de instrumentos reales de protección humanitaria cuando las dictaduras militares deciden limpiar sus fronteras bajo el aplauso silencioso de sus socios internacionales.",
+        "pull_quote": "La geopolítica del pragmatismo europeo en el Sahel prefiere mirar hacia otro lado mientras las juntas militares ejecutan purgas demográficas a espaldas de la crisis humanitaria.",
+        "real_world_impact": "El desplazamiento forzoso agrava la presión migratoria en la convulsa frontera con Chad y consolida el aislamiento humanitario de las zonas rurales del Sahel central.",
+        "smoke_detector": {
+          "sensational_headline": "¡Níger desata una guerra étnica total que pondrá en jaque a todo el continente africano!",
+          "reality_check": "Se trata de una expulsión sectaria y focalizada contra una minoría nómada específica bajo excusas antiterroristas, muy grave pero limitada geográficamente."
+        },
+        "diplomacy_translator": {
+          "official_quote": "Estamos adoptando medidas firmes y soberanas para garantizar la seguridad territorial y neutralizar la logística de los grupos terroristas que amenazan la estabilidad del Estado.",
+          "plain_spanish": "Vamos a echar a patadas a esta minoría incómoda para demostrar mano dura, y si terminan en el desierto sin papeles, es su problema."
+        },
+        "blindspot_label": "Punto Ciego Occidente",
+        "double_compass": {
+          "political": {
+            "left_count": 1,
+            "center_count": 0,
+            "right_count": 0
+          },
+          "geographic": {
+            "west_angle": "Enfoque centrado en la falta de escrúpulos de las alianzas diplomáticas europeas con regímenes autoritarios.",
+            "non_west_angle": "Silencio generalizado en los grandes bloques asiáticos y africanos sobre el coste humanitario interno.",
+            "lenses_present": [
+              "west"
+            ]
+          },
+          "perspectives": {
+            "left_angle": "Denuncia el abandono humanitario de las minorías perseguidas por intereses geoestratégicos y económicos.",
+            "center_angle": "Subraya el desafío a la estabilidad regional sin cuestionar el tablero de fondo.",
+            "right_angle": "Prioriza la necesidad de mano dura contra el terrorismo islamista por encima de los equilibrios demográficos."
+          },
+          "sources": [
+            {
+              "name": "The Guardian World",
+              "url": "https://www.theguardian.com/world/2026/dec/31/minority-arabs-flee-niger-ahead-of-expulsion-order",
+              "political_bias": "left",
+              "geo_lens": "west"
+            }
+          ]
+        },
+        "what_to_watch": [
+          "El volumen real de refugiados cruzando la frontera hacia Chad en las primeras semanas del año.",
+          "La respuesta de la Unión Africana ante las denuncias de deportaciones masivas por motivos étnicos.",
+          "El grado de connivencia de las misiones diplomáticas europeas con el Ministerio del Interior nigerino."
+        ],
+        "glossary": [
+          {
+            "term": "Mahamid Arabs",
+            "definition": "Comunidad de pastores nómadas de origen árabe asentada tradicionalmente en la región fronteriza entre Níger y Chad."
+          },
+          {
+            "term": "Cuenca del Lago Chad",
+            "definition": "Zona geográfica crítica y altamente militarizada azotada por la insurgencia yihadista de Boko Haram y grupos escindidos."
+          }
+        ]
+      },
+      {
+        "id": "radar-02-north-korea-crypto-cambodia",
+        "section": "radar_oculto",
+        "kicker": "Ciberdelincuencia Estatal",
+        "region": "Sudeste Asiático",
+        "tags": [
+          "Corea del Norte",
+          "Cambodia",
+          "Criptomonedas",
+          "Blanqueo",
+          "Radar Personal"
+        ],
+        "is_radar_personal": true,
+        "estimated_read_min": 4,
+        "chapter_info": {
+          "storyline_id": "radar-02-north-korea-crypto-cambodia",
+          "chapter_number": 1,
+          "storyline_title": "Ciberdelincuencia y lavado de criptoactivos estatales en Asia",
+          "recap_before": "Inicio del seguimiento sobre las redes de blanqueo norcoreanas operando desde plataformas financieras asiáticas."
+        },
+        "headline": "El ciberbotín norcoreano: detenciones en Camboya tras robar 1.100 millones en criptos",
+        "subheadline": "La caída de una célula de blanqueo en Nom Pen destapa cómo Pionyang financia su maquinaria militar mediante piratería informática industrial.",
+        "quick_summary": "La policía camboyana arresta a un ciudadano norcoreano vinculado a una red de fraude cibernético de más de 1.200 millones de dólares, sacando a la luz la chequera digital del régimen de los Kim.",
+        "facts_only": [
+          "Tong Kang Ryok, de 25 años, fue detenido en Nom Pen acusado de fraude en línea y blanqueo de capitales.",
+          "La operación utiliza identidades falsas, incluidos pasaportes de Laos, para mover criptoactivos.",
+          "La inteligencia surcoreana estima que Pionyang robó activos virtuales por valor de 6.500 millones de euros solo en 2026."
+        ],
+        "deep_analysis": "A los regímenes totalitarios cortos de divisas fuertes les importa bien poco la regulación financiera internacional, especialmente cuando el dinero digital sirve para sufragar misiles balísticos y programas nucleares. La detención en Nom Pen de un operador norcoreano con pasaportes falsos de Laos no es una anécdota policial menor, sino la punta del iceberg de una gigantesca lavadora de criptomonedas incrustada en el corazón del sudeste asiático. Con una economía estrangulada por sanciones históricas, el régimen de Kim Jong-un ha reconvertido a sus mejores cerebros informáticos en un ejército de hackers profesionales cuyo objetivo diario es vaciar exchanges de criptomonedas en todo el mundo.\n\nAtrás quedan los tiempos del contrabando tradicional de tabaco o metanfetaminas; hoy el gran negocio del Estado norcoreano es el cibercrimen de guante blanco a escala industrial. Los datos cantan por sí solos: miles de millones de euros extraídos de plataformas virtuales mediante troyanos, phising avanzado y una red de intermediarios asiáticos dispuestos a cobrar jugosas comisiones por blanquear los fondos. Para países como Camboya, convertirse en el escondite predilecto de estas tramas implica un delicado equilibrio entre atraer inversión extranjera y evitar convertirse en un paria financiero global bajo la lupa del Grupo de Acción Financiera Internacional (GAFI).\n\nLos grandes mercados occidentales miran hacia otro lado cuando estas noticias colisionan con los indicadores macroeconómicos habituales, prefiriendo centrar sus portadas en la inflación o los tipos de interés de la Reserva Federal. Sin embargo, el dinero que se mueve en estas operaciones clandestinas alimenta directamente la inestabilidad en el Pacífico Norte. Cada bitcoin blanqueado en Nom Pen es un tornillo más para un misil intercontinental o un avance en los centros de investigación militar de Pionyang, demostrando que la economía sumergida digital es el talón de Aquiles de la seguridad global moderna.",
+        "pull_quote": "Cada bitcoin blanqueado en el sudeste asiático por agentes norcoreanos financia directamente la escalada militar en el Pacífico.",
+        "real_world_impact": "Obliga a las plataformas mundiales de intercambio de criptomonedas a endurecer drásticamente los controles de identidad en economías emergentes del sudeste asiático.",
+        "smoke_detector": {
+          "sensational_headline": "¡Hackers norcoreanos colapsan el sistema financiero global y vacían todas las carteras digitales!",
+          "reality_check": "Es una operación masiva de blanqueo estatal, pero opera mediante células discretas y redes locales de testaferros, lejos de un colapso sistémico."
+        },
+        "diplomacy_translator": {
+          "official_quote": "Las autoridades judiciales colaboran estrechamente con los socios internacionales para preservar la integridad de nuestro sistema financiero y erradicar el fraude transfronterizo.",
+          "plain_spanish": "Nos hemos enterado de que teníamos a un espía norcoreano blanqueando pasta gansa y nos toca deportarlo antes de que nos cierren las líneas de crédito internacionales."
+        },
+        "blindspot_label": "Punto Ciego Mercados",
+        "double_compass": {
+          "political": {
+            "left_count": 1,
+            "center_count": 1,
+            "right_count": 0
+          },
+          "geographic": {
+            "west_angle": "Enfoque centrado en la amenaza a la ciberseguridad global y los sistemas financieros occidentales.",
+            "non_west_angle": "Perspectiva asiática enfocada en la cooperación policial local y la presión del GAFI sobre plazas financieras secundarias.",
+            "lenses_present": [
+              "west",
+              "asia"
+            ]
+          },
+          "perspectives": {
+            "left_angle": "Enfatiza el fracaso de las sanciones económicas para frenar las vías de financiación irregular de los estados parias.",
+            "center_angle": "Analiza con datos de inteligencia el modus operandi de las tramas de blanqueo transfronterizo.",
+            "right_angle": "Demanda una respuesta militar y cibernética mucho más agresiva contra la infraestructura de piratería norcoreana."
+          },
+          "sources": [
+            {
+              "name": "El País Internacional",
+              "url": "https://elpais.com/internacional/2026-12-31/camboya-detiene-a-un-ciudadano-norcoreano-acusado-de-robar-1100-millones-en-criptomonedas.html",
+              "political_bias": "left",
+              "geo_lens": "west"
+            },
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/news/asia/southeast-asia/article/3379902/cambodia-arrests-north-korean-over-us12-billion-cryptocurrency-fraud",
+              "political_bias": "center",
+              "geo_lens": "asia"
+            }
+          ]
+        },
+        "what_to_watch": [
+          "Nuevas sanciones de Estados Unidos contra entidades financieras camboyanas vinculadas a testaferros norcoreanos.",
+          "El volumen de activos virtuales congelados por los exchanges internacionales tras la pista de Tong Kang Ryok.",
+          "El grado de endurecimiento de los controles migratorios entre Laos y Camboya."
+        ],
+        "glossary": [
+          {
+            "term": "Exchange de criptomonedas",
+            "definition": "Plataforma digital que permite comprar, vender e intercambiar criptoactivos por monedas fiduciarias u otras divisas digitales."
+          },
+          {
+            "term": "Blanqueo de capitales",
+            "definition": "Proceso mediante el cual se oculta el origen ilegal de fondos obtenidos a través de actividades criminales para darles apariencia de legitimidad."
+          }
+        ]
+      },
+      {
+        "id": "radar-03-uganda-oil-export",
+        "section": "radar_oculto",
+        "kicker": "Soberanía Petrolera",
+        "region": "África Oriental",
+        "tags": [
+          "Uganda",
+          "Petróleo",
+          "Museveni",
+          "Energía",
+          "Radar Personal"
+        ],
+        "is_radar_personal": true,
+        "estimated_read_min": 4,
+        "chapter_info": {
+          "storyline_id": "radar-03-uganda-oil-export",
+          "chapter_number": 1,
+          "storyline_title": "Nuevos yacimientos y soberanía petrolera en África Oriental",
+          "recap_before": "Inicio del seguimiento sobre la explotación de crudo en el interior de África Oriental y sus implicaciones geopolíticas."
+        },
+        "headline": "Uganda enciende el grifo: dos décadas después, el crudo africano llega a la exportación",
+        "subheadline": "Yoweri Museveni anuncia el inicio formal del bombeo de petróleo en el oeste ugandés, desafiando las presiones de descarbonización occidental.",
+        "quick_summary": "Tras veinte años de promesas y retrasos burocráticos, Uganda inaugurará la exportación de su crudo el próximo 22 de enero, reconfigurando el mapa energético del este de África.",
+        "facts_only": [
+          "El presidente Yoweri Museveni anunció en un discurso televisado que encenderá personalmente el flujo de petróleo.",
+          "La fecha oficial de inicio de la extracción para exportación quedó fijada para el 22 de enero.",
+          "Los yacimientos se localizan en el oeste de Uganda, tras dos décadas desde su descubrimiento comercial."
+        ],
+        "deep_analysis": "Mientras los burócratas de Bruselas diseñan complejos calendarios de descarbonización y exigen a los países en desarrollo que renunciuen a los combustibles fósiles, los gobiernos africanos hacen cuentas con sus recursos naturales. Dos décadas después de descubrir petróleo comercialmente viable en el oeste del país, Uganda ha decidido que ha llegado la hora de cobrar el cheque. El presidente Yoweri Museveni ha puesto fecha fija al asunto: el próximo 22 de enero encenderá personalmente el grifo del bombeo destinado a la exportación, un hito que promete transformar la economía del país y las dinámicas geoestratégicas de todo el este de África.\n\nLa lógica económica es implacable. Para un Estado sin salida al mar y con una balanza comercial tensionada, dejar el crudo bajo tierra por imperativos morales dictados desde las capitales europeas suena a broma de mal gusto. ¿Quién pone la pasta para los costosos oleoductos y refinerías? Gigantes energéticos internacionales y socios asiáticos que sí están dispuestos a asumir el riesgo a cambio de jugosas concesiones, esquivando las restricciones crediticias de los bancos occidentales presionado por lobbies ecológicos. Para Kampala, el oro negro no es un problema climático, sino la tabla de salvación para financiar infraestructuras, sanidad y reducir la dependencia de la ayuda exterior.\n\nEste movimiento es un nuevo aviso para navegantes sobre la desconexión entre la agenda climática de Occidente y las urgencias de supervivencia de los mercados emergentes. Los grandes corresponsales económicos europeos apenas han dedicado espacio a este proyecto de infraestructuras, absortos en sus propios debates energéticos internos. Sin embargo, el petróleo ugandés alterará las alianzas comerciales regionales, pondrá a prueba la viabilidad del controvertido oleoducto hacia la costa tanzana y demostrará, una vez más, que cuando hay hidrocarburos y chelines sobre la mesa, la transición verde se pausa educadamente.",
+        "pull_quote": "Exigir a África que renuncie a sus yacimientos de petróleo por imperativos morales occidentales choca frontalmente con la urgencia de desarrollo de sus economías.",
+        "real_world_impact": "Rediseña las rutas logísticas y las inversiones energéticas en África Oriental, consolidando nuevas alianzas de extracción al margen de la financiación verde occidental.",
+        "smoke_detector": {
+          "sensational_headline": "¡Uganda se convierte en la nueva superpotencia petrolera mundial y hunde los precios del crudo!",
+          "reality_check": "Es un hito crucial para la economía local y regional tras 20 años de espera, pero sus volúmenes iniciales no sacudirán los mercados globales de oferta masiva."
+        },
+        "diplomacy_translator": {
+          "official_quote": "Este proyecto representa un hito histórico para nuestra independencia económica y el bienestar de las futuras generaciones de ugandeses.",
+          "plain_spanish": "Llevamos veinte años esperando para sacar este petróleo, y nos importa un bledo lo que opinen los ecologistas europeos mientras empecemos a facturar."
+        },
+        "blindspot_label": "Punto Ciego Occidente",
+        "double_compass": {
+          "political": {
+            "left_count": 0,
+            "center_count": 1,
+            "right_count": 0
+          },
+          "geographic": {
+            "west_angle": "Ausencia de cobertura profunda en los grandes medios económicos occidentales, centrados en la transición energética propia.",
+            "non_west_angle": "Enfoque panafricano centrado en la soberanía económica, la autosuficiencia y el desarrollo de infraestructuras.",
+            "lenses_present": [
+              "global_south"
+            ]
+          },
+          "perspectives": {
+            "left_angle": "Cuestiona el impacto ambiental a gran escala y el modelo extractivista tradicional en ecosistemas frágiles.",
+            "center_angle": "Analiza la viabilidad comercial y el impacto positivo a corto plazo en las cuentas públicas ugandesas.",
+            "right_angle": "Celebra la ruptura con los corsés regulatorios de la financiación climática occidental en favor del libre mercado."
+          },
+          "sources": [
+            {
+              "name": "Africanews",
+              "url": "http://www.africanews.com/2026/12/31/uganda-to-start-pumping-crude-oil-for-export-on-january-22-museveni-says/",
+              "political_bias": "center",
+              "geo_lens": "global_south"
+            }
+          ]
+        },
+        "what_to_watch": [
+          "El avance final de las obras del Oleoducto de África Oriental (EACOP) hacia la costa de Tanzania.",
+          "La reacción de los organismos financieros internacionales ante el inicio de las exportaciones al margen de criterios verdes.",
+          "El impacto real en las reservas de divisas del Banco de Uganda a lo largo del primer trimestre."
+        ],
+        "glossary": [
+          {
+            "term": "Yoweri Museveni",
+            "definition": "Presidente de Uganda desde 1986, figura central en la política de África Oriental y principal impulsor de la explotación petrolera nacional."
+          },
+          {
+            "term": "Oleoducto de exportación",
+            "definition": "Infraestructura de transporte continuo diseñada para llevar el crudo desde yacimientos interiores hasta puertos marítimos internacionales."
+          }
+        ]
+      }
+    ],
+    "buenas_noticias": [
+      {
+        "id": "buenas-01-amazon-bread-history",
+        "section": "buenas_noticias",
+        "kicker": "Arqueología culinaria",
+        "region": "Sudamérica",
+        "tags": [
+          "arqueologia",
+          "amazonas",
+          "historia"
+        ],
+        "is_radar_personal": false,
+        "estimated_read_min": 3,
+        "chapter_info": {
+          "storyline_id": "buenas-01-amazon-bread-history",
+          "chapter_number": 1,
+          "storyline_title": "Avances arqueológicos y descubrimientos alimentarios ancestrales",
+          "recap_before": "Inicio de seguimiento sobre hallazgos alimentarios prehistóricos."
+        },
+        "headline": "Lo que creían hongos fosilizados en el Amazonas era pan prehistórico",
+        "subheadline": "Un análisis detallado demuestra que los restos de panes indígenas conservados en el suelo amazónico no eran hongos sino preparaciones humanas avanzadas",
+        "quick_summary": "Un estudio científico revela que antiguos restos hallados en la Amazonia no son hongos como se pensaba, sino alimentos procesados por comunidades indígenas hace milenios.",
+        "facts_only": [
+          "Investigadores analizaron supuestos hongos fosilizados en el Amazonas.",
+          "Se determinó que eran preparaciones de pan indígena antiguo.",
+          "El hallazgo reescribe la comprensión de la agricultura regional."
+        ],
+        "deep_analysis": "La historia de la agricultura y la conservación de alimentos en la cuenca amazónica acaba de dar un giro inesperado. Durante años, los restos orgánicos hallados bajo el suelo húmedo de la selva tropical fueron catalogados rutinariamente como hongos fosilizados o simples acumulaciones de materia vegetal descompuesta. Sin embargo, un análisis detallado publicado recientemente ha demostrado que se trata de preparaciones humanas avanzadas: auténticos panes indígenas fabricados y almacenados deliberadamente en el suelo. Este descubrimiento destruye el viejo mito eurocéntrico de que en la Amazonia solo existían sociedades de cazadores-recolectores incapaces de gestionar tecnologías complejas de procesamiento de alimentos. La realidad económica y social detrás de estos panes revela una sofisticación agrícola y culinaria notable, donde las comunidades locales sabían transformar raíces y granos nativos en productos estables y duraderos. En el fondo, este tipo de hallazgos nos recuerda que la historia antigua de América sigue escondida bajo capas de prejuicios científicos que asumían que la alta tecnología alimentaria solo brotaba en Oriente Medio o en Mesoamérica. Ahora sabemos que el Amazonas era también un laboratorio culinario avanzado.",
+        "pull_quote": "Los supuestos hongos eran en realidad preparaciones humanas avanzadas, reescribiendo la historia agrícola amazónica.",
+        "real_world_impact": "Revaloriza el patrimonio biocultural indígena y demuestra que las técnicas ancestrales de conservación en climas tropicales extremos eran mucho más avanzadas de lo que los manuales tradicionales admitían.",
+        "smoke_detector": {
+          "sensational_headline": "¡Descubrimiento milagroso revela la receta secreta del pan eterno en la selva!",
+          "reality_check": "Son restos arqueológicos analizados con técnicas modernas que identifican procesamiento humano, sin propiedades mágicas ni recetas perdidas de inmortalidad."
+        },
+        "diplomacy_translator": {
+          "official_quote": "Nuestros análisis de laboratorio confirman una intervención humana deliberada en la preservación de carbohidratos complejos.",
+          "plain_spanish": "Básicamente, comían pan y sabían guardarlo bajo tierra para que no se pusiera malo."
+        },
+        "blindspot_label": "Perspectiva arqueológica occidental frente al conocimiento tradicional indígena.",
+        "double_compass": {
+          "political": {
+            "left_count": 0,
+            "center_count": 1,
+            "right_count": 0
+          },
+          "geographic": {
+            "west_angle": "Enfoque desde la ciencia académica estadounidense.",
+            "non_west_angle": "Reconocimiento implícito del ingenio de las civilizaciones originarias amazónicas.",
+            "lenses_present": [
+              "west"
+            ]
+          },
+          "perspectives": {
+            "left_angle": "Destaca la resiliencia y el conocimiento técnico de los pueblos originarios.",
+            "center_angle": "Se centra en la metodología científica y la corrección del error taxonómico previo.",
+            "right_angle": "Enfatiza el valor patrimonial y el potencial de los recursos históricos."
+          },
+          "sources": [
+            {
+              "name": "Ars Technica",
+              "url": "https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread/",
+              "political_bias": "center",
+              "geo_lens": "west"
+            }
+          ]
+        },
+        "what_to_watch": [
+          "Nuevas dataciones por radiocarbono en otros yacimientos de la cuenca amazónica.",
+          "Publicación de estudios sobre los ingredientes exactos utilizados en estas masas prehistóricas."
+        ],
+        "glossary": [
+          {
+            "term": "Carbohidratos complejos",
+            "definition": "Moléculas de azúcar de cadena larga que proporcionan energía sostenida y cuya manipulación requiere técnicas culinarias avanzadas."
+          }
+        ]
+      },
+      {
+        "id": "buenas-02-copenhagen-clean-shipping",
+        "section": "buenas_noticias",
+        "kicker": "Transporte marítimo verde",
+        "region": "Europa del Norte",
+        "tags": [
+          "rutas_maritimas",
+          "transporte",
+          "dinamarca"
+        ],
+        "is_radar_personal": true,
+        "estimated_read_min": 3,
+        "chapter_info": {
+          "storyline_id": "buenas-02-copenhagen-clean-shipping",
+          "chapter_number": 1,
+          "storyline_title": "Innovación verde y electrificación del transporte marítimo global",
+          "recap_before": "Inicio de seguimiento sobre la descarbonización portuaria y del transporte marítimo."
+        },
+        "headline": "La revolución silenciosa de Copenhague para limpiar el transporte marítimo más sucio",
+        "subheadline": "Dinamarca despliega ferris eléctricos y modelos avanzados de eficiencia portuaria para descarbonizar la navegación comercial",
+        "quick_summary": "Copenhague implementa ferris eléctricos y soluciones logísticas para recortar las emisiones de su potente industria de transporte marítimo, un sector tradicionalmente muy contaminante.",
+        "facts_only": [
+          "Dinamarca figura entre los cinco primeros países del Índice de Rendimiento del Cambio Climático.",
+          "El transporte internacional y marítimo representa el 57% de las emisiones del país escandinavo.",
+          "Se están probando ferris totalmente eléctricos en las rutas locales para mitigar este impacto."
+        ],
+        "deep_analysis": "Hablar de transporte marítimo es hablar de una de las actividades más sucias, pesadas e imprescindibles del comercio global. Mover toneladas de mercancías en cargueros gigantescos requiere quemar petróleo de pésima calidad, el famoso fueloil pesado, que deja una huella de carbono descomunal. En Dinamarca, donde la industria marítima es un pilar económico absoluto, este sector representa nada menos que el 57% de las emisiones nacionales de gases de efecto invernadero. Aquí es donde entra la lógica económica pura: si un país tan dependiente del mar quiere cumplir con los objetivos climáticos sin arruinar su tejido industrial, tiene que poner la pasta en innovación real y dejar de lado el postureo diplomático. La respuesta escandinava está pasando por la electrificación de rutas cortas y la modernización portuaria. Ver navegar ferris eléctricos de color amarillo brillante rompiendo las olas demuestra que la tecnología ya está aquí, pero el verdadero reto radica en escalar este modelo hacia los grandes portacontenedores transoceánicos. Al final, los incentivos mandan: la presión regulatoria europea y los costes futuros del carbono obligan a las navieras a innovar si no quieren que los aranceles y las multas acaben hundiendo sus márgenes de beneficio antes que los propios barcos.",
+        "pull_quote": "El transporte internacional y marítimo representa el 57% de las emisiones danesas; la electrificación ya surca sus aguas.",
+        "real_world_impact": "Acelera el desarrollo de baterías de alta capacidad y sistemas de recarga rápida en puertos, sirviendo como banco de pruebas para la descarbonización del tráfico marítimo mundial.",
+        "smoke_detector": {
+          "sensational_headline": "¡Adiós definitivo al petróleo! Copenhague convierte todo su tráfico marítimo en ecológico de la noche a la mañana",
+          "reality_check": "Es un avance importante en ferris de corta distancia, pero los grandes cargueros oceánicos siguen dependiendo masivamente de combustibles fósiles."
+        },
+        "diplomacy_translator": {
+          "official_quote": "Estamos liderando la transición hacia la movilidad marítima sostenible mediante asociaciones público-privadas eficientes.",
+          "plain_spanish": "Sabemos que contaminamos una barbaridad con los barcos y nos toca invertir en eléctrico si queremos seguir exportando sin que nos crujan a impuestos."
+        },
+        "blindspot_label": "Tensión entre la competitividad comercial global y las exigencias de descarbonización local.",
+        "double_compass": {
+          "political": {
+            "left_count": 0,
+            "center_count": 1,
+            "right_count": 0
+          },
+          "geographic": {
+            "west_angle": "Enfoque desde la perspectiva económica e industrial europea.",
+            "non_west_angle": "Implicaciones para las cadenas de suministro globales que operan en puertos occidentales.",
+            "lenses_present": [
+              "economics"
+            ]
+          },
+          "perspectives": {
+            "left_angle": "Destaca la urgencia de frenar las emisiones del sector privado y la necesidad de regulaciones estrictas.",
+            "center_angle": "Analiza la viabilidad tecnológica y los costes de transición de la industria danesa.",
+            "right_angle": "Pone el foco en la eficiencia operativa y en cómo la innovación verde puede abrir nuevos nichos de mercado."
+          },
+          "sources": [
+            {
+              "name": "MIT Technology Review",
+              "url": "https://www.technologyreview.com/2026/12/31/1151823/dispatch-copenhagen-charts-path-clean-shipping/",
+              "political_bias": "center",
+              "geo_lens": "economics"
+            }
+          ]
+        },
+        "what_to_watch": [
+          "Ampliación de la infraestructura de carga eléctrica en puertos clave del Báltico.",
+          "Costes de adopción de combustibles alternativos en las grandes flotas comerciales de altura."
+        ],
+        "glossary": [
+          {
+            "term": "Fueloil pesado",
+            "definition": "Un subproducto del petróleo crudo, denso y barato, utilizado tradicionalmente para propulsar grandes barcos debido a su alto rendimiento energético, aunque extremadamente contaminante."
+          }
+        ]
+      }
+    ],
+    "nota_bizarra": [
+      {
+        "id": "bizarra-01-sticky-note-record",
+        "section": "nota_bizarra",
+        "kicker": "Récords insólitos",
+        "region": "Asia / Global",
+        "tags": [
+          "curiosidades",
+          "records",
+          "china"
+        ],
+        "is_radar_personal": false,
+        "estimated_read_min": 2,
+        "chapter_info": {
+          "storyline_id": "bizarra-01-sticky-note-record",
+          "chapter_number": 1,
+          "storyline_title": "Récords insólitos y obsesiones humanas inofensivas",
+          "recap_before": "Inicio de seguimiento sobre marcas mundiales de miniaturización y pasatiempos extremos."
+        },
+        "headline": "La locura de la miniescritura: un adolescente graba 369 palabras en un solo post-it",
+        "subheadline": "Un joven chino entra en el libro Guinness tras lograr miniaturizar 369 palabras en inglés en una hoja adhesiva estándar",
+        "quick_summary": "Un adolescente de 15 años en China establece un récord mundial al escribir a mano 369 palabras diferentes en inglés en un único papel autoadhesivo estándar.",
+        "facts_only": [
+          "El protagonista es un joven de 15 años originario de China.",
+          "Logró escribir 369 palabras diferentes en inglés en una hoja adhesiva estándar.",
+          "La hazaña fue oficialmente registrada por Guinness World Records."
+        ],
+        "deep_analysis": "Cuando la humanidad se enfrenta a los exámenes finales o al tedio existencial, el cerebro humano es capaz de desarrollar habilidades prodigiosas que desafían cualquier lógica productiva. Un adolescente chino de apenas 15 años ha decidido pasar a la posteridad no por resolver la cuadratura del círculo ni por diseñar un superconductor a temperatura ambiente, sino por comprimir 369 palabras en inglés en un espacio tan reducido como un post-it estándar. Para ponerlo en perspectiva, la superficie adhesiva que la mayoría de oficina utiliza para recordar que hay que comprar leche se ha convertido en el lienzo de una obra de caligrafía microscópica digna de un cirujano cardiovascular con hiperactividad. La gesta demuestra que la paciencia humana no conoce límites cuando el objetivo supremo es evitar estudiar asignaturas convencionales o canalizar una concentración digna de mejor causa. Desde una perspectiva puramente geopolítica y de mercado, esto confirma que la cantera asiática de talento sigue dominando los récords de perseverancia obsesiva. Mientras los bancos centrales debaten sobre tipos de interés y las potencias compiten por semiconductores, este joven demuestra que el verdadero activo estratégico del futuro es una buena lupa y un bolígrafo de punta ultracinta.",
+        "pull_quote": "Un adolescente miniaturizó 369 palabras en inglés en un post-it, demostrando que el aburrimiento es la madre de la ciencia.",
+        "real_world_impact": "Inspiración absoluta para estudiantes aburridos de todo el planeta que prefieren destrozar su vista antes que prestar atención en clase.",
+        "smoke_detector": {
+          "sensational_headline": "¡Joven genio redacta la constitución entera en un sello de correos!",
+          "reality_check": "Son 369 palabras en un papel autoadhesivo normal y corriente; impresionante para la vista cansada, pero poco útil para redactar tratados internacionales."
+        },
+        "diplomacy_translator": {
+          "official_quote": "Este récord destaca la excepcional destreza psicomotriz y la disciplina de las nuevas generaciones.",
+          "plain_spanish": "El chaval tenía tanto tiempo libre y tantas ganas de no hacer los deberes que se puso a escribir en miniatura."
+        },
+        "blindspot_label": "El abismo entre la productividad capitalista exigida y el ocio creativo desatado.",
+        "double_compass": {
+          "political": {
+            "left_count": 0,
+            "center_count": 1,
+            "right_count": 0
+          },
+          "geographic": {
+            "west_angle": "Cobertura global del fenómeno a través de boletines de curiosidades.",
+            "non_west_angle": "Protagonismo absoluto del talento juvenil asiático en los registros Guinness.",
+            "lenses_present": [
+              "west"
+            ]
+          },
+          "perspectives": {
+            "left_angle": "Celebra la creatividad individual desvinculada de los Eisner o las métricas corporativas.",
+            "center_angle": "Relata el acontecimiento con la ironía justa y los datos oficiales verificados.",
+            "right_angle": "Destaca el valor del esfuerzo personal y la disciplina autodidacta."
+          },
+          "sources": [
+            {
+              "name": "UPI Odd News",
+              "url": "https://www.upi.com/Odd_News/2026/12/30/guinness-world-records-most-words-written-sticky-note/7951798638445/",
+              "political_bias": "center",
+              "geo_lens": "west"
+            }
+          ]
+        },
+        "what_to_watch": [
+          "Posibles intentos de otros estudiantes por superar la marca usando bolígrafos de gel de 0.1 mm.",
+          "Reacciones de los fabricantes de notas adhesivas ante el desgaste prematuro de sus productos."
+        ],
+        "glossary": [
+          {
+            "term": "Post-it",
+            "definition": "Pequeño trozo de papel con una franja de pegamento en su reverso, diseñado para notas temporales que invariablemente se pierden antes de ser leídas."
+          }
+        ]
+      }
+    ]
+  }
+}

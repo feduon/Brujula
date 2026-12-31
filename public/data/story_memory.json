@@ -3,38 +3,38 @@
     {
       "storyline_id": "cuba_us_escalation_2026",
       "title": "El giro militar de Washington en el Caribe y el pulso con La Habana",
-      "chapter_count": 2,
-      "last_updated": "2026-12-30",
-      "recap_3_lines": "EE. UU. ejecuta bombardeos aéreos contra objetivos navales en La Habana bajo pretextos de seguridad no verificados. La medida provoca la ruptura diplomática de Cuba, el rechazo de los aliados europeos y un pulso político inminente en el Congreso estadounidense.",
+      "chapter_count": 3,
+      "last_updated": "2026-12-31",
+      "recap_3_lines": "EE. UU. perpetra ataques aéreos contra La Habana bajo pretextos de seguridad que la CIA y los informes técnicos desmienten por completo. La crisis provoca la ruptura de relaciones diplomáticas, la cancelación temporal de vuelos y el bloqueo de miles de viajeros. Washington intenta replicar el libreto venezolano ante un régimen hermético que resiste en medio de la condena global.",
       "keywords": [
-        "cuba",
-        "trump",
-        "onu",
-        "astillero",
-        "drones",
-        "geopolitica"
+        "Cuba",
+        "Estados Unidos",
+        "Bombardeos",
+        "CIA",
+        "Cambio de régimen",
+        "Aviación"
       ]
     },
     {
       "storyline_id": "c_bangladesh_hasina_return",
       "title": "Transición de poder y tensiones fronterizas en el sur de Asia",
-      "chapter_count": 2,
-      "last_updated": "2026-12-30",
-      "recap_3_lines": "Daca lanza una ofensiva de seguridad y blinda sus fronteras tras el frustrado retorno de Sheikh Hasina. El episodio tensa las relaciones diplomáticas con Nueva Delhi y amenaza con generar cuellos de botella comerciales en la región.",
+      "chapter_count": 3,
+      "last_updated": "2026-12-31",
+      "recap_3_lines": "El fallido retorno de Sheikh Hasina desata disturbios en Bangladesh y tensiones fronterizas con India. La inestabilidad política amenaza la confianza internacional en el sector textil bengalí, pilar fundamental de sus exportaciones.",
       "keywords": [
         "Bangladesh",
         "Hasina",
-        "India",
-        "seguridad",
-        "frontera"
+        "textil",
+        "frontera",
+        "India"
       ]
     },
     {
       "storyline_id": "portada-01-turkey-s400",
       "title": "El giro geoestratégico de Ankara y la salida de los S-400 rusos",
-      "chapter_count": 1,
-      "last_updated": "2026-12-30",
-      "recap_3_lines": "Turquía saca de su territorio los sistemas de misiles S-400 de fabricación rusa. La medida elimina el veto de Washington y allana el camino para la compra de cazas F-35. Ankara reconfigura así su peso táctico en el flanco sur de la Alianza Atlántica.",
+      "chapter_count": 2,
+      "last_updated": "2026-12-31",
+      "recap_3_lines": "Turquía retira los misiles rusos S-400 de su territorio para cumplir las exigencias de Washington. La medida elimina el veto estadounidense y reactiva las negociaciones para la compra de cazas F-35, reconfigurando la postura de Ankara en la OTAN.",
       "keywords": [
         "Turquía",
         "S-400",
@@ -46,15 +46,110 @@
     {
       "storyline_id": "portada-02-ukraine-truce-strikes",
       "title": "Ofensivas energéticas y treguas de invierno en Europa del Este",
-      "chapter_count": 1,
-      "last_updated": "2026-12-30",
-      "recap_3_lines": "Rusia golpea la red eléctrica de Ucrania con más de 50 misiles y 350 drones en la antesala de una tregua de 48 horas. Los apagones masivos paralizan regiones enteras y atrapan a mineros bajo tierra. De forma paralela, Moscú y Kiev pactan un canje de 700 prisioneros.",
+      "chapter_count": 2,
+      "last_updated": "2026-12-31",
+      "recap_3_lines": "Rusia golpea la red eléctrica ucraniana antes de pactar una tregua de 48 horas en Abu Dabi. El alto el fuego permite un canje masivo de 700 prisioneros mientras persiste el debate sobre el suministro de componentes para drones.",
       "keywords": [
         "Ucrania",
         "Rusia",
-        "energía",
         "tregua",
-        "prisioneros"
+        "prisioneros",
+        "energia"
+      ]
+    },
+    {
+      "storyline_id": "mercados-02-gold-and-inflation",
+      "title": "Desajustes monetarios, tipos de interés y refugios de inversión",
+      "chapter_count": 2,
+      "last_updated": "2026-12-31",
+      "recap_3_lines": "El oro sufre su peor año desde 2013 al ceder más del 30% presionado por los tipos altos de la Fed. La inflación en Europa muestra alivio puntual en carburantes, mientras los bancos centrales confirman que el dinero seguirá caro en 2027.",
+      "keywords": [
+        "oro",
+        "fed",
+        "tipos_de_interes",
+        "inflacion"
+      ]
+    },
+    {
+      "storyline_id": "radar-01-sahel-diplomacy",
+      "title": "El tablero disputado del Sahel: recursos, fronteras y pragmatismo europeo",
+      "chapter_count": 2,
+      "last_updated": "2026-12-31",
+      "recap_3_lines": "Bruselas tantea a las juntas militares para frenar a Rusia y China a espaldas de la crisis humanitaria. Níger ejecuta una expulsión masiva de nómadas árabes bajo acusaciones de terrorismo. Francia rechaza este acercamiento que ignora las violaciones de derechos fundamentales en la región.",
+      "keywords": [
+        "Sahel",
+        "Níger",
+        "Europa",
+        "Refugiados",
+        "Juntas militares"
+      ]
+    },
+    {
+      "storyline_id": "portada-04-kashmir-avalanche",
+      "title": "El colapso invernal y aludes extremos en el Himalaya",
+      "chapter_count": 1,
+      "last_updated": "2026-12-31",
+      "recap_3_lines": "Las mayores nevadas en medio siglo provocan aludes catastróficos en la Cachemira india. El balance supera los 65 muertos y decenas de desaparecidos mientras el temporal bloquea las labores de rescate.",
+      "keywords": [
+        "Cachemira",
+        "avalancha",
+        "Himalaya",
+        "nevadas",
+        "India"
+      ]
+    },
+    {
+      "storyline_id": "mercados-01-copper-tariffs-us",
+      "title": "Guerra arancelaria del cobre y reestructuración de suministros mineros",
+      "chapter_count": 1,
+      "last_updated": "2026-12-31",
+      "recap_3_lines": "Estados Unidos impone un arancel del 15% al cobre refinado que duplicará su gravamen en 2028. La medida dispara la volatilidad bursátil, encarece los costes de la industria norteamericana y obliga a reorientar los flujos de exportación desde Chile, Canadá y Perú.",
+      "keywords": [
+        "cobre",
+        "aranceles",
+        "mineria",
+        "comercio_global"
+      ]
+    },
+    {
+      "storyline_id": "mercados-03-china-car-ban-us",
+      "title": "El bloqueo comercial y de automoción entre EE. UU. y China",
+      "chapter_count": 1,
+      "last_updated": "2026-12-31",
+      "recap_3_lines": "Washington aprueba una legislación histórica con apoyo bipartidista para prohibir la venta de vehículos chinos en EE. UU. hasta 2042. La medida busca proteger a la automoción local y aviva la tensión tecnológica y comercial con Pekín.",
+      "keywords": [
+        "automocion",
+        "china",
+        "estados_unidos",
+        "aranceles"
+      ]
+    },
+    {
+      "storyline_id": "radar-02-north-korea-crypto-cambodia",
+      "title": "Ciberdelincuencia y lavado de criptoactivos estatales en Asia",
+      "chapter_count": 1,
+      "last_updated": "2026-12-31",
+      "recap_3_lines": "La caída de una célula norcoreana en Nom Pen destapa el fraude multimillonario en criptomonedas. Pionyang financia su programa militar mediante piratería informática industrial y testaferros. El sudeste asiático se convierte en el epicentro del blanqueo digital para estados parias.",
+      "keywords": [
+        "Corea del Norte",
+        "Camboya",
+        "Criptomonedas",
+        "Blanqueo",
+        "Ciberdelincuencia"
+      ]
+    },
+    {
+      "storyline_id": "radar-03-uganda-oil-export",
+      "title": "Nuevos yacimientos y soberanía petrolera en África Oriental",
+      "chapter_count": 1,
+      "last_updated": "2026-12-31",
+      "recap_3_lines": "Uganda fija para el 22 de enero el inicio formal del bombeo de petróleo para exportación tras dos décadas de espera. Museveni desafía los vetos y presiones de descarbonización occidentales. El proyecto reconfigura la energía y la logística comercial en el este de África.",
+      "keywords": [
+        "Uganda",
+        "Petróleo",
+        "Museveni",
+        "África Oriental",
+        "Energía"
       ]
     },
     {
@@ -86,20 +181,6 @@
       ]
     },
     {
-      "storyline_id": "mercados-02-gold-and-inflation",
-      "title": "Desajustes monetarios, tipos de interés y refugios de inversión",
-      "chapter_count": 1,
-      "last_updated": "2026-12-30",
-      "recap_3_lines": "El oro sufre su peor año desde 2013 al ceder más del 30% presionado por los tipos altos de la Fed. La inflación en España se modera hasta el 3,5% gracias al abaratamiento de los carburantes. Los mercados globales cotizan con prudencia a la espera de las actas de los bancos centrales.",
-      "keywords": [
-        "oro",
-        "inflación",
-        "Fed",
-        "tipos de interés",
-        "IPC"
-      ]
-    },
-    {
       "storyline_id": "mercados-03-china-subsidies-auto",
       "title": "Límites del modelo de estímulo industrial y de consumo en China",
       "chapter_count": 1,
@@ -111,20 +192,6 @@
         "automoción",
         "PIB",
         "BYD"
-      ]
-    },
-    {
-      "storyline_id": "radar-01-sahel-diplomacy",
-      "title": "El tablero disputado del Sahel: recursos, fronteras y pragmatismo europeo",
-      "chapter_count": 1,
-      "last_updated": "2026-12-30",
-      "recap_3_lines": "Bruselas tantea un acercamiento pragmático a las juntas militares de Malí, Níger y Burkina Faso para frenar el avance de Rusia y China. Las autoridades locales exigen soberanía absoluta mientras se producen expulsiones masivas de minorías como los Mahamid Arabs. Francia se opone a este giro diplomático que ignora la crisis humanitaria.",
-      "keywords": [
-        "Sahel",
-        "Europa",
-        "Rusia",
-        "China",
-        "Níger"
       ]
     },
     {

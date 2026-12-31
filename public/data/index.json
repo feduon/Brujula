@@ -1,6 +1,15 @@
 {
-  "latest_date": "2026-12-30",
+  "latest_date": "2026-12-31",
   "editions": [
+    {
+      "edition_date": "2026-12-31",
+      "issue_number": 3,
+      "edition_title": "Brújula Edición #3: Entre Misiles, Metales y Cuentas Pendientes",
+      "total_word_count": 9684,
+      "reading_time_quick_min": 4,
+      "reading_time_deep_min": 52,
+      "path": "data/archive/2026-12-31.json"
+    },
     {
       "edition_date": "2026-12-30",
       "issue_number": 2,
