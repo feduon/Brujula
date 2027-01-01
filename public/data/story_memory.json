@@ -3,30 +3,136 @@
     {
       "storyline_id": "cuba_us_escalation_2026",
       "title": "El giro militar de Washington en el Caribe y el pulso con La Habana",
-      "chapter_count": 3,
-      "last_updated": "2026-12-31",
-      "recap_3_lines": "EE. UU. perpetra ataques aéreos contra La Habana bajo pretextos de seguridad que la CIA y los informes técnicos desmienten por completo. La crisis provoca la ruptura de relaciones diplomáticas, la cancelación temporal de vuelos y el bloqueo de miles de viajeros. Washington intenta replicar el libreto venezolano ante un régimen hermético que resiste en medio de la condena global.",
+      "chapter_count": 4,
+      "last_updated": "2027-01-01",
+      "recap_3_lines": "EE. UU. ejecuta ataques aéreos en La Habana bajo pretextos de seguridad desacreditados por la CIA. El régimen resiste con mensajes de unidad mientras Washington aprieta las tuercas legales y políticas. La crisis abre un escenario sin salida clara en el Caribe.",
       "keywords": [
-        "Cuba",
-        "Estados Unidos",
-        "Bombardeos",
-        "CIA",
-        "Cambio de régimen",
-        "Aviación"
+        "cuba",
+        "estados_unidos",
+        "donald_trump",
+        "caribe",
+        "geopolitica",
+        "seguridad_nacional"
       ]
     },
     {
       "storyline_id": "c_bangladesh_hasina_return",
       "title": "Transición de poder y tensiones fronterizas en el sur de Asia",
-      "chapter_count": 3,
-      "last_updated": "2026-12-31",
-      "recap_3_lines": "El fallido retorno de Sheikh Hasina desata disturbios en Bangladesh y tensiones fronterizas con India. La inestabilidad política amenaza la confianza internacional en el sector textil bengalí, pilar fundamental de sus exportaciones.",
+      "chapter_count": 4,
+      "last_updated": "2027-01-01",
+      "recap_3_lines": "El fallido retorno de Sheikh Hasina desata disturbios en Bangladesh.\nEl sector textil sufre la incertidumbre y pone en riesgo sus exportaciones globales.\nTarique Rahman busca calmar las aguas diplomáticas con la India.",
       "keywords": [
         "Bangladesh",
-        "Hasina",
-        "textil",
-        "frontera",
-        "India"
+        "Textil",
+        "Sheikh Hasina",
+        "India",
+        "Comercio"
+      ]
+    },
+    {
+      "storyline_id": "portada-02-ukraine-truce-strikes",
+      "title": "Ofensivas energéticas y treguas de invierno en Europa del Este",
+      "chapter_count": 3,
+      "last_updated": "2027-01-01",
+      "recap_3_lines": "Una tregua temporal de cuarenta y ocho horas se desdibuja entre ataques mortales y reproches mutuos. Moscú y Kiev realizan un nuevo canje masivo de prisioneros mientras persiste el desgaste militar.",
+      "keywords": [
+        "ucrania",
+        "rusia",
+        "tregua",
+        "guerra"
+      ]
+    },
+    {
+      "storyline_id": "radar-01-sahel-diplomacy",
+      "title": "El tablero disputado del Sahel: recursos, fronteras y pragmatismo europeo",
+      "chapter_count": 3,
+      "last_updated": "2027-01-01",
+      "recap_3_lines": "Níger prorroga la expulsión de los árabes Mahamid tras la presión de Argelia.\nLas juntas militares usan la seguridad como coartada para la persecución de minorías.\nOccidente prioriza la contención de influencia rusa sobre la crisis humanitaria.",
+      "keywords": [
+        "Níger",
+        "Sahel",
+        "Mahamid",
+        "Argelia",
+        "Derechos Humanos"
+      ]
+    },
+    {
+      "storyline_id": "portada-04-kashmir-avalanche",
+      "title": "El colapso invernal y aludes extremos en el Himalaya",
+      "chapter_count": 2,
+      "last_updated": "2027-01-01",
+      "recap_3_lines": "Las mayores nevadas en medio siglo sepultan una aldea en la Cachemira india dejando sesenta y five muertos. El corte de comunicaciones retrasó la respuesta del ejército durante varios días.",
+      "keywords": [
+        "cachemira",
+        "india",
+        "alud",
+        "himalaya"
+      ]
+    },
+    {
+      "storyline_id": "middle_east_iran_us_2027",
+      "title": "Tensión nuclear y petrolera entre EE. UU. e Irán",
+      "chapter_count": 1,
+      "last_updated": "2027-01-01",
+      "recap_3_lines": "Teherán desafía a Washington con preparativos militares y una cumbre diplomática regional urgente. La administración Trump sopesa nuevas operaciones mientras los mercados disparan el precio del crudo.",
+      "keywords": [
+        "iran",
+        "eeuu",
+        "petroleo",
+        "oriente_medio"
+      ]
+    },
+    {
+      "storyline_id": "israel_gaza_new_government_2027",
+      "title": "Gabinete Eisenkot y operaciones continuas en Gaza",
+      "chapter_count": 1,
+      "last_updated": "2027-01-01",
+      "recap_3_lines": "La llegada de Gadi Eisenkot al poder no frena la ofensiva militar en la Franja. Los bombardeos recientes elevan la cifra de víctimas a más de setenta y five mil palestinos muertos.",
+      "keywords": [
+        "gaza",
+        "israel",
+        "eisenkot",
+        "conflicto"
+      ]
+    },
+    {
+      "storyline_id": "us_canada_auto_tariffs_2027",
+      "title": "Guerra arancelaria automotriz entre EE. UU. y Canadá",
+      "chapter_count": 1,
+      "last_updated": "2027-01-01",
+      "recap_3_lines": "Estados Unidos eleva los aranceles a los vehículos canadienses hasta el 35%. Ottawa denuncia una violación del tratado comercial. Los mercados reaccionan con alzas en materias primas y caídas bursátiles.",
+      "keywords": [
+        "aranceles",
+        "automoción",
+        "Canadá",
+        "comercio"
+      ]
+    },
+    {
+      "storyline_id": "eu_russian_lng_ban_2027",
+      "title": "Veto de la UE al gas natural licuado ruso",
+      "chapter_count": 1,
+      "last_updated": "2027-01-01",
+      "recap_3_lines": "Entra en vigor la prohibición comunitaria de importar GNL ruso. La medida busca asfixiar financieramente a Moscú. Coincide con una tensión alcista en el mercado petrolero por la crisis de Oriente Medio.",
+      "keywords": [
+        "GNL",
+        "gas ruso",
+        "energía",
+        "Unión Europea"
+      ]
+    },
+    {
+      "storyline_id": "pakistan_afghanistan_border_clashes_2027",
+      "title": "Escalada militar entre Pakistán y Afganistán",
+      "chapter_count": 1,
+      "last_updated": "2027-01-01",
+      "recap_3_lines": "Islamabad intensifica bombardeos transfronterizos contra milicias tras atentados internos.\nKabul rechaza las acusaciones de albergar terroristas y aumenta la tensión militar.\nLa frontera noroccidental vive su peor crisis de seguridad en años.",
+      "keywords": [
+        "Pakistán",
+        "Afganistán",
+        "Baluchistán",
+        "Terrorismo",
+        "Frontera"
       ]
     },
     {
@@ -44,20 +150,6 @@
       ]
     },
     {
-      "storyline_id": "portada-02-ukraine-truce-strikes",
-      "title": "Ofensivas energéticas y treguas de invierno en Europa del Este",
-      "chapter_count": 2,
-      "last_updated": "2026-12-31",
-      "recap_3_lines": "Rusia golpea la red eléctrica ucraniana antes de pactar una tregua de 48 horas en Abu Dabi. El alto el fuego permite un canje masivo de 700 prisioneros mientras persiste el debate sobre el suministro de componentes para drones.",
-      "keywords": [
-        "Ucrania",
-        "Rusia",
-        "tregua",
-        "prisioneros",
-        "energia"
-      ]
-    },
-    {
       "storyline_id": "mercados-02-gold-and-inflation",
       "title": "Desajustes monetarios, tipos de interés y refugios de inversión",
       "chapter_count": 2,
@@ -68,34 +160,6 @@
         "fed",
         "tipos_de_interes",
         "inflacion"
-      ]
-    },
-    {
-      "storyline_id": "radar-01-sahel-diplomacy",
-      "title": "El tablero disputado del Sahel: recursos, fronteras y pragmatismo europeo",
-      "chapter_count": 2,
-      "last_updated": "2026-12-31",
-      "recap_3_lines": "Bruselas tantea a las juntas militares para frenar a Rusia y China a espaldas de la crisis humanitaria. Níger ejecuta una expulsión masiva de nómadas árabes bajo acusaciones de terrorismo. Francia rechaza este acercamiento que ignora las violaciones de derechos fundamentales en la región.",
-      "keywords": [
-        "Sahel",
-        "Níger",
-        "Europa",
-        "Refugiados",
-        "Juntas militares"
-      ]
-    },
-    {
-      "storyline_id": "portada-04-kashmir-avalanche",
-      "title": "El colapso invernal y aludes extremos en el Himalaya",
-      "chapter_count": 1,
-      "last_updated": "2026-12-31",
-      "recap_3_lines": "Las mayores nevadas en medio siglo provocan aludes catastróficos en la Cachemira india. El balance supera los 65 muertos y decenas de desaparecidos mientras el temporal bloquea las labores de rescate.",
-      "keywords": [
-        "Cachemira",
-        "avalancha",
-        "Himalaya",
-        "nevadas",
-        "India"
       ]
     },
     {
@@ -275,45 +339,6 @@
         "OTAN",
         "misil",
         "Putin"
-      ]
-    },
-    {
-      "storyline_id": "c_hezbollah_syrian_weapons",
-      "title": "Reconfiguración militar en el Levante y colapso post-Asad",
-      "chapter_count": 1,
-      "last_updated": "2026-12-29",
-      "recap_3_lines": "Investigaciones revelan que Hezbolá saqueó arsenales abandonados del régimen sirio para rearmarse. La milicia reclutó veteranos locales pese a la campaña de bombardeos de Israel.",
-      "keywords": [
-        "Hezbolá",
-        "Siria",
-        "Al-Asad",
-        "arsenales"
-      ]
-    },
-    {
-      "storyline_id": "c_south_korea_hormuz",
-      "title": "Proyección militar y seguridad de rutas energéticas en Asia",
-      "chapter_count": 1,
-      "last_updated": "2026-12-29",
-      "recap_3_lines": "El Parlamento surcoreano aprueba ampliar la misión de su unidad naval hacia el sur de Omán. Seúl cede a las presiones de Washington para proteger las rutas petroleras sin entrar en combate directo.",
-      "keywords": [
-        "Corea del Sur",
-        "Ormuz",
-        "petroleo",
-        "armada"
-      ]
-    },
-    {
-      "storyline_id": "c_spain_investiture_2026",
-      "title": "La investidura de Feijóo y el tablero político español",
-      "chapter_count": 1,
-      "last_updated": "2026-12-29",
-      "recap_3_lines": "El rey Felipe VI encarga la formación de gobierno a Alberto Núñez Feijóo tras constatar sus 186 apoyos parlamentarios, fijando el debate de investidura para mediados de enero.",
-      "keywords": [
-        "Feijóo",
-        "investidura",
-        "España",
-        "Moncloa"
       ]
     }
   ]

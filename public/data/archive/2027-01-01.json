@@ -1,0 +1,1424 @@
+{
+  "meta": {
+    "edition_date": "2027-01-01",
+    "issue_number": 4,
+    "edition_title": "Brújula Edición #4 — El Pulso Global de 2027",
+    "total_word_count": 10052,
+    "reading_time_quick_min": 4,
+    "reading_time_deep_min": 54
+  },
+  "executive_briefing": [
+    "Teherán y Washington intercambian advertencias militares mientras los mercados energéticos sufren un repunte del seis por ciento por el temor a nuevos ataques estadounidenses.",
+    "La tregua invernal de cuarenta y ocho horas entre Rusia y Ucrania se tambalea entre acusaciones cruzadas de violaciones y un nuevo intercambio masivo de prisioneros.",
+    "El nuevo gabinete de Gadi Eisenkot en Israel mantiene los bombardeos diarios en Gaza, superando la trágica cifra de setenta y cinco mil víctimas mortales desde octubre de 2023.",
+    "Un alud monumental sepulta una aldea en la Cachemira india con un saldo provisional de sesenta y cinco muertos tras varios días de aislamiento total.",
+    "La Habana afronta un delicado equilibrio geopolítico atrapada entre las presiones de Washington y la necesidad urgente de mantener a flote la supervivencia del régimen."
+  ],
+  "stat_of_the_day": {
+    "value": "6",
+    "unit": "%",
+    "label": "Repunte inmediato del precio del petróleo",
+    "context": "El mercado petrolero reacciona de inmediato ante los rumores de que la administración de Donald Trump sopesa reanudar operaciones militares de gran envergadura contra objetivos estratégicos en territorio iraní.",
+    "source_note": "Datos de cotización internacional de crudo recopilados por agencias financieras globales tras el anuncio de las reuniones de seguridad en Washington.",
+    "chart_type": "bar",
+    "chart_data": [
+      {
+        "label": "Antes del rumor",
+        "value": 72.4
+      },
+      {
+        "label": "Reunión de seguridad",
+        "value": 75.1
+      },
+      {
+        "label": "Tras anuncios",
+        "value": 76.8
+      },
+      {
+        "label": "Pico de tensión",
+        "value": 79.5
+      }
+    ]
+  },
+  "dossier": {
+    "id": "dossier-del-dia",
+    "kicker": "DIPLOMACIA DE BOMBARDERO",
+    "headline": "El dilema de La Habana: entre los bombardeos de Washington y la supervivencia del régimen",
+    "subheadline": "La intervención militar de EE. UU. en Cuba resucita los fantasmas de la Guerra Fría, mientras la CIA desmiente la amenaza de los drones y el exilio en Miami huele sangre.",
+    "lead": "El año 2027 arranca con aroma a pólvora en el Caribe. Tras repetir la jugada venezolana, la Casa Blanca ha decidido que los aniversarios redondos de la Revolución cubana ya no se celebran con comunicados diplomáticos, sino con misiles a la desesperada sobre astilleros navales en La Habana. Donald Trump agita el fantasma de los drones kamikazes y resucita una ley anticomunista de los años cincuenta para acorralar a los simpatizantes del régimen, mientras los informes técnicos de la propia inteligencia estadounidense revelan que los supuestos ingenios bélicos apenas montan piezas baratas incapaces de cruzar el estrecho de Florida. Entre el hartazgo crónico de una población que cumple 68 años de cartillas de racionamiento blindadas y los cálculos de un aparato militar que esconde su verdadera fortaleza de inteligencia, el Caribe se adentra en un callejón sin salida donde los incentivos para negociar escasean y el coste político lo pagan los ciudadanos de a pie.",
+    "region": "Caribe / América Latina",
+    "tags": [
+      "cuba",
+      "estados_unidos",
+      "donald_trump",
+      "caribe",
+      "geopolitica",
+      "smoke_detector",
+      "diplomacy_translator"
+    ],
+    "is_radar_personal": true,
+    "estimated_read_min": 6,
+    "chapter_info": {
+      "storyline_id": "cuba_us_escalation_2026",
+      "chapter_number": 4,
+      "storyline_title": "El giro militar de Washington en el Caribe y el pulso con La Habana",
+      "recap_before": "EE. UU. perpetra ataques aéreos contra La Habana bajo pretextos de seguridad que la CIA y los informes técnicos desmienten por completo. La crisis provoca la ruptura de relaciones diplomáticas, la cancelación temporal de vuelos y el bloqueo de miles de viajeros. Washington intenta replicar el libreto venezolano ante un régimen hermético que resiste en medio de la condena global."
+    },
+    "sections": [
+      {
+        "subtitle": "La lógica de los misiles: cuando la realidad técnica no importa",
+        "body": "La justificación oficial de la Casa Blanca para volar por los aires una instalación naval en Cuba se basaba en una premisa urgente: neutralizar una flota de drones y misiles que representaban un peligro inminente para la seguridad nacional estadounidense e incluso para la residencia privada de Donald Trump en Mar-a-Lago. Sin embargo, el análisis técnico y los informes internos de la CIA filtrados a la prensa desmontaron con rapidez el relato. Los expertos en armamento definieron el programa de drones cubano como un desarrollo extremadamente rudimentario, ensamblado con componentes comerciales y de muy bajo coste, totalmente incapaz de amenazar el territorio continental de Estados Unidos.\n\nAquí es donde la geopolítica descarnada se impone a la física. A la administración Trump no le importaban las capacidades reales de la chatarra tecnológica cubana, sino la necesidad de marcar perfil de seguridad nacional y contentar a la influyente base de votantes de Florida. Al atacar los astilleros pero dejar completamente intactos los verdaderos centros de gravedad del régimen —como las redes de inteligencia militar y las codiciadas estaciones de escucha electrónica operadas por potencias extranjeras como Rusia y China—, Washington optó por una demostración de fuerza de bajo coste operativo pero de altísimo rendimiento mediático y electoral."
+      },
+      {
+        "subtitle": "Trincheras ideológicas en Miami y el despertar del exilio",
+        "body": "Para el ecosistema político de Miami, el repique de tambores de guerra en la isla ha supuesto la resurrección de un sueño intergeneracional. Figuras del ala dura republicana, con el secretario de Estado Marco Rubio a la cabeza, observan la crisis como la oportunidad perfecta para capitalizar una transición forzosa que lleve al colapso definitivo al bloque castrista. La administración no se limita al plano militar: el uso de la ley anticomunista de 1954 para perseguir a organizaciones y simpatizantes del gobierno cubano en suelo estadounidense busca asfixiar cualquier vía de financiación o apoyo político externo.\n\nNo obstante, esta estrategia de presión total choca frontalmente con la legalidad constitucional y con los intereses prácticos de miles de ciudadanos. Las restricciones aéreas y la cancelación de vuelos comerciales dejaron a miles de turistas y expatriados estadounidenses atrapados en la isla, obligando a los servicios consulares a improvisar planes de evacuación de emergencia. Mientras tanto, en el tablero interno de la isla, el régimen ha oscilado entre la represión selectiva —con detenciones efímeras a disidentes seguidas de arrestos domiciliarios para evitar mártires— y mensajes de resistencia numantina firmados por veteranos como Raúl Castro, quien insiste en que la población superará todos los obstáculos bajo el pegamento ideológico del deber."
+      },
+      {
+        "subtitle": "El impacto regional: entre el silencio estratégico y el apoyo a los autócratas",
+        "body": "El eco del bombardeo sobre La Habana ha reverberado con fuerza en toda América Latina, fracturando aún más la frágil diplomacia hemisférica. Gobiernos como el de México han alzado la voz para criticar la intervención unilateral estadounidense, reafirmando una doctrina histórica de rechazo a la injerencia militar en el vecindario. Desde la perspectiva conservadora estadounidense, este tipo de posturas se interpretan simplistamente como un seguidismo complaciente con las dictaduras de la región, olvidando los profundos costes económicos y migratorios que una desestabilización descontrolada en Cuba provocaría en el sur de Estados Unidos y Centroamérica.\n\nA fin de cuentas, el pulso actual no va de democracia ni de derechos humanos, sino de supervivencia mutua. El régimen cubano, ahogado por una crisis energética crónica, la escasez de divisas y la falta de combustible, utiliza la agresión exterior para cerrar filas y culpar al bloqueo imperialista de sus propias miserias internas. Por su parte, la Casa Blanca calcula los dividendos políticos de mantener a Cuba en el centro de la diana sin asumir el coste humano y financiero de una ocupación o un colapso humanitario total en el estrecho. Quien paga el pato, una vez más, es una sociedad civil atrapada entre la desidia de sus gobernantes y los misiles de una superpotencia."
+      }
+    ],
+    "timeline": [
+      {
+        "date": "Diciembre de 2026",
+        "event": "Fuerzas militares de Estados Unidos lanzan ataques aéreos contra un astillero naval en La Habana, alegando una supuesta amenaza de drones."
+      },
+      {
+        "date": "31 de diciembre de 2026",
+        "event": "Informes de la CIA desmienten la capacidad de los drones cubanos para alcanzar territorio estadounidense, mientras la administración invoca una ley de los años 50 contra simpatizantes del régimen."
+      },
+      {
+        "date": "1 de enero de 2027",
+        "event": "Raúl Castro publica su primer mensaje público tras los ataques, asegurando que los cubanos superarán todos los obstáculos."
+      },
+      {
+        "date": "1 de enero de 2027",
+        "event": "Cuba conmemora el 68 aniversario de su Revolución en máxima alerta militar, combinando el miedo ciudadano con el hartazgo por la crisis económica."
+      }
+    ],
+    "actors_table": [
+      {
+        "actor": "Donald Trump / Casa Blanca",
+        "stance": "Apuesta por la presión militar directa y el desgaste económico total para forzar un cambio de régimen en la isla.",
+        "wins_or_loses": "Gana rédito político interno ante el exilio de Florida; arriesga una crisis migratoria descontrolada."
+      },
+      {
+        "actor": "Cúpula castrista (Raúl Castro y Díaz-Canel)",
+        "stance": "Resistencia numantina, apelación a la unidad patriótica y control férreo del aparato de inteligencia.",
+        "wins_or_loses": "Gana tiempo para unificar filas internamente; pierde viabilidad económica y control sobre su infraestructura básica."
+      },
+      {
+        "actor": "La CIA y mandos de inteligencia técnica",
+        "stance": "Muestran escepticismo técnico ante las excusas oficiales sobre el peligro real de los drones cubanos.",
+        "wins_or_loses": "Ganan rigor analítico profesional; pierden la batalla narrativa frente a la urgencia política de la Casa Blanca."
+      },
+      {
+        "actor": "Exilio cubano en Miami (Marco Rubio)",
+        "stance": "Capitaliza la agresión militar como el pistoletazo de salida para una transición democrática.",
+        "wins_or_loses": "Gana influencia decisiva en la política exterior estadounidense; se arriesga a frustraciones si el régimen resiste."
+      }
+    ],
+    "pull_quote": "El ataque estadounidense destruyó drones baratos pero dejó intactos los verdaderos activos de La Habana: su temida inteligencia y las estaciones de escucha de potencias extranjeras.",
+    "double_compass": {
+      "political": {
+        "left_count": 7,
+        "center_count": 6,
+        "right_count": 4
+      },
+      "geographic": {
+        "west_angle": "Enfoque predominante en la seguridad nacional de EE. UU., la estabilidad del Caribe y la presión diplomática occidental.",
+        "non_west_angle": "Rechazo latinoamericano a la intervención unilateral y análisis de la supervivencia del bloque socialista caribeño.",
+        "lenses_present": [
+          "west",
+          "economics"
+        ]
+      },
+      "perspectives": {
+        "left_angle": "Critican la legalidad de las medidas de excepción de Trump, denuncian el impacto humanitario sobre la población y subrayan el informe desmitificador de la CIA.",
+        "center_angle": "Recogen con cautela los movimientos de la Casa Blanca, la cancelación de vuelos comerciales y la incertidumbre geopolítica global sin un final claro.",
+        "right_angle": "Justifican la firmeza militar, aplauden el despertar de las esperanzas en el exilio de Miami y señalan la connivencia de regímenes latinoamericanos con las dictaduras."
+      },
+      "sources": [
+        {
+          "name": "The Guardian World",
+          "url": "https://www.theguardian.com/world/2027/jan/01/raul-castro-confidence-cubans-overcome-obstacles",
+          "political_bias": "left",
+          "geo_lens": "west"
+        },
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/en/trump-raises-castro-family-on-cuba",
+          "political_bias": "center",
+          "geo_lens": "west"
+        },
+        {
+          "name": "El País Internacional",
+          "url": "https://elpais.com/america/2027-01-01/cuba-celebra-68-anos-de-revolucion-blindada-bajo-la-amenaza-de-trump-y-llena-de-incertidumbre-merecemos-vivir-mejor.html",
+          "political_bias": "left",
+          "geo_lens": "west"
+        },
+        {
+          "name": "BBC News World",
+          "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+          "political_bias": "center",
+          "geo_lens": "west"
+        },
+        {
+          "name": "Financial Times World",
+          "url": "https://www.ft.com/content/bb1cc352-1e00-4351-9a54-f9c8a5e05555?syn-25a6b1a6=1",
+          "political_bias": "center",
+          "geo_lens": "economics"
+        },
+        {
+          "name": "Financial Times World",
+          "url": "https://www.ft.com/content/8d3a855b-b053-4413-8759-54abc226d652?syn-25a6b1a6=1",
+          "political_bias": "center",
+          "geo_lens": "economics"
+        },
+        {
+          "name": "NPR World",
+          "url": "https://www.npr.org/2027/01/01/nx-s1-6097248/year-ahead-world-2027",
+          "political_bias": "left",
+          "geo_lens": "west"
+        },
+        {
+          "name": "The Guardian World",
+          "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-communist-law",
+          "political_bias": "left",
+          "geo_lens": "west"
+        },
+        {
+          "name": "BBC News World",
+          "url": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss",
+          "political_bias": "center",
+          "geo_lens": "west"
+        },
+        {
+          "name": "El País Internacional",
+          "url": "https://elpais.com/internacional/2026-12-31/la-cia-desmiente-a-trump-al-concluir-que-los-drones-cubanos-no-pueden-llegar-a-estados-unidos.html",
+          "political_bias": "left",
+          "geo_lens": "west"
+        },
+        {
+          "name": "The Guardian World",
+          "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-americans-stranded",
+          "political_bias": "left",
+          "geo_lens": "west"
+        },
+        {
+          "name": "The Guardian World",
+          "url": "https://www.theguardian.com/world/2026/dec/31/cuban-authorities-release-activist-manuel-cuesta-morua",
+          "political_bias": "left",
+          "geo_lens": "west"
+        },
+        {
+          "name": "El Mundo Internacional",
+          "url": "https://www.elmundo.es/internacional/2026/12/31/6b360064e9cf4a120d8b4573.html",
+          "political_bias": "right",
+          "geo_lens": "west"
+        },
+        {
+          "name": "El Mundo Internacional",
+          "url": "https://www.elmundo.es/internacional/2026/12/31/6b360d27e9cf4ab8098b45bc.html",
+          "political_bias": "right",
+          "geo_lens": "west"
+        },
+        {
+          "name": "El Mundo Internacional",
+          "url": "https://www.elmundo.es/internacional/2026/12/31/6b368a4021efa0cc738b45c0.html",
+          "political_bias": "right",
+          "geo_lens": "west"
+        },
+        {
+          "name": "Reuters World",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPT2YwT0RGRW5zc3l0QjF5c1JSazhYQlN0WTFpUXBoMzlId09lUnM0cndNaUZMay04YXJtZkdLa2JrZko0NjVtaHJGWUxockxjd25YcFZmd1phUkREU0tvZU9mYlNFVzM5eXBiM0JFU0J0UHBrOXRTelVKOEpFVElBTEdTNWo3NVpjMmZWY0d5X0pZaVV4WTlpMklRZHB4UkZTRTRMUU9B?oc=5",
+          "political_bias": "center",
+          "geo_lens": "west"
+        },
+        {
+          "name": "National Review",
+          "url": "https://www.nationalreview.com/article/mexico-goes-all-in-for-dictators",
+          "political_bias": "right",
+          "geo_lens": "west"
+        }
+      ]
+    },
+    "what_to_watch": [
+      "La evolución de las conversaciones secretas entre operadores de Washington y miembros del entorno de la familia Castro.",
+      "El impacto de la aplicación de la ley anticomunista de 1954 sobre organizaciones civiles y la respuesta de los tribunales estadounidenses.",
+      "La estabilidad de las rutas aéreas internacionales y la gestión de la salida de ciudadanos extranjeros atrapados en la isla."
+    ],
+    "glossary": [
+      {
+        "term": "Ley de Control Comunista de 1954",
+        "definition": "Estatuto federal estadounidense promulgado durante la Guerra Fría para ilegalizar al Partido Comunista y privarlo de derechos legales, hoy rescatado por la administración Trump para sancionar a simpatizantes del régimen cubano."
+      },
+      {
+        "term": "Aparato de Inteligencia Cubano",
+        "definition": "Red de contrainteligencia y seguridad del Estado en Cuba, considerada uno de los activos más blindados del régimen y que permaneció intacta tras los bombardeos a instalaciones navales periféricas."
+      }
+    ]
+  },
+  "sections": {
+    "portada": [
+      {
+        "id": "middle_east_iran_us_2027",
+        "section": "portada",
+        "kicker": "Guerra fría en el Golfo",
+        "region": "Oriente Medio",
+        "tags": [
+          "iran",
+          "eeuu",
+          "petroleo",
+          "geopolitica"
+        ],
+        "is_radar_personal": false,
+        "estimated_read_min": 4,
+        "chapter_info": {
+          "storyline_id": "middle_east_iran_us_2027",
+          "chapter_number": 1,
+          "storyline_title": "Tensión nuclear y petrolera entre EE. UU. e Irán",
+          "recap_before": ""
+        },
+        "headline": "Irán desafía a Washington mientras EE. UU. sopesa nuevas operaciones en Oriente Medio",
+        "subheadline": "Teherán organiza una cumbre regional urgente con mediadores mientras el crudo se dispara un seis por ciento ante los tambores de guerra de la administración Trump.",
+        "quick_summary": "La administración Trump evalúa nuevos ataques contra infraestructuras iraníes. Teherán responde asegurando estar completamente preparado para la contienda y convoca una cumbre diplomática de urgencia en busca de apoyos regionales.",
+        "facts_only": [
+          "El presidente Donald Trump mantuvo reuniones con su gabinete de seguridad nacional para sopesar posibles operaciones militares contra Irán.",
+          "El ministro de Asuntos Exteriores iraní, Abbas Araqchi, advirtió que su país está más preparado que nunca para la guerra.",
+          "Los precios del petróleo experimentaron un repunte superior al seis por ciento en los mercados internacionales tras trascender los encuentros de Washington."
+        ],
+        "deep_analysis": "La diplomacia en Oriente Medio vuelve a bailar sobre el alambre de espino. Las informaciones que apuntan a que la Casa Blanca valora reanudar ataques directos contra Irán han provocado una inmediata onda expansiva en los despachos y en los parqués bursátiles de medio planeta. Washington maneja sus cartas habituales basadas en la presión máxima, combinando advertencias sobre el mal comportamiento de los ayatolás con globos sonda destinados a tantear la paciencia de sus aliados en la región. Quien paga el pato de este nuevo pulso es, una vez más, la estabilidad económica global, con unos mercados energéticos que han reaccionado al instante elevando el coste del crudo ante cualquier atisbo de interrupción en las rutas del Golfo.\n\nPor su parte, Teherán ha optado por una estrategia de disuasión verbal y movilización diplomática paralela. Mientras las autoridades militares aseguran estar listas para absorber cualquier golpe, la diplomacia iraní mueve fichas para convocar una cumbre con potencias regionales y mediadores habituales como Catar y Pakistán. La lógica de incentivos es transparente: el régimen persa busca blindarse políticamente mediante la creación de un frente común de distensión regional que aisle, siquiera sobre el papel, las veleidades intervencionistas de la Casa Blanca. Sin embargo, el margen para la diplomacia real se estrecha a medida que ambas administraciones priorizan su propia supervivencia política interna por encima de cualquier acuerdo de mínimos.\n\nEn este tablero, la retórica beligerante cumple una función estrictamente doméstica. A Donald Trump le interesa proyectar una imagen de dureza implacable frente a sus bases más exigentes, mientras que el aparato clerical iraní utiliza la amenaza exterior para justificar la represión interna y apelar al nacionalismo de trinchera. Ninguno de los dos actores parece desear una guerra regional abierta que dinamite por completo sus respectivas economías, pero la acumulación de líneas rojas y el cruce constante de advertencias elevan peligrosamente la probabilidad de que un error de cálculo táctico desate la tormenta definitiva.",
+        "pull_quote": "No nos amenacen. Estamos preparados para la guerra; más preparados que nunca.",
+        "real_world_impact": "El encarecimiento repentino del petróleo repercutirá de forma inmediata en la factura energética de los consumidores europeos y globales, alimentando de nuevo presiones inflacionistas en los bancos centrales.",
+        "smoke_detector": {
+          "sensational_headline": "¡Guerra inminente! Estados Unidos arrasará las instalaciones nucleares de Teherán esta misma semana",
+          "reality_check": "El propio Donald Trump ha matizado que no existe ninguna acción de carácter inminente, enmarcando las reuniones dentro de los protocolos habituales de revisión de seguridad y presión diplomática."
+        },
+        "diplomacy_translator": {
+          "official_quote": "Nos estamos viendo obligados a sopesar medidas contundentes debido a la persistente inestabilidad provocada por el comportamiento hostil de Teherán.",
+          "plain_spanish": "Queremos meter miedo al régimen iraní con bombardearles otra vez para que se sienten a negociar sin poner condiciones imposibles."
+        },
+        "blindspot_label": null,
+        "double_compass": {
+          "political": {
+            "left_count": 2,
+            "center_count": 1,
+            "right_count": 0
+          },
+          "geographic": {
+            "west_angle": "Washington valora su capacidad de disuasión y el coste político de una nueva intervención militar en Oriente Medio.",
+            "non_west_angle": "Teherán busca apoyos regionales y mediadores para neutralizar la presión estadounidense sin perder el rostro ante su propia ciudadanía.",
+            "lenses_present": [
+              "asia",
+              "middle_east",
+              "west"
+            ]
+          },
+          "perspectives": {
+            "left_angle": "Enfatiza el peligro de una escalada descontrolada y la falta de garantías en los canales diplomáticos tradicionales.",
+            "center_angle": "Analiza con neutralidad el impacto macroeconómico en los precios del petróleo y la veracidad de los partes de inteligencia.",
+            "right_angle": "Suele justificar la necesidad de frenar las ambiciones regionales de Teherán mediante una demostración contundente de fuerza."
+          },
+          "sources": [
+            {
+              "name": "Al Jazeera English",
+              "url": "https://www.aljazeera.com/news/2027/1/1/iran-to-host-meeting-with-five-regional-countries-why-it-matters?traffic_source=rss",
+              "political_bias": "left",
+              "geo_lens": "middle_east"
+            },
+            {
+              "name": "NPR World",
+              "url": "https://www.npr.org/2027/01/01/g-s1-162026/up-first-newsletter-trump-iran-east-potomac-park-canada-tariffs-world-changes-2027",
+              "political_bias": "left",
+              "geo_lens": "west"
+            },
+            {
+              "name": "BBC News World",
+              "url": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss",
+              "political_bias": "center",
+              "geo_lens": "west"
+            }
+          ]
+        },
+        "what_to_watch": [
+          "Las conclusiones oficiales y los países asistentes a la cumbre regional convocada por Teherán.",
+          "La evolución diaria de los contratos de futuros del petróleo Brent en los mercados internacionales.",
+          "Nuevos comunicados del Pentágono sobre el despliegue de activos militares en el golfo Pérsico."
+        ],
+        "glossary": [
+          {
+            "term": "Disuasión",
+            "definition": "Estrategia militar basada en convencer al adversario de que los costes de un ataque superarán con creces cualquier beneficio potencial."
+          },
+          {
+            "term": "Crudo Brent",
+            "definition": "Principal indicador de precios del petróleo en Europa, utilizado como referencia global para fijar el coste de los carburantes."
+          }
+        ]
+      },
+      {
+        "id": "ukraine_winter_truce_2027",
+        "section": "portada",
+        "kicker": "Frente oriental",
+        "region": "Europa del Este",
+        "tags": [
+          "ucrania",
+          "rusia",
+          "guerra",
+          "tregua"
+        ],
+        "is_radar_personal": true,
+        "estimated_read_min": 4,
+        "chapter_info": {
+          "storyline_id": "portada-02-ukraine-truce-strikes",
+          "chapter_number": 3,
+          "storyline_title": "Ofensivas energéticas y treguas de invierno en Europa del Este",
+          "recap_before": "Rusia golpea la red eléctrica ucraniana antes de pactar una tregua de 48 horas en Abu Dabi. El alto el fuego permite un canje masivo de 700 prisioneros mientras persiste el debate sobre el suministro de componentes para drones."
+        },
+        "headline": "Treguas frágiles y cruce de acusaciones en el frente oriental ucraniano",
+        "subheadline": "El alto el fuego temporal de cuarenta y eight horas deja al menos seis civiles muertos y escasa tregua real sobre el terreno nevado.",
+        "quick_summary": "La tregua navideña y de Año Nuevo pactada entre Moscú y Kiev se desdibuja entre bombardeos puntuales, bajas civiles y cruces de reproches, a pesar de permitir un nuevo intercambio de prisioneros.",
+        "facts_only": [
+          "Al menos seis civiles perdieron la vida en Ucrania durante las supuestas horas de tregua declaradas para recibir el año nuevo.",
+          "Ambos bandos se acusan mutuamente de infringir las condiciones del alto el fuego temporal acordado en Abu Dabi.",
+          "Se ha completado un nuevo intercambio de prisioneros mientras los combates continúan en puntos clave del frente."
+        ],
+        "deep_analysis": "La paz de los cementerios vuelve a demostrarse sumamente efímera en las estepas de Europa del Este. La tregua de cuarenta y ocho horas concebida como un respiro festivo se ha saldado con civiles muertos y un rosario de acusaciones mutuas que retratan la absoluta falta de confianza entre el Kremlin y Bankova. Mientras Moscú alaba el patriotismo de sus tropas y exige contrapartidas estratégicas a socios como Corea del Norte, Kiev denuncia que los altos el fuego rusos no son más que pausas tácticas destinadas a reorganizar la logística y reponer misiles para la siguiente andanada contra la red energética.\n\nLa lógica económica y militar de estas treguas efímeras responde a un cálculo cínico. A Rusia le interesa dosificar su desgaste y mantener la presión sobre la retaguardia ucraniana sin agotar prematuramente sus reservas de material balístico, mientras que Ucrania utiliza cada día de resistencia para presionar a sus aliados occidentales en busca de componentes para drones y financiación de defensa. El canje de prisioneros que acompaña a estas pausas ofrece una victoria propagandística menor para ambos gobiernos, pero no oculta la realidad de un conflicto atrincherado donde la diplomacia de paz sigue brillando por su ausencia.\n\nEl factor internacional tampoco ayuda a desescalar el conflicto. La dependencia rusa del respaldo militar norcoreano y chino consolida un bloque alternativo que desafía las sanciones occidentales, obligando a Europa a mantener un esfuerzo industrial de rearme prolongado. Ningún bando está dispuesto a ceder un ápice de terreno sin asegurar su supervivencia geoestratégica, convirtiendo el invierno en un test de desgaste donde el verdadero objetivo es comprobar quién aguanta con la calefacción encendida y las arcas llenas durante más tiempo.",
+        "pull_quote": "Juntos venceremos, mientras los misiles siguen sobrevolando las principales ciudades ucranianas.",
+        "real_world_impact": "La prolongación indefinida de los ataques sobre infraestructuras críticas mantiene elevada la tensión en los mercados europeos de gas y electricidad ante la incertidumbre del suministro.",
+        "smoke_detector": null,
+        "diplomacy_translator": {
+          "official_quote": "Hemos acordado una pausa humanitaria para garantizar la seguridad de los civiles durante las festividades.",
+          "plain_spanish": "Paramos de disparar dos días para que los soldados descansen un poco y recarguen los cañones antes de seguir con lo nuestro."
+        },
+        "blindspot_label": null,
+        "double_compass": {
+          "political": {
+            "left_count": 1,
+            "center_count": 1,
+            "right_count": 1
+          },
+          "geographic": {
+            "west_angle": "Subraya la fragilidad de los acuerdos y la necesidad de mantener el apoyo militar a Ucrania frente al expansionismo ruso.",
+            "non_west_angle": "Moscú prioriza sus alianzas con Pionyang y Pekín para sortear el aislamiento y sostener su esfuerzo bélico a largo plazo.",
+            "lenses_present": [
+              "asia",
+              "middle_east",
+              "west"
+            ]
+          },
+          "perspectives": {
+            "left_angle": "Enfatiza el sufrimiento de la población civil y la urgencia de encontrar vías diplomáticas duraderas.",
+            "center_angle": "Reporta con escepticismo los partes de bajas y las violaciones continuadas de los acuerdos de alto el fuego.",
+            "right_angle": "Destaca la resiliencia militar rusa y la firmeza de las tropas en el frente frente a las críticas occidentales."
+          },
+          "sources": [
+            {
+              "name": "Al Jazeera English",
+              "url": "https://www.aljazeera.com/news/2027/1/1/russia-bookends-ceasefires-with-attacks-so-ukraine-gets-no-respite?traffic_source=rss",
+              "political_bias": "left",
+              "geo_lens": "middle_east"
+            },
+            {
+              "name": "France 24",
+              "url": "https://www.france24.com/en/six-civilians-killed-in-ukraine-truce",
+              "political_bias": "center",
+              "geo_lens": "west"
+            },
+            {
+              "name": "El Mundo Internacional",
+              "url": "https://www.elmundo.es/internacional/2027/01/01/6b3760aefc6c8391418b45a0.html",
+              "political_bias": "right",
+              "geo_lens": "west"
+            }
+          ]
+        },
+        "what_to_watch": [
+          "El grado de cumplimiento de los futuros acuerdos de alto el fuego que se negocien para el invierno.",
+          "Los informes de inteligencia sobre el envío de armamento y suministros desde Corea del Norte hacia Rusia.",
+          "La capacidad de reparación de la red eléctrica ucraniana ante las nuevas olas de frío."
+        ],
+        "glossary": [
+          {
+            "term": "Alto el fuego",
+            "definition": "Suspensión temporal de las hostilidades militares pactada entre beligerantes con fines humanitarios o tácticos."
+          },
+          {
+            "term": "Guerra de desgaste",
+            "definition": "Estrategia militar en la que un bando intenta vencer al enemigo agotando lentamente sus recursos humanos y materiales."
+          }
+        ]
+      },
+      {
+        "id": "israel_gaza_new_government_2027",
+        "section": "portada",
+        "kicker": "Tragedia en la Franja",
+        "region": "Oriente Medio",
+        "tags": [
+          "gaza",
+          "israel",
+          "guerra",
+          "eisenkot"
+        ],
+        "is_radar_personal": false,
+        "estimated_read_min": 4,
+        "chapter_info": {
+          "storyline_id": "israel_gaza_new_government_2027",
+          "chapter_number": 1,
+          "storyline_title": "Gabinete Eisenkot y operaciones continuas en Gaza",
+          "recap_before": ""
+        },
+        "headline": "La espiral de violencia en Gaza bajo el nuevo mandato de Eisenkot",
+        "subheadline": "Los bombardeos israelíes matan a quince personas en el inicio de año, consolidando la devastación humanitaria tras superar los setenta y cinco mil fallecidos.",
+        "quick_summary": "La llegada de Gadi Eisenkot al gobierno israelí no ha frenado la ofensiva en la Franja de Gaza. Los ataques recientes se cobran la vida de más de una decena de personas, elevando la presión internacional y las protestas globales.",
+        "facts_only": [
+          "Nuevos bombardeos israelíes en Gaza causaron la muerte de al menos quince personas, incluidos varios niños y miembros de una misma familia.",
+          "El balance oficial de víctimas mortales palestinas en la Franja ha superado la cifra de setenta y cinco mil desde el inicio del conflicto en octubre de 2023.",
+          "Las operaciones militares continúan a pesar del relevo en el liderazgo gubernamental israelí con Gadi Eisenkot como primer ministro."
+        ],
+        "deep_analysis": "El cambio de caras en Jerusalén no ha alterado un ápice la trágica inercia de la maquinaria militar sobre la Franja de Gaza. Bajo el mandato del nuevo primer ministro, Gadi Eisenkot, las operaciones continúan con una intensidad implacable destinada formalmente a erradicar cualquier resquicio de influencia de Hamás. Sin embargo, el coste humanitario acumulado dibuja un escenario de devastación sin precedentes en la historia reciente de Oriente Medio, con más de setenta y cinco mil muertos que testimonian el fracaso absoluto de la diplomacia internacional para imponer un alto el fuego duradero.\n\nLa lógica económica y de poder detrás de esta persistencia responde a la extrema fragilidad de la coalición gobernante en Israel y al peso de los aparatos de seguridad en la toma de decisiones. Cualquier atisbo de debilidad o repliegue unilateral es interpretado por los sectores más duros como una capitulación inaceptable, obligando al ejecutivo a mantener la presión militar cueste lo que cueste. Por el lado palestino, la destrucción sistemática de las infraestructuras civiles y el colapso sanitario absoluto perpetúan una crisis humanitaria que moviliza periódicamente a la opinión pública internacional, aunque sin capacidad práctica para alterar los planes sobre el terreno.\n\nLas protestas multitudinarias registradas en ciudades como Estambul reflejan el profundo malestar que el conflicto genera en el mundo islámico y global, convirtiendo la tragedia de Gaza en un elemento de polarización política permanente. Mientras los rescatistas continúan buscando supervivientes entre los escombros de viviendas familiares, la comunidad internacional asiste a la consolidación de una nueva normalidad bélica donde la reconstrucción y la paz parecen quimeras lejanas.",
+        "pull_quote": "Muerte sin fin en Gaza: ¿nos limitaremos a mirar en 2027?",
+        "real_world_impact": "El agravamiento de la crisis humanitaria y la indignación popular en diversos países incrementan el riesgo de tensiones diplomáticas y protestas frente a embajadas occidentales.",
+        "smoke_detector": null,
+        "diplomacy_translator": {
+          "official_quote": "Continuaremos con nuestras operaciones selectivas hasta alcanzar la erradicación total de las amenazas terroristas.",
+          "plain_spanish": "Vamos a seguir bombardeando la Franja hasta cumplir nuestros objetivos políticos, pase lo que pase con los civiles."
+        },
+        "blindspot_label": null,
+        "double_compass": {
+          "political": {
+            "left_count": 1,
+            "center_count": 2,
+            "right_count": 0
+          },
+          "geographic": {
+            "west_angle": "Evalúa el impacto de la crisis en la estabilidad de los gobiernos aliados y la presión de la opinión pública.",
+            "non_west_angle": "Destaca el enorme coste humanitario y las masivas protestas de solidaridad con los palestinos en ciudades como Estambul.",
+            "lenses_present": [
+              "asia",
+              "middle_east",
+              "west"
+            ]
+          },
+          "perspectives": {
+            "left_angle": "Denuncia el colapso humanitario y exige sanciones o una intervención firme para frenar los bombardeos.",
+            "center_angle": "Informa sobre los partes diarios de víctimas y el impacto del cambio de gobierno bajo el mandato de Eisenkot.",
+            "right_angle": "Suele enfatizar el derecho soberano a la autodefensa y la necesidad de neutralizar permanentemente a las milicias armadas."
+          },
+          "sources": [
+            {
+              "name": "France 24",
+              "url": "https://www.france24.com/en/middle-east/20270101-israeli-strikes-in-gaza-kill-15-including-two-children-in-grisly-start-to-2027",
+              "political_bias": "center",
+              "geo_lens": "west"
+            },
+            {
+              "name": "Al Jazeera English",
+              "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-attacks-kill-seven-relatives-of-al-jazeera-reporter-in-gaza?traffic_source=rss",
+              "political_bias": "left",
+              "geo_lens": "middle_east"
+            },
+            {
+              "name": "Deutsche Welle Top Stories",
+              "url": "https://www.dw.com/en/family-killed-as-israeli-strikes-on-gaza-continue/a-80331052?maca=en-rss-en-top-1022-rdf",
+              "political_bias": "center",
+              "geo_lens": "west"
+            }
+          ]
+        },
+        "what_to_watch": [
+          "Las directrices estratégicas del gabinete de Gadi Eisenkot respecto a la ocupación prolongada de la Franja.",
+          "La respuesta diplomática de los países mediadores árabes ante el goteo incesante de víctimas civiles.",
+          "Las movilizaciones internacionales en capitales clave en solidaridad con la población gazatí."
+        ],
+        "glossary": [
+          {
+            "term": "Infraestructura civil",
+            "definition": "Conjunto de instalaciones básicas como hospitales, escuelas y redes de agua necesarias para la vida cotidiana de la población."
+          },
+          {
+            "term": "Crisis humanitaria",
+            "definition": "Situación de emergencia grave en la que se vulneran de forma masiva los derechos básicos de supervivencia de una comunidad."
+          }
+        ]
+      },
+      {
+        "id": "kashmir_avalanche_tragedy_2027",
+        "section": "portada",
+        "kicker": "Tragedia en el Himalaya",
+        "region": "Asia del Sur",
+        "tags": [
+          "cachemira",
+          "india",
+          "alud",
+          "clima"
+        ],
+        "is_radar_personal": true,
+        "estimated_read_min": 4,
+        "chapter_info": {
+          "storyline_id": "portada-04-kashmir-avalanche",
+          "chapter_number": 2,
+          "storyline_title": "El colapso invernal y aludes extremos en el Himalaya",
+          "recap_before": "Las mayores nevadas en medio siglo provocan aludes catastróficos en la Cachemira india. El balance supera los 65 muertos y decenas de desaparecidos mientras el temporal bloquea las labores de rescate."
+        },
+        "headline": "Tragedia en el Himalaya: el colapso por aludes en Cachemira deja decenas de muertos",
+        "subheadline": "Las mayores nevadas en medio siglo sepultan aldeas remotas mientras los equipos de rescate batallan contra el aislamiento y el temporal.",
+        "quick_summary": "Un devastador alud en la Cachemira india deja al menos sesenta y cinco muertos tras sepultar una aldea remota. El corte de comunicaciones retrasó la alerta del desastre durante varios días.",
+        "facts_only": [
+          "Un alud masivo sepultó la localidad de Gund Gul Sheikh, en el valle de Gurez, en la Cachemira india.",
+          "El balance provisional de víctimas mortales asciende a al menos sesenta y cinco personas, con decenas de desaparecidos.",
+          "Las fuertes nevadas y el corte total de las comunicaciones impidieron que las noticias del desastre llegaran al exterior durante varios días."
+        ],
+        "deep_analysis": "La furia de la naturaleza ha golpeado con extrema crudeza los valles remotos del Himalaya. Las mayores nevadas registradas en medio siglo en la Cachemira india desencadenaron un alud colosal que sepultó por completo la aldea de Gund Gul Sheikh, atrapando a sus habitantes sin posibilidad de huida. Lo más dramático del suceso no fue solo la magnitud destructiva de la avalancha, sino el aislamiento informativo absoluto: debido a la caída de las redes de telefonía y al bloqueo de los accesos por carretera, las autoridades no tuvieron constancia oficial de la tragedia hasta días después, cuando algunos supervivientes lograron caminar a través de la nieve hasta zonas con cobertura.\n\nLa logística del rescate se convirtió de inmediato en una carrera contrarreloj contra el tiempo y las inclemencias meteorológicas. Unidades del ejército indio, en colaboración con vecinos de localidades colindantes, abrieron caminos a pie durante toda la noche para alcanzar la zona cero, lidiando con temperaturas gélidas y una visibilidad nula. Los incentivos económicos y estructurales de estas regiones montañosas quedan al descubierto: la escasez de infraestructuras de comunicaciones robustas y la vulnerabilidad de los asentamientos aislados ante eventos climáticos extremos multiplican el coste en vidas humanas cuando el temporal azota sin piedad.\n\nEsta catástrofe natural subraya también las enormes dificultades operativas a las que se enfrentan los gobiernos federales para garantizar la seguridad en zonas de alta montaña disputadas y geográficamente complejas. Mientras las familias celebran funerales improvisados por las víctimas, el debate político se centra en la necesidad de mejorar los sistemas de alerta temprana y el mantenimiento de viales estratégicos para evitar que el aislamiento vuelva a convertirse en una sentencia de muerte.",
+        "pull_quote": "La aldea fue sepultada sin que las autoridades tuvieran constancia hasta días después debido al corte de comunicaciones.",
+        "real_world_impact": "El colapso de las infraestructuras viales en zonas de montaña afecta al suministro local y obliga a replantear los protocolos de emergencia invernal en regiones vulnerables de alta montaña.",
+        "smoke_detector": null,
+        "diplomacy_translator": null,
+        "blindspot_label": null,
+        "double_compass": {
+          "political": {
+            "left_count": 1,
+            "center_count": 1,
+            "right_count": 1
+          },
+          "geographic": {
+            "west_angle": "Analiza el impacto de los fenómenos meteorológicos extremos y los problemas de conectividad en zonas aisladas.",
+            "non_west_angle": "Detalla el esfuerzo titánico del ejército indio y los vecinos para abrirse paso a pie hasta la aldea sepultada.",
+            "lenses_present": [
+              "asia",
+              "middle_east",
+              "west"
+            ]
+          },
+          "perspectives": {
+            "left_angle": "Enfatiza la vulnerabilidad de las poblaciones locales y la necesidad de mejores infraestructuras de protección civil.",
+            "center_angle": "Informa con rigor sobre los datos de rescate, las cifras de víctimas y las dificultades meteorológicas.",
+            "right_angle": "Destaca la rápida movilización de las fuerzas armadas para asistir a los supervivientes en condiciones extremas."
+          },
+          "sources": [
+            {
+              "name": "BBC Science & Environment",
+              "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
+              "political_bias": "center",
+              "geo_lens": "west"
+            },
+            {
+              "name": "Al Jazeera English",
+              "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/01-01-msv-gurez-avalanche-kashmir-rescue?traffic_source=rss",
+              "political_bias": "left",
+              "geo_lens": "middle_east"
+            },
+            {
+              "name": "El Mundo Internacional",
+              "url": "https://www.elmundo.es/internacional/2027/01/01/6b3760adfc6c83e84f8b456f.html",
+              "political_bias": "right",
+              "geo_lens": "west"
+            }
+          ]
+        },
+        "what_to_watch": [
+          "El balance definitivo de víctimas y el avance de las labores de búsqueda en los sectores todavía impracticables.",
+          "Los planes gubernamentales para reforzar las comunicaciones por satélite en valles aislados del Himalaya.",
+          "Las condiciones meteorológicas previstas para las próximas semanas en la región de Cachemira."
+        ],
+        "glossary": [
+          {
+            "term": "Alud",
+            "definition": "Desprendimiento repentino y masivo de una gran masa de nieve por la ladera de una montaña."
+          },
+          {
+            "term": "Aislamiento geográfico",
+            "definition": "Condición de inaccesibilidad física de una comunidad debido a accidentes orográficos o temporales meteorológicos severos."
+          }
+        ]
+      }
+    ],
+    "mercados": [
+      {
+        "id": "us_canada_auto_tariffs_2027",
+        "section": "mercados",
+        "kicker": "Guerra Arancelaria",
+        "region": "América del Norte",
+        "tags": [
+          "RADAR PERSONAL",
+          "comercio_global"
+        ],
+        "is_radar_personal": true,
+        "estimated_read_min": 4,
+        "chapter_info": {
+          "storyline_id": "us_canada_auto_tariffs_2027",
+          "chapter_number": 1,
+          "storyline_title": "Guerra arancelaria automotriz entre EE. UU. y Canadá",
+          "recap_before": "Primeros compases de la escalada arancelaria impuesta por la Casa Blanca sobre el sector de automoción canadiense."
+        },
+        "headline": "Guerra comercial automotriz: EE. UU. eleva al 35% los aranceles a vehículos canadienses",
+        "subheadline": "La Casa Blanca aprieta las tuercas a Ottawa con gravámenes del 35% a coches y componentes, desatando turbulencias en las bolsas y poniendo contra las cuerdas la cadena de suministro norteamericana.",
+        "quick_summary": "La administración estadounidense ha elevado del 25% al 35% los aranceles a los vehículos de pasajeros y piezas procedentes de Canadá. Aunque se evita el extremo de duplicar las tasas como se amagó inicialmente, la medida fractura la integración industrial de la región y dispara la cotización de materias primas como el petróleo y el cobre ante el nerviosismo de los mercados.",
+        "facts_only": [
+          "El gobierno de Estados Unidos ha fijado un arancel ad valorem del 35% a los vehículos de pasajeros y componentes de automoción canadienses.",
+          "El primer ministro canadiense, Mark Carney, ha calificado la decisión de flagrante violación de los acuerdos comerciales vigentes.",
+          "Los mercados financieros han reaccionado con correcciones en las bolsas de Wall Street y un repunte notable en los precios del petróleo y el cobre."
+        ],
+        "deep_analysis": "La decisión de la Casa Blanca de elevar al 35% los aranceles sobre los vehículos y componentes de automoción procedentes de Canadá demuestra que el proteccionismo industrial no entiende de vecinos ni de tratados firmados. En la práctica, la industria del motor en Norteamérica funciona como una gigantesca cadena de montaje transfronteriza donde una misma pieza cruza la frontera varias veces antes de convertirse en un coche terminado. Al encarecer drásticamente estos flujos, Washington busca forzar el traslado de factorías a suelo estadounidense, ignorando que la reubicación de complejos industriales requiere años de inversiones millonarias y altera por completo la estructura de costes de los fabricantes.\n\nLos incentivos económicos de esta jugada son claros para los lobbies de Detroit, que ganan un escudo temporal frente a la competencia exterior, pero pésimos para el consumidor final. Quien paga el pato de esta broma arancelaria es el comprador norteamericano y canadiense, que verá cómo el precio de los automóviles nuevos se dispara debido a la ineficiencia artificial introducida en la cadena de suministro. Además, las represalias que Ottawa prepara amenazan con estrangular las exportaciones de componentes fabricados en EE. UU. hacia el norte, generando un círculo vicioso de costes crecientes y destrucción de márgenes empresariales.\n\nMientras los analistas intentan calcular el impacto a largo plazo, los mercados ya han empezado a descontar el caos logístico. Materias primas críticas como el cobre y el petróleo han registrado subidas notables en las últimas sesiones, reflejando el nerviosismo de los inversores ante una guerra comercial que erosiona la confianza en la estabilidad macroeconómica de la región. Al final, la factura la abonarán las empresas en forma de menores beneficios y los ciudadanos con vehículos más caros.",
+        "pull_quote": "Quien paga el pato de esta broma arancelaria es el comprador, que verá cómo el precio de los automóviles se dispara por la ineficiencia artificial.",
+        "real_world_impact": "¿Y esto cómo se nota en el mundo real? Comprar un coche nuevo en Norteamérica va a ser significativamente más caro. Las marcas trasladarán el sobrecoste arancelario al precio de etiqueta, encareciendo las financiaciones y reduciendo las opciones disponibles para el ciudadano de a pie.",
+        "smoke_detector": {
+          "sensational_headline": "¡Guerra total! EE. UU. destruye la economía de Canadá con aranceles brutales",
+          "reality_check": "Se trata de una escalada arancelaria grave que eleva los gravámenes al 35%, pero se queda por debajo del doble de tarifas que se había amenazado inicialmente, manteniendo canales de negociación abiertos."
+        },
+        "diplomacy_translator": null,
+        "blindspot_label": null,
+        "double_compass": {
+          "political": {
+            "left_count": 1,
+            "center_count": 4,
+            "right_count": 0
+          },
+          "geographic": {
+            "west_angle": "Impacto directo en la estabilidad comercial del bloque norteamericano y las cadenas de suministro occidentales.",
+            "non_west_angle": "Observado con cautela por competidores globales como China, que analizan el desgaste económico occidental.",
+            "lenses_present": [
+              "economics",
+              "west"
+            ]
+          },
+          "perspectives": {
+            "left_angle": "Critica el proteccionismo unilateral por destruir la cooperación y castigar a los trabajadores de ambos lados de la frontera.",
+            "center_angle": "Se centra en la disrupción logística y el impacto inmediato sobre los mercados bursátiles y el sector manufacturero.",
+            "right_angle": "Defiende la necesidad de blindar la soberanía industrial frente a la competencia exterior aunque suponga tensiones temporales."
+          },
+          "sources": [
+            {
+              "name": "Financial Times World",
+              "url": "https://www.ft.com/content/a39a715b-f113-4e21-9c59-83eb1c817cea?syn-25a6b1a6=1",
+              "political_bias": "center",
+              "geo_lens": "economics"
+            },
+            {
+              "name": "Deutsche Welle Top Stories",
+              "url": "https://www.dw.com/en/us-raises-tariffs-on-canadian-vehicles-auto-parts/a-80329986?maca=en-rss-en-top-1022-rdf",
+              "political_bias": "center",
+              "geo_lens": "west"
+            },
+            {
+              "name": "BBC News World",
+              "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+              "political_bias": "center",
+              "geo_lens": "west"
+            },
+            {
+              "name": "The Guardian World",
+              "url": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
+              "political_bias": "left",
+              "geo_lens": "west"
+            },
+            {
+              "name": "Reuters World",
+              "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNWlWNlRCQmtCM2ZVcUh1UXFremZKQUFPVk5DUHBBOTVWVnp6QkR3TEpsdmFmc1JNR3N1UEZWV0hPcnRYQlhKVTYyTUI1ZXNFVEVETXdrZnhXcEpONWJtUVJrSnlnZ3FsaVB1eVR4YVJrUmNPSEhVU3BValJTOVB4ZlQ4bw?oc=5",
+              "political_bias": "center",
+              "geo_lens": "west"
+            }
+          ]
+        },
+        "what_to_watch": [
+          "Las posibles medidas de represalia comercial que prepare el gobierno canadiense de Mark Carney.",
+          "La evolución de los precios del cobre y el petróleo como termómetro del impacto industrial.",
+          "Los resultados trimestrales de los proveedores de automoción norteamericanos."
+        ],
+        "glossary": [
+          {
+            "term": "Arancel Ad Valorem",
+            "definition": "Impuesto calculado como un porcentaje fijo sobre el valor monetario de un bien importado."
+          },
+          {
+            "term": "Cadena de suministro transfronteriza",
+            "definition": "Red integrada de producción donde los componentes cruzan múltiples fronteras nacionales antes del ensamblaje final del producto."
+          }
+        ]
+      },
+      {
+        "id": "eu_russian_lng_ban_2027",
+        "section": "mercados",
+        "kicker": "Crisis Energética",
+        "region": "Europa",
+        "tags": [
+          "RADAR PERSONAL",
+          "energia_nuclear"
+        ],
+        "is_radar_personal": true,
+        "estimated_read_min": 4,
+        "chapter_info": {
+          "storyline_id": "eu_russian_lng_ban_2027",
+          "chapter_number": 1,
+          "storyline_title": "Veto de la UE al gas natural licuado ruso",
+          "recap_before": "Entrada en vigor del paquete de sanciones comunitarias que prohíbe las importaciones de GNL ruso."
+        },
+        "headline": "Europa sella el grifo: entra en vigor el veto total al gas natural licuado ruso",
+        "subheadline": "Bruselas corta de raíz las compras de GNL procedente de Rusia en un momento en que los mercados energéticos sufren una extrema volatilidad por la crisis de Oriente Medio.",
+        "quick_summary": "La Unión Europea ha implementado la prohibición definitiva a la importación de gas natural licuado (GNL) ruso, una medida que se ampliará al gasoducto en septiembre. Esta restricción estructural choca de frente con un mercado global ya tensionado por el temor a nuevos conflictos e inestabilidad en Irán, disparando el precio del crudo y de las materias primas energéticas.",
+        "facts_only": [
+          "Ha entrado oficialmente en vigor el veto europeo a las compras de gas natural licuado procedente de Rusia.",
+          "La restricción se extenderá a partir de septiembre al gas suministrado a través de gasoductos tradicionales.",
+          "La prohibición coincide con una escalada en los precios internacionales del petróleo ante el temor a acciones militares de EE. UU. en Oriente Medio."
+        ],
+        "deep_analysis": "La entrada en vigor del veto europeo al gas natural licuado ruso marca un hito en la desconexión energética del continente, pero llega en el peor momento macroeconómico posible. Desacoplarse definitivamente de los hidrocarburos rusos responde a una lógica de seguridad geopolítica indiscutible, diseñada para privar al Kremlin de ingresos estratégicos. Sin embargo, en términos de incentivos económicos, la medida obliga a las energéticas europeas a competir ferozmente en el mercado spot global por cargamentos alternativos de GNL, principalmente procedentes de Estados Unidos y Oriente Medio, lo que encarece de forma estructural la factura para la industria comunitaria.\n\nEl verdadero problema para Bruselas es que esta prohibición no ocurre en el vacío. Coincide con una crisis abierta en Oriente Medio, marcada por el temor a ataques sobre infraestructuras en Irán que ha provocado repuntes superiores al 7% en el precio del petróleo en la última sesión del año. Cuando el suministro de crudo y gas se tambalea simultáneamente en los dos grandes puntos calientes del planeta, la ley de la oferta y la demanda castiga sin piedad a los importadores netos. Europa se adentra así en un escenario de costes energéticos elevados que lastran la competitividad de sus empresas frente a potencias con recursos propios más baratos.\n\nLos mercados financieros ya han reflejado este estrés sistémico. Las bolsas europeas cierran el año con correcciones moderadas, lastradas no solo por la cautela de los bancos centrales sino por el miedo a que una factura energética desbocada reactive la inflación. Al final, quién pone la pasta es el consumidor europeo, que asume un coste directo en su calefacción y en el precio de los bienes manufacturados para financiar la independencia geopolítica del bloque.",
+        "pull_quote": "Europa se adentra en un escenario de costes energéticos elevados que lastran la competitividad de sus empresas frente a potencias con recursos propios.",
+        "real_world_impact": "¿Y esto cómo se nota en el mundo real? La factura eléctrica y de gas de los hogares europeos seguirá bajo presión alcista, mientras que el transporte y la cesta de la compra acusarán el encarecimiento de los carburantes derivado de la tensión en los mercados energéticos globales.",
+        "smoke_detector": null,
+        "diplomacy_translator": {
+          "official_quote": "La Unión Europea consolida su firme compromiso con la seguridad de suministro y la transición hacia socios fiables mediante la diversificación ordenada.",
+          "plain_spanish": "Nos hemos quitado de encima el gas ruso a marchas forzadas, pero nos va a tocar pagar los barcos de GNL mucho más caros porque los mercados están ardiendo."
+        },
+        "blindspot_label": null,
+        "double_compass": {
+          "political": {
+            "left_count": 2,
+            "center_count": 0,
+            "right_count": 0
+          },
+          "geographic": {
+            "west_angle": "Prioriza la seguridad estratégica y la desconexión total de Rusia a pesar del coste inflacionista.",
+            "non_west_angle": "Moscú redirige sus flujos energéticos hacia Asia mientras los productores de GNL estadounidense hacen negocio.",
+            "lenses_present": [
+              "economics"
+            ]
+          },
+          "perspectives": {
+            "left_angle": "Apoya el fin de la dependencia fósil con Rusia aunque advierte sobre la necesidad de proteger a los consumidores vulnerables.",
+            "center_angle": "Analiza con cautela el impacto sobre la inflación y la estabilidad de las reservas comunitarias.",
+            "right_angle": "Exige mayor pragmatismo económico para evitar que las sanciones ahoguen a la industria manufacturera local."
+          },
+          "sources": [
+            {
+              "name": "Cinco Días",
+              "url": "https://cincodias.elpais.com/companias/2027-01-01/europa-dice-adios-a-las-importaciones-de-gas-natural-licuado-procedentes-de-rusia.html",
+              "political_bias": "left",
+              "geo_lens": "economics"
+            },
+            {
+              "name": "Cinco Días",
+              "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-31/las-bolsas-recortan-en-la-ultima-sesion-del-ano-lastradas-por-las-actas-de-la-fed.html",
+              "political_bias": "left",
+              "geo_lens": "economics"
+            }
+          ]
+        },
+        "what_to_watch": [
+          "El nivel de llenado de los almacenes subterráneos de gas en la Unión Europea de cara al próximo invierno.",
+          "La evolución de los precios del GNL en los mercados spot internacionales frente a los contratos a largo plazo.",
+          "Los movimientos de la flota de petroleros y metaneros en las rutas de Oriente Medio."
+        ],
+        "glossary": [
+          {
+            "term": "Gas Natural Licuado (GNL)",
+            "definition": "Gas natural que ha sido procesado para ser enfriado a líquido a aproximadamente -162 °C para facilitar su transporte seguro en barcos metaneros."
+          },
+          {
+            "term": "Mercado Spot",
+            "definition": "Mercado financiero donde las materias primas se compran y venden para entrega inmediata al precio cotizado en ese momento."
+          }
+        ]
+      },
+      {
+        "id": "us_china_auto_ban_2027",
+        "section": "mercados",
+        "kicker": "Guerra Tecnológica",
+        "region": "Asia-Pacífico",
+        "tags": [
+          "comercio_global"
+        ],
+        "is_radar_personal": false,
+        "estimated_read_min": 4,
+        "chapter_info": {
+          "storyline_id": "mercados-03-china-car-ban-us",
+          "chapter_number": 2,
+          "storyline_title": "El bloqueo comercial y de automoción entre EE. UU. y China",
+          "recap_before": "Washington aprueba una legislación histórica con apoyo bipartidista para prohibir la venta de vehículos chinos en EE. UU. hasta 2042. La medida busca proteger a la automoción local y aviva la tensión tecnológica y comercial con Pekín."
+        },
+        "headline": "El muro de Detroit: EE. UU. prohíbe los coches chinos hasta 2042 y Pekín prepara represalias",
+        "subheadline": "Con un veto legislativo de quince años respaldado por demócratas y republicanos, Washington blinda su mercado automotriz. Pekín tacha la ley de proteccionista y promete contestar con contundencia.",
+        "quick_summary": "La promulgación de la ley que prohíbe la comercialización de vehículos chinos en Estados Unidos hasta al menos 2042 ha blindado con éxito los intereses de los fabricantes de Detroit. Sin embargo, la respuesta del Ministerio de Comercio chino no se ha hecho esperar, calificando la norma de unilateral y anunciando contramedidas comerciales que escalan la guerra tecnológica entre ambas superpotencias.",
+        "facts_only": [
+          "Estados Unidos ha promulgado una legislación que prohíbe la entrada de coches chinos en su mercado durante al menos 15 años (hasta 2042).",
+          "La medida contó con un inusual y sólido respaldo bipartidista en el Congreso estadounidense.",
+          "El Ministerio de Comercio de China ha condenado la normativa, tachándola de proteccionista y anunciando prontas contramedidas."
+        ],
+        "deep_analysis": "La prohibición absoluta de los vehículos chinos en el mercado estadounidense hasta 2042 es la demostración definitiva de que el libre mercado global ha muerto en los sectores estratégicos. Washington ha optado por levantar un muro arancelario y legislativo infranqueable para evitar que la industria del automóvil eléctrico chino, mucho más eficiente y barata gracias a subvenciones estatales y un dominio aplastante sobre la cadena de baterías, arrase con los gigantes tradicionales de Detroit. En términos de incentivos políticos, la medida garantiza la supervivencia temporal de la base industrial automotriz norteamericana y blinda el empleo local frente al gigante asiático.\n\nSin embargo, la economía global no tolera murallas de esta magnitud sin consecuencias. Pekín ha calificado la ley de estrictamente proteccionista y ha confirmado que activará contramedidas comerciales. Dado que China controla materias primas críticas indispensables para la transición energética y la propia fabricación de automóviles —como las tierras raras, el grafito y el litio procesado—, la respuesta de Pekín puede estrangular sectores enteros de la industria occidental. El pulso ya no va sobre aranceles punitivos, sino sobre el control absoluto de los componentes del futuro y la exclusión mutua de mercados clave.\n\n¿Quién se forra y quién paga el pato? Los grandes beneficiados a corto plazo son los fabricantes tradicionales estadounidenses, que ganan una tregua artificial de quince años sin competencia asiática en su territorio. Quien paga el pato, una vez más, es el consumidor norteamericano, que se quedará sin acceso a los vehículos eléctricos más avanzados y económicos del planeta, perpetuando precios inflados artificialmente en los concesionarios nacionales bajo la coartada de la seguridad nacional.",
+        "pull_quote": "La prohibición absoluta demuestra que el libre mercado global ha muerto en los sectores estratégicos bajo la coartada de la seguridad nacional.",
+        "real_world_impact": "¿Y esto cómo se nota en el mundo real? Los conductores estadounidenses se quedarán sin la opción de comprar coches eléctricos asequibles procedentes de China, lo que retrasará la adopción masiva de la movilidad eléctrica y mantendrá los precios de los automóviles nacionales artificialmente altos.",
+        "smoke_detector": null,
+        "diplomacy_translator": null,
+        "blindspot_label": null,
+        "double_compass": {
+          "political": {
+            "left_count": 1,
+            "center_count": 2,
+            "right_count": 0
+          },
+          "geographic": {
+            "west_angle": "Protege el ecosistema industrial interno frente a la disrupción tecnológica procedente de Asia.",
+            "non_west_angle": "Pekín denuncia el doble rasero occidental y prepara represalias en el terreno de las materias primas críticas.",
+            "lenses_present": [
+              "economics",
+              "west"
+            ]
+          },
+          "perspectives": {
+            "left_angle": "Valora la protección del empleo industrial local aunque cuestiona la falta de alternativas asequibles para la transición verde.",
+            "center_angle": "Analiza las consecuencias geopolíticas del desacoplamiento tecnológico total entre las dos mayores economías mundiales.",
+            "right_angle": "Celebra la contundencia legislativa para frenar la dependencia comercial de potencias rivales."
+          },
+          "sources": [
+            {
+              "name": "Cinco Días",
+              "url": "https://elpais.com/economia/2027-01-01/china-respondera-con-contramedidas-al-cierre-del-mercado-estadounidense-a-sus-coches.html",
+              "political_bias": "left",
+              "geo_lens": "economics"
+            },
+            {
+              "name": "AP News World",
+              "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZkpPdnl5NHUwTXJlQWpLNHdRSmV3bmxQR0h5M0JQVjhJcE5sdEtrRmFQbnN6MXFEYWZya3l3aHk2eElhOFF6Yzc0QnYzam5GRDhZTlBVNDhmNElWdGdPNDJOZ2hhTWVjZzZScTJIV0QwWXNwb0M0ZU5sOV95THhMZThveElGOU9yVXpteXMxMA?oc=5",
+              "political_bias": "center",
+              "geo_lens": "west"
+            },
+            {
+              "name": "Reuters World",
+              "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOcGhweTVpTDFOaDlWeDkzLUdjODRUWmhEN0I2M2p0Z0NQMTVHa3M3ellEc05fUGtZR25ULTgtR1ZJX2szT2VkU0tNZktpdG5DWnRMOE1JSjlKVGRTOVpOWEtCWHZPSzAzUGlTVTBqbXIwSUFjTmtOQTNSS3lxdHc5TkRpZTU5YlA2Mzk5UHVtTWFGREQzM0FHQUc0Y2haX1N4ZVg5YW4xQQ?oc=5",
+              "political_bias": "center",
+              "geo_lens": "west"
+            }
+          ]
+        },
+        "what_to_watch": [
+          "El detalle y alcance de las contramedidas comerciales que implementará el Ministerio de Comercio chino.",
+          "La reacción de los fabricantes europeos de automóviles ante el riesgo de desvío de excedentes chinos hacia Europa.",
+          "La evolución de los precios de las materias primas para baterías de vehículos eléctricos."
+        ],
+        "glossary": [
+          {
+            "term": "Desacoplamiento Tecnológico",
+            "definition": "Proceso mediante el cual dos potencias económicas separan sus cadenas de suministro, estándares y mercados digitales e industriales."
+          },
+          {
+            "term": "Legislación Bipartidista",
+            "definition": "Norma legal que cuenta con el apoyo político tanto del partido gobernante como de la oposición en el poder legislativo."
+          }
+        ]
+      }
+    ],
+    "radar_oculto": [
+      {
+        "id": "pakistan_afghanistan_border_clashes_2027_01",
+        "section": "radar_oculto",
+        "kicker": "Frontera en ebullición",
+        "region": "Asia del Sur",
+        "tags": [
+          "Pakistán",
+          "Afganistán",
+          "Baluchistán",
+          "Terrorismo",
+          "Geopolítica"
+        ],
+        "is_radar_personal": true,
+        "estimated_read_min": 4,
+        "chapter_info": {
+          "storyline_id": "pakistan_afghanistan_border_clashes_2027",
+          "chapter_number": 1,
+          "storyline_title": "Escalada militar entre Pakistán y Afganistán",
+          "recap_before": "NUEVO HILO EN SEGUIMIENTO. Los ataques recientes contra la infraestructura estratégica en Pakistán y el posterior cruce de acusaciones con los talibanes abren una fase de confrontación directa."
+        },
+        "headline": "Fuego cruzado en Baluchistán: Islamabad intensifica operaciones contra militantes vinculados a Kabul",
+        "subheadline": "El atentado contra la mina de Reko Diq y el asalto a bases militares desatan una campaña de bombardeos paquistaníes en suelo afgano mientras las festividades de Año Negro eclipsan el conflicto en Occidente.",
+        "quick_summary": "La frontera entre Pakistán e Hindukush registra una de sus peores escaladas tras la respuesta militar de Islamabad a los atentados de Baluchistán, amenazando con un choque abierto contra los talibanes afganos.",
+        "facts_only": [
+          "Un ataque contra la mina de oro y cobre de Reko Diq dejó ocho muertos a principios de diciembre.",
+          "El ejército paquistaní reportó la muerte de 18 soldados y 23 insurgentes en enfrentamientos recientes en la provincia de Baluchistán.",
+          "Islamabad ha lanzado ataques aéreos selectivos dentro de territorio afgano bajo la acusación de que Kabul refugia a grupos terroristas."
+        ],
+        "deep_analysis": "El tablero geopolítico de Asia del Sur vuelve a prender fuego mientras las redacciones occidentales contemplan atónitas sus resacas de Año Nuevo. La ofensiva militar lanzada por Islamabad al otro lado de la Línea Durand no es un incidente aislado, sino la cruda respuesta al desgaste interno que sufre el Estado paquistaní. Con la provincia de Baluchistán convertida en un polvorín separatista y las milicias islamistas desafiando el monopolio de la violencia estatal, los mandos militares han decidido que la mejor defensa es un ataque transfronterizo. ¿Quién paga el pato? La población civil atrapada entre unos talibanes afganos que niegan albergar a los insurgentes y un ejército paquistaní dispuesto a bombardear sin mirar quién cruza la frontera con tal de demostrar mano dura.\n\nLa lógica económica detrás de esta crisis apunta directamente a la seguridad de las inversiones estratégicas. El atentado en la mina de Reko Diq —un colosal yacimiento de oro y cobre codiciado por potencias extranjeras— puso de manifiesto que los rebeldes baluches no solo buscan la independencia política, sino asfixiar la economía central golpeando los escasos proyectos de inversión extranjera que mantienen a flote las arcas públicas. Los incentivos de Islamabad pasan por aplastar cualquier conato de inestabilidad en sus rutas comerciales antes de que el coste de oportunidad ahuyente por completo el capital externo, especialmente el procedente de su vecino chino y su Corredor Económico.\n\nDesde el punto de vista diplomático, las advertencias del teniente general Ahmed Sharif Chaudhry señalando que los gobernantes de Kabul actúan como peones del mejor postor revelan el colapso absoluto de la confianza mutua. Los talibanes afganos, ocupados en su propia supervivencia institucional y en buscar reconocimiento internacional, ven con desconfianza que Pakistán intente exportar su inestabilidad interior. Sin embargo, la falta de cobertura en los grandes medios occidentales demuestra que, si un conflicto no cotiza en la bolsa europea o norteamericana, simplemente no existe, dejando a millones de personas a merced de una escalada militar sin testigos incómodos.",
+        "pull_quote": "Islamabad ha decidido que la mejor defensa frente al colapso interno es llevar la guerra al otro lado de la frontera.",
+        "real_world_impact": "El recrudecimiento de los combates amenaza con desestabilizar aún más la franja fronteriza, comprometer los megaproyectos mineros y energéticos de la región y desatar una nueva crisis humanitaria de desplazados hacia los países vecinos.",
+        "smoke_detector": {
+          "sensational_headline": "¡Guerra inminente entre potencias nucleares vecinos asusta al mundo!",
+          "reality_check": "Se trata de operaciones contrainsurgentes y bombardeos selectivos en zonas fronterizas disputadas, un escenario grave pero circunscrito al conflicto endémico entre Pakistán y las milicias talibanes y separatistas locales."
+        },
+        "diplomacy_translator": {
+          "official_quote": "Los gobernantes afganos no están salvaguardando a los musulmanes y en su lugar atienden los intereses de un poder proxy al mejor postor.",
+          "plain_spanish": "Los talibanes nos están tostando los pies acogiendo a los terroristas que nos revientan las minas y las bases militares, y ya nos hemos hartado de sus excusas."
+        },
+        "blindspot_label": "Punto Ciego Occidente",
+        "double_compass": {
+          "political": {
+            "left_count": 2,
+            "center_count": 2,
+            "right_count": 0
+          },
+          "geographic": {
+            "west_angle": "Enfoque centrado en la seguridad regional y la preocupación por la estabilidad de fronteras y bases militares.",
+            "non_west_angle": "Perspectiva asiática que prioriza la soberanía estatal, el control de recursos estratégicos como Reko Diq y el freno a las milicias proxy.",
+            "lenses_present": [
+              "asia",
+              "west"
+            ]
+          },
+          "perspectives": {
+            "left_angle": "The Hindu destaca las advertencias oficiales y los bombardeos punitivos de Islamabad para frenar la infiltración terrorista.",
+            "center_angle": "South China Morning Post y Deutsche Welle cuantifican el alto coste humano y el impacto directo de los rebeldes baluches en las fuerzas armadas.",
+            "right_angle": "Ausencia de cobertura destacada en este espectro político, ocupado en asuntos domésticos occidentales durante el festivo."
+          },
+          "sources": [
+            {
+              "name": "The Hindu International",
+              "url": "https://www.thehindu.com/news/international/new-pakistani-airstrikes-in-afghanistan-many-killed-scores-injured/article71847749.ece",
+              "political_bias": "left",
+              "geo_lens": "asia"
+            },
+            {
+              "name": "The Hindu International",
+              "url": "https://www.thehindu.com/news/international/pakistan-warns-afghan-taliban-of-retribution-if-it-continues-to-harbour-terrorist-groups/article71880205.ece",
+              "political_bias": "left",
+              "geo_lens": "asia"
+            },
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/news/asia/south-asia/article/3380008/pakistan-says-18-soldiers-killed-clashes-militants-flashpoint-province",
+              "political_bias": "center",
+              "geo_lens": "asia"
+            },
+            {
+              "name": "Deutsche Welle Top Stories",
+              "url": "https://www.dw.com/en/pakistan-dozens-killed-as-baloch-rebels-target-army-post/a-80327640?maca=en-rss-en-top-1022-rdf",
+              "political_bias": "center",
+              "geo_lens": "west"
+            }
+          ]
+        },
+        "what_to_watch": [
+          "La respuesta militar formal del régimen talibán en Kabul ante los bombardeos aéreos paquistaníes.",
+          "El impacto de la violencia en la continuidad de las inversiones extranjeras en el yacimiento de Reko Diq.",
+          "La capacidad del ejército de Pakistán para contener la insurgencia en la conflictiva provincia de Baluchistán."
+        ],
+        "glossary": [
+          {
+            "term": "Línea Durand",
+            "definition": "Frontera internacional heredada de la época colonial británica que separa Pakistán y Afganistán, jamás reconocida oficialmente por los gobiernos de Kabul."
+          },
+          {
+            "term": "Reko Diq",
+            "definition": "Yacimiento gigante de oro y cobre situado en el distrito de Chagai, en la provincia pakistaní de Baluchistán, foco de grandes inversiones y tensiones locales."
+          }
+        ]
+      },
+      {
+        "id": "bangladesh_hasina_garment_crisis_2027_01",
+        "section": "radar_oculto",
+        "kicker": "Cadenas de suministro en vilo",
+        "region": "Asia del Sur",
+        "tags": [
+          "Bangladesh",
+          "Textil",
+          "Sheikh Hasina",
+          "India",
+          "Comercio Global"
+        ],
+        "is_radar_personal": true,
+        "estimated_read_min": 4,
+        "chapter_info": {
+          "storyline_id": "c_bangladesh_hasina_return",
+          "chapter_number": 4,
+          "storyline_title": "Transición de poder y tensiones fronterizas en el sur de Asia",
+          "recap_before": "El fallido retorno de Sheikh Hasina desata disturbios en Bangladesh y tensiones fronterizas con India. La inestabilidad política amenaza la confianza internacional en el sector textil bengalí, pilar fundamental de sus exportaciones."
+        },
+        "headline": "La soga del textil bengalí: inestabilidad política y amenaza a las exportaciones tras el retorno fallido",
+        "subheadline": "El intento de reaparición de la ex primera ministra dinamita la frágil paz interna y pone en bandeja de plata los mercados occidentales a su rival comercial, la India.",
+        "quick_summary": "La agitación política desatada en Bangladesh por el frustrado regreso de Sheikh Hasina amenaza con hundir la confianza internacional en su industria textil, el motor absoluto de la economía del país.",
+        "facts_only": [
+          "Sheikh Hasina intentó cruzar la frontera por Benapole el 28 de diciembre en un fallido intento de retorno político.",
+          "El sector textil de Bangladesh representa más del 80 por ciento de los ingresos por exportaciones y da empleo a unos 4 millones de personas.",
+          "El nuevo primer ministro, Tarique Rahman, ha abogado por un reinicio de las relaciones diplomáticas con Nueva Delhi en medio de estas tensiones."
+        ],
+        "deep_analysis": "A Occidente le encantan las camisetas baratas, pero parece importarle poco quién las cose ni sobre qué cimientos de cristal descansa su producción. La intentona de la depuesta Sheikh Hasina por reaparecer en territorio bengalí a través del paso fronterizo de Benapole no ha sido una simple anécdota política, sino la espoleta que ha vuelto a encender los ánimos en un país con la estabilidad cogida con pinzas. Mientras los analistas económicos locales miran con pánico los cortes de producción, las grandes marcas de moda europeas y norteamericanas siguen operando bajo el supuesto de que el algodón y la mano de obra barata brotan de los árboles por gracia divina.\n\nAquí la lógica de incentivos es implacable: los disturbios espantan a los compradores internacionales, y el capital, que es cobarde por naturaleza, no tarda en hacer las maletas en busca de puertos más seguros. Y es ahí donde entra en juego el vecino indio. Con la inestabilidad golpeando las fábricas de Daca, la India se frotas las manos ante la posibilidad de ganar terreno y capturar una cuota de mercado mucho mayor en los lucrativos circuitos de exportación hacia Occidente gracias a nuevos acuerdos comerciales. Los incentivos de Nueva Delhi y de los competidores regionales pasan por capitalizar el caos bengalí y desviar los pedidos hacia sus propios centros industriales, dejando a Bangladesh sin su gallina de los huevos de oro.\n\nLa diplomacia local, encabezada por el nuevo primer ministro Tarique Rahman, intenta apagar el fuego pidiendo un reseteo en las relaciones con Nueva Delhi, consciente de que pelearse con el gigante indio mientras el país se desangra económicamente es un suicidio político. Sin embargo, la brecha estructural está abierta: si la industria textil bengalí, que absorbe el 10 por ciento del PIB y sostiene a cuatro millones de trabajadores, entra en barrena por la agitación callejera, el colapso social resultante hará que las revueltas actuales parezcan un ensayo general. La prensa europea prefiere ignorar el riesgo, prefiriendo la comodidad de la ignorancia hasta que las estanterías de sus tiendas sufran roturas de stock in explicar.",
+        "pull_quote": "Si la industria textil bengalí entra en barrena por la agitación callejera, el colapso social resultante hará que las revueltas actuales parezcan un juego de niños.",
+        "real_world_impact": "Una crisis prolongada en el sector de la confección de Bangladesh puede disparar los costes de producción textil a nivel global y alterar las cadenas de suministro de las principales marcas de moda de masas en Occidente.",
+        "smoke_detector": {
+          "sensational_headline": "¡Colapso total de la moda mundial por revueltas en Asia!",
+          "reality_check": "Existe un riesgo real y medible para las exportaciones textiles de Bangladesh, pero las multinacionales cuentan con redes alternativas y los competidores regionales absorberán parte de la demanda."
+        },
+        "diplomacy_translator": {
+          "official_quote": "Abogamos por un reinicio constructivo en los lazos bilaterales tras los recientes acontecimientos fronterizos.",
+          "plain_spanish": "Por favor, dejen de meternos presión desde la frontera y ayúdennos a calmar las aguas para que las fábricas sigan produciendo sin que nos corten el grifo económico."
+        },
+        "blindspot_label": "Punto Ciego Occidente",
+        "double_compass": {
+          "political": {
+            "left_count": 1,
+            "center_count": 1,
+            "right_count": 0
+          },
+          "geographic": {
+            "west_angle": "Inexistente en la agenda mediática generalista, desatendiendo el riesgo sobre las cadenas de suministro globales.",
+            "non_west_angle": "Análisis profundo desde Asia sobre la vulnerabilidad industrial, la competencia comercial india y la frágil transición política.",
+            "lenses_present": [
+              "asia"
+            ]
+          },
+          "perspectives": {
+            "left_angle": "The Hindu subraya las jugadas diplomáticas y las llamadas del nuevo gobierno de Daca a recomponer puentes con Nueva Delhi.",
+            "center_angle": "South China Morning Post advierte sobre el peligro económico directo que corre el sector textil frente a sus competidores regionales.",
+            "right_angle": "Sin cobertura en este espectro político durante el periodo analizado."
+          },
+          "sources": [
+            {
+              "name": "The Hindu International",
+              "url": "https://www.thehindu.com/news/international/bangladesh-pm-tarique-rahman-calls-for-reset-in-ties-with-india-amid-tensions-over-sheikh-hasinas-return/article71880062.ece",
+              "political_bias": "left",
+              "geo_lens": "asia"
+            },
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/week-asia/economics/article/3379968/why-unrest-bangladesh-hasinas-failed-return-may-hurt-its-garment-sector",
+              "political_bias": "center",
+              "geo_lens": "asia"
+            }
+          ]
+        },
+        "what_to_watch": [
+          "La evolución de las protestas callejeras y su impacto directo en la operatividad de los centros de producción textil.",
+          "Los movimientos comerciales de la India para captar contratos de exportación ante la debilidad bengalí.",
+          "Los gestos de acercamiento o fricción diplomática entre Daca y Nueva Delhi."
+        ],
+        "glossary": [
+          {
+            "term": "Sector textil bengalí",
+            "definition": "Industria de la confección de Bangladesh que constituye la columna vertebral de sus exportaciones, basada en bajos costes laborales y grandes volúmenes de producción para marcas occidentales."
+          },
+          {
+            "term": "Benapole",
+            "definition": "Principal paso fronterizo terrestre entre Bangladesh y la India, punto neurálgico del comercio bilateral y escenario de recientes tensiones políticas."
+          }
+        ]
+      },
+      {
+        "id": "niger_mahamid_arabs_expulsion_2027_01",
+        "section": "radar_oculto",
+        "kicker": "Drama en el Sahel",
+        "region": "África Occidental",
+        "tags": [
+          "Níger",
+          "Sahel",
+          "Mahamid",
+          "Argelia",
+          "Derechos Humanos"
+        ],
+        "is_radar_personal": true,
+        "estimated_read_min": 4,
+        "chapter_info": {
+          "storyline_id": "radar-01-sahel-diplomacy",
+          "chapter_number": 3,
+          "storyline_title": "El tablero disputado del Sahel: recursos, fronteras y pragmatismo europeo",
+          "recap_before": "Bruselas tantea a las juntas militares para frenar a Rusia y China a espaldas de la crisis humanitaria. Níger ejecuta una expulsión masiva de nómadas árabes bajo acusaciones de terrorismo. Francia rechaza este acercamiento que ignora las violaciones de derechos fundamentales en la región."
+        },
+        "headline": "El drama de los nómadas árabes en Níger: expulsiones masivas y presión geopolítica en el Sahel",
+        "subheadline": "La junta militar prorroga por los pelos el ultimátum de expulsión a la comunidad Mahamid tras la intercesión de Argelia, evidenciando el cinismo de las alianzas regionales.",
+        "quick_summary": "Níger concede una semana extra de plazo para la expulsión de los árabes Mahamid tras la presión diplomática de Argelia, en un contexto de creciente deriva autoritaria y desatención humanitaria en el Sahel.",
+        "facts_only": [
+          "Las autoridades de Níger prorrogaron una semana más el ultimátum inicial de expulsión para los nómadas árabes Mahamid.",
+          "La medida se adoptó formalmente tras una solicitud directa del presidente argelino, Abdelmadjid Tebboune.",
+          "La expulsión masiva se ampara oficialmente en motivos de seguridad nacional y presuntos vínculos con redes extremistas."
+        ],
+        "deep_analysis": "El Sahel sigue siendo ese agujero negro informativo donde las juntas militares hacen y deshacen a su antojo mientras las cancillerías occidentales miran hacia otro lado si hay gas, uranio o pactos migratorios de por medio. La prórroga de una semana concedida por Níger a los nómadas árabes Mahamid —tras una llamada de cortesía del presidente argelino Abdelmadjid Tebboune— no es un ejercicio de clemencia humanitaria, sino una muestra perfecta de cómo funciona la geopolítica de los despachos en el desierto. Aquí nadie mueve un dedo por principios éticos; Argel interviene porque una expulsión masiva en su frontera sur amenaza con desatar un problema demográfico y de seguridad en su propio patio trasero, mientras la junta nigerina estira la cuerda hasta donde le permiten sus cálculos de supervivencia política.\n\nLa lógica económica y de poder de estas juntas golpistas se sustenta en la búsqueda perpetua de chivos expiatorios. Con el control estatal deteriorado y las arcas bajo mínimos, señalar a comunidades nómadas enteras como amenazas terroristas permite a los mandos militares justificar medidas de excepción y desviar la atención de su nefasta gestión económica. ¿Quién paga el pato? Las familias árabes Mahamid, desarraigadas y utilizadas como moneda de cambio diplomática entre regímenes autoritarios que se reparten la influencia en la región a espaldas de cualquier estándar de derechos fundamentales. Los incentivos de Argelia pasan por contener el flujo de refugiados para evitar disturbios internos, mientras que Níger demuestra músculo soberanista ante su galería local a costa de pisotear elementales garantías jurídicas.\n\nMientras tanto, la diplomacia europea observa desde la barrera en un estado de esquizofrenia permanente: por un lado, repudia en voz baja las violaciones de derechos humanos cometidas por las juntas militares; por el otro, se traga el orgullo y coquetea con ellas para evitar que Moscú o Pekín acaben acaparando todos los recursos estratégicos del Sahel. La crisis de los Mahamid es solo la punta del iceberg de un territorio donde las fronteras coloniales se redibujan a golpe de decreto y donde el destino de miles de personas depende de la urgencia con la que un dictador local necesite aplacar temporalmente a su vecino del norte.",
+        "pull_quote": "El destino de miles de nómadas depende de la urgencia con la que un dictador local necesite aplacar temporalmente a su vecino argelino.",
+        "real_world_impact": "Esta crisis humanitaria en el Sahel alimenta flujos migratorios descontrolados hacia el norte de África y pone a prueba el frágil equilibrio de seguridad en las fronteras argelinas y nigerinas.",
+        "smoke_detector": {
+          "sensational_headline": "¡Limpieza étnica total en el desierto del Sahel desata alarma internacional!",
+          "reality_check": "Es una expulsión selectiva y discriminatoria de una comunidad nómada bajo excusas de seguridad, altamente preocupante pero canalizada a través de pulsos diplomáticos regionales específicos."
+        },
+        "diplomacy_translator": {
+          "official_quote": "Se ha concedido una prórroga excepcional de una semana tras la petición cursada por el hermano país de Argelia.",
+          "plain_spanish": "Como Argelia nos ha pedido por favor que no les mandemos este marrón de golpe a su frontera, les damos siete días más para largarse antes de echarles a la fuerza."
+        },
+        "blindspot_label": "Punto Ciego Occidente",
+        "double_compass": {
+          "political": {
+            "left_count": 0,
+            "center_count": 1,
+            "right_count": 0
+          },
+          "geographic": {
+            "west_angle": "Ausencia casi total de seguimiento en los grandes medios occidentales, centrados en festivos y agendas domésticas.",
+            "non_west_angle": "Enfoque panafricano y regional que detalla el pulso diplomático entre Argel y Niamey y el impacto sobre las poblaciones nómadas.",
+            "lenses_present": [
+              "global_south"
+            ]
+          },
+          "perspectives": {
+            "left_angle": "Sin cobertura específica en este bloque durante el periodo.",
+            "center_angle": "Africanews detalla puntualmente la prórroga de la expulsión y la mediación directa del presidente argelino Abdelmadjid Tebboune.",
+            "right_angle": "Sin rastro de análisis en este espectro político."
+          },
+          "sources": [
+            {
+              "name": "Africanews",
+              "url": "http://www.africanews.com/2027/01/01/niger-extends-deadline-for-expelled-mahamid-arabs-departure/",
+              "political_bias": "center",
+              "geo_lens": "global_south"
+            }
+          ]
+        },
+        "what_to_watch": [
+          "El cumplimiento o la ampliación de la nueva fecha límite fijada para la salida de los árabes Mahamid de Níger.",
+          "Las negociaciones bilaterales entre las autoridades de Niamey y el gobierno de Argelia sobre seguridad fronteriza.",
+          "La posible respuesta de organismos de derechos humanos ante la presión sobre minorías nómadas en el Sahel."
+        ],
+        "glossary": [
+          {
+            "term": "Árabes Mahamid",
+            "definition": "Comunidad de pastores nómadas de tradición árabe asentada en la región fronteriza entre Níger, Chad y otras zonas del Sahel."
+          },
+          {
+            "term": "Junta militar de Níger",
+            "definition": "Gobierno de facto surgido tras el golpe de Estado que derrocó al presidente Mohamed Bazoum, distanciándose de la influencia francesa y acercándose a nuevos socios estratégicos."
+          }
+        ]
+      }
+    ],
+    "buenas_noticias": [
+      {
+        "id": "ac_electrosynthesis_breakthrough_2027",
+        "section": "buenas_noticias",
+        "kicker": "Innovación Industrial",
+        "region": "Global",
+        "tags": [
+          "estandar",
+          "energia",
+          "quimica_verde"
+        ],
+        "is_radar_personal": false,
+        "estimated_read_min": 3,
+        "chapter_info": {
+          "storyline_id": "ac_electrosynthesis_breakthrough_2027",
+          "chapter_number": 1,
+          "storyline_title": "Avances en electrosíntesis industrial mediante corriente alterna",
+          "recap_before": "Durante más de un siglo, la industria química ha dependido exclusivamente de la corriente continua para impulsar reacciones electroquímicas."
+        },
+        "headline": "Revolución en la química verde: la corriente alterna demuestra la misma selectividad y mayor eficiencia",
+        "subheadline": "Un nuevo estudio demuestra que alternar la dirección de la electricidad puede controlar las reacciones químicas de manera más precisa y barata.",
+        "quick_summary": "La electrosíntesis industrial da un paso de gigante al demostrar que la corriente alterna puede sustituir con ventaja a la corriente continua tradicional, abriendo la puerta a procesos químicos más limpios y eficientes.",
+        "facts_only": [
+          "Durante más de un siglo, los químicos han usado preferentemente corriente continua (DC) para impulsar reacciones mediante electricidad.",
+          "La corriente continua mantiene los electrodos con un rol fijo y la electricidad fluye en una sola dirección.",
+          "La corriente alterna (AC) invierte periódicamente su dirección y ha captado interés por su potencial de control preciso."
+        ],
+        "deep_analysis": "Durante décadas, la industria química ha funcionado con la misma inercia eléctrica: corriente continua y a correr. Cada electrodo cumplía su papel fijo, un esquema tan rígido como previsible. Sin embargo, los investigadores han demostrado que la corriente alterna, esa que cambia de sentido constantemente, no solo es viable, sino que puede superar a su hermana mayor en eficiencia y selectividad. ¿Quién pone la pasta? Los laboratorios y fondos de transición energética que buscan abaratar los costes de fabricar productos químicos sin quemar combustibles fósiles. ¿Quién se forra a largo plazo? Las plantas de procesamiento industrial que logren recortar su factura eléctrica y optimizar catalizadores. Aterrizando la macroeconomía al mundo real, esto significa que la electrificación de la industria deja de ser un eslogan publicitario verde para convertirse en una opción técnica competitiva en costes. Las limitaciones siguen ahí, como la adaptación de infraestructuras masivas, pero la prueba de concepto ya está sobre la mesa.",
+        "pull_quote": "La corriente alterna demuestra que cambiar de dirección de vez en cuando no solo es propio de políticos, sino también de una química industrial mucho más eficiente.",
+        "real_world_impact": "Permite rediseñar los reactores químicos industriales para consumir menos energía y reducir la huella de carbono de compuestos esenciales.",
+        "smoke_detector": {
+          "sensational_headline": "¡Adiós al petróleo! La electricidad mágica que transformará la Tierra",
+          "reality_check": "Es un avance técnico sobresaliente en electrosíntesis, pero su adopción masiva en refinerías y plantas químicas llevará años de inversión y reingeniería."
+        },
+        "diplomacy_translator": {
+          "official_quote": "Este avance abre nuevos horizontes en el control cinético de las interfaces electroquímicas.",
+          "plain_spanish": "Hemos descubierto que cambiar los polos de la luz a velocidad de vértigo hace que las reacciones químicas salgan mejor y gasten menos."
+        },
+        "blindspot_label": "Perspectiva tecnológica occidental centrada en la optimización de costes de descarbonización.",
+        "double_compass": {
+          "political": {
+            "left_count": 0,
+            "center_count": 1,
+            "right_count": 0
+          },
+          "geographic": {
+            "west_angle": "Enfoque centrado en la investigación de vanguardia publicada en soportes globales.",
+            "non_west_angle": "Sin cobertura significativa fuera de los polos tecnológicos occidentales.",
+            "lenses_present": [
+              "west",
+              "economics"
+            ]
+          },
+          "perspectives": {
+            "left_angle": "Se valora la reducción potencial de emisiones industriales y el uso eficiente de la energía.",
+            "center_angle": "Se analizan las ganancias de eficiencia y la viabilidad técnica frente a los estándares de corriente continua.",
+            "right_angle": "Se destaca el ahorro de costes operativos y la optimización de la rentabilidad industrial."
+          },
+          "sources": [
+            {
+              "name": "Phys.org",
+              "url": "https://phys.org/news/2026-12-rethinking-ac-electrosynthesis-current-efficient.html",
+              "political_bias": "center",
+              "geo_lens": "west"
+            }
+          ]
+        },
+        "what_to_watch": [
+          "La escalabilidad de estos experimentos desde el laboratorio hasta reactores a escala comercial.",
+          "El interés de los grandes fabricantes de componentes químicos por adaptar sus patentes."
+        ],
+        "glossary": [
+          {
+            "term": "Electrosíntesis",
+            "definition": "Proceso químico impulsado por energía eléctrica para sintetizar compuestos de forma directa."
+          },
+          {
+            "term": "Corriente alterna (AC)",
+            "definition": "Tipo de corriente eléctrica en la que la magnitud y la dirección varían cíclicamente."
+          }
+        ]
+      },
+      {
+        "id": "solar_neutrino_argon_detection_2027",
+        "section": "buenas_noticias",
+        "kicker": "Física Fundamental",
+        "region": "Global",
+        "tags": [
+          "estandar",
+          "ciencia",
+          "fisica_particulas"
+        ],
+        "is_radar_personal": false,
+        "estimated_read_min": 3,
+        "chapter_info": {
+          "storyline_id": "solar_neutrino_argon_detection_2027",
+          "chapter_number": 1,
+          "storyline_title": "Primera detección de neutrinos solares en argón",
+          "recap_before": "Los neutrinos solares se producen en grandes cantidades en las reacciones de fusión del Sol, pero su naturaleza esquiva ha dificultado históricamente su estudio detallado."
+        },
+        "headline": "Hito en física de partículas: primera evidencia experimental de absorción de neutrinos solares en argón",
+        "subheadline": "Un detector ultra sensible logra registrar por primera vez la esquiva interacción de estas partículas con átomos de argón.",
+        "quick_summary": "La ciencia da un paso histórico al capturar la absorción de neutrinos solares utilizando detectores de argón, abriendo una ventana sin precedentes para estudiar el interior del Sol.",
+        "facts_only": [
+          "Los neutrinos son partículas elementales sin carga eléctrica que interactúan muy débilmente con el resto de la materia.",
+          "Las reacciones de fusión en el sol generan una cantidad colosal de neutrinos de forma constante.",
+          "Detectar estas interacciones requiere instrumentos de una sensibilidad extrema."
+        ],
+        "deep_analysis": "Cazar neutrinos es el equivalente físico a buscar una aguja en un pajar intergaláctico, con la salvedad de que la aguja no tiene carga, apenas masa y atraviesa la Tierra como si fuera transparente. Hasta ahora, los físicos se apañaban con detectores de agua pesada o centelleadores, pero conseguir registrar la absorción de neutrinos solares en argón puro es un triunfo de la ingeniería de alta precisión. ¿Quién pone la pasta? Los consorcios científicos internacionales financiados por agencias públicas de investigación que buscan desentrañar los secretos del núcleo estelar. ¿Quién se forra? Nadie en términos monetarios inmediatos, pero la comunidad científica gana un activo invaluable: herramientas más afiladas para comprender la física fundamental y mejorar los modelos astrofísicos. Aterrizando esto al mundo real, la tecnología criogénica y de sensores ultra limpios desarrollada para estos detectores suele acabar colándose en la industria médica y de seguridad.",
+        "pull_quote": "Los neutrinos atraviesan nuestro cuerpo por billones cada segundo; por fin somos capaces de atrapar al vuelo su diminuta huella en el argón.",
+        "real_world_impact": "Impulsa el desarrollo de tecnologías de detección ultra sensible aplicables en medicina nuclear y física de materiales.",
+        "smoke_detector": {
+          "sensational_headline": "¡Mensajes desde el Sol! Descubren el secreto definitivo de las estrellas",
+          "reality_check": "Es un avance experimental fascinante para la física de partículas, pero no altera la factura de la luz ni resuelve problemas energéticos inmediatos."
+        },
+        "diplomacy_translator": {
+          "official_quote": "Este hallazgo consolida la viabilidad de los blancos de argón para la astronomía de neutrinos.",
+          "plain_spanish": "Hemos conseguido que el argón del detector cante cuando le pasan neutrinos solares por al lado."
+        },
+        "blindspot_label": "Enfoque puramente académico occidental sobre la física de altas energías.",
+        "double_compass": {
+          "political": {
+            "left_count": 0,
+            "center_count": 1,
+            "right_count": 0
+          },
+          "geographic": {
+            "west_angle": "Cobertura centrada en los grandes observatorios e instituciones científicas de occidente.",
+            "non_west_angle": "Sin mención destacada a contribuciones asiáticas en esta fase específica del experimento.",
+            "lenses_present": [
+              "west"
+            ]
+          },
+          "perspectives": {
+            "left_angle": "Se subraya la colaboración internacional y la financiación pública de la ciencia básica.",
+            "center_angle": "Se explica con rigor la complejidad técnica de aislar partículas tan esquivas.",
+            "right_angle": "Se valora la transferencia tecnológica derivada de la alta precisión instrumental."
+          },
+          "sources": [
+            {
+              "name": "Phys.org",
+              "url": "https://phys.org/news/2026-12-evidence-solar-neutrino-absorption-argon.html",
+              "political_bias": "center",
+              "geo_lens": "west"
+            }
+          ]
+        },
+        "what_to_watch": [
+          "La construcción de la siguiente generación de detectores criogénicos subterráneos.",
+          "Nuevos datos sobre la tasa de fusión en el núcleo solar gracias a esta técnica."
+        ],
+        "glossary": [
+          {
+            "term": "Neutrino",
+            "definition": "Partícula subatómica de tipo fermiónico, sin carga eléctrica y masa extremadamente pequeña."
+          }
+        ]
+      }
+    ],
+    "nota_bizarra": [
+      {
+        "id": "houseboat_boston_airport_runway_2027",
+        "section": "nota_bizarra",
+        "kicker": "Tráfico Desorientado",
+        "region": "Estados Unidos",
+        "tags": [
+          "estandar",
+          "transporte",
+          "curiosidades"
+        ],
+        "is_radar_personal": false,
+        "estimated_read_min": 2,
+        "chapter_info": {
+          "storyline_id": "houseboat_boston_airport_runway_2027",
+          "chapter_number": 1,
+          "storyline_title": "Casa flotante varada en la pista del aeropuerto de Boston",
+          "recap_before": "Una fuerte tormenta costera azotó la región de Nueva Inglaterra, provocando inundaciones y desplazamientos inusuales de objetos flotantes."
+        },
+        "headline": "Aterrizaje forzoso... náutico: una casa flotante de dos plantas aparece junto a la pista del aeropuerto de Boston",
+        "subheadline": "Las autoridades aeroportuarias se encontraron con un invitado totalmente inesperado tras el paso de una fuerte tormenta.",
+        "quick_summary": "Un temporal costero arrastró una casa flotante de dos plantas hasta los dominios del aeropuerto Logan de Boston, dejando una estampa digna de comedia surrealista junto a las pistas de aterrizaje.",
+        "facts_only": [
+          "Una fuerte tormenta costera (nor'easter) golpeó la zona de Boston.",
+          "El aeropuerto internacional Logan compartió la imagen de una casa flotante de dos plantas varada en sus inmediaciones.",
+          "La estructura fue arrastrada por la subida del nivel del mar y el fuerte oleaje hasta la zona aeroportuaria."
+        ],
+        "deep_analysis": "Cuando los manuales de seguridad aeroportuaria hablan de 'objetos extraños en la pista' (FOD, por sus siglas en inglés), los operarios suelen pensar en restos de neumáticos, herramientas o algún pájaro despistado. Lo que nadie esperaba en el aeropuerto Logan de Boston era tener que lidiar con una casa flotante de dos plantas con vistas directas al asfalto. ¿Quién paga el pato? Las compañías aéreas, que tuvieron que mirar con cara de incredulidad mientras los servicios de emergencia despejaban el área, y el pobre propietario, que ahora tiene su vivienda catalogada como equipaje extraviado en zona restringida. Aterrizando la economía al mundo real, esto demuestra que por mucho que las aerolíneas inviertan en radares y sistemas de aproximación instrumental, la madre naturaleza siempre puede gastarse una broma marinera y aparcar un inmueble donde le plazca.",
+        "pull_quote": "Aparcar en doble fila está feo, pero dejar una casa flotante de dos plantas en la pista de aterrizaje de un aeropuerto internacional es ya otro nivel.",
+        "real_world_impact": "Demuestra la virulencia de las inundaciones costeras en infraestructuras críticas situadas al nivel del mar.",
+        "smoke_detector": {
+          "sensational_headline": "¡Caos total! Aeropuerto internacional invadido por una urbanización flotante",
+          "reality_check": "Fue una anécdota simpática tras un temporal, rápidamente solventada por los equipos de tierra sin afectar al tráfico aéreo principal."
+        },
+        "diplomacy_translator": {
+          "official_quote": "Estamos gestionando la retirada de un elemento flotante no autorizado en el perímetro operacional.",
+          "plain_spanish": "Hay una casa flotante en medio de la pista y no sabemos cómo sacarla de ahí sin que parezca un número de circo."
+        },
+        "blindspot_label": "Mirada puramente local sobre las excentricidades de las tormentas costeras estadounidenses.",
+        "double_compass": {
+          "political": {
+            "left_count": 0,
+            "center_count": 1,
+            "right_count": 0
+          },
+          "geographic": {
+            "west_angle": "Crónica insólita centrada en una infraestructura de transporte de Estados Unidos.",
+            "non_west_angle": "Sin repercusión geopolítica o internacional más allá de la curiosidad viral.",
+            "lenses_present": [
+              "west"
+            ]
+          },
+          "perspectives": {
+            "left_angle": "Se subraya la vulnerabilidad de las infraestructuras costeras ante fenómenos meteorológicos extremos.",
+            "center_angle": "Se narra el suceso con tono distendido y estrictamente informativo.",
+            "right_angle": "Se ironiza sobre los imprevistos burocráticos y de propiedad privada derivados del temporal."
+          },
+          "sources": [
+            {
+              "name": "UPI Odd News",
+              "url": "https://www.upi.com/Odd_News/2026/12/31/boston-logan-international-airport-houseboat/8291798729409/",
+              "political_bias": "center",
+              "geo_lens": "west"
+            }
+          ]
+        },
+        "what_to_watch": [
+          "El proceso de desguace o remolque de la vivienda flotante fuera del perímetro aeroportuario.",
+          "La reacción de las aseguradoras ante semejante parte de daños."
+        ],
+        "glossary": [
+          {
+            "term": "Nor'easter",
+            "definition": "Fuerte tormenta costera típica de la costa atlántica de América del Norte."
+          }
+        ]
+      }
+    ]
+  }
+}
