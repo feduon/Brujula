@@ -3,43 +3,107 @@
     {
       "storyline_id": "cuba_us_escalation_2026",
       "title": "El giro militar de Washington en el Caribe y el pulso con La Habana",
-      "chapter_count": 4,
-      "last_updated": "2027-01-01",
-      "recap_3_lines": "EE. UU. ejecuta ataques aéreos en La Habana bajo pretextos de seguridad desacreditados por la CIA. El régimen resiste con mensajes de unidad mientras Washington aprieta las tuercas legales y políticas. La crisis abre un escenario sin salida clara en el Caribe.",
+      "chapter_count": 5,
+      "last_updated": "2027-01-02",
+      "recap_3_lines": "EE. UU. ejecuta ataques aéreos en La Habana bajo pretextos de seguridad. Cuba admite la fabricación de drones defensivos tras las presiones. La crisis profundiza la asfixia económica de la isla.",
       "keywords": [
-        "cuba",
-        "estados_unidos",
-        "donald_trump",
-        "caribe",
-        "geopolitica",
-        "seguridad_nacional"
+        "Cuba",
+        "EEUU",
+        "Caribe",
+        "Drones"
       ]
     },
     {
       "storyline_id": "c_bangladesh_hasina_return",
       "title": "Transición de poder y tensiones fronterizas en el sur de Asia",
-      "chapter_count": 4,
-      "last_updated": "2027-01-01",
-      "recap_3_lines": "El fallido retorno de Sheikh Hasina desata disturbios en Bangladesh.\nEl sector textil sufre la incertidumbre y pone en riesgo sus exportaciones globales.\nTarique Rahman busca calmar las aguas diplomáticas con la India.",
+      "chapter_count": 5,
+      "last_updated": "2027-01-02",
+      "recap_3_lines": "Seis muertos en Gopalganj tras la represión de protestas pro-Hasina. El gobierno interino defiende su actuación ante la inestabilidad. La industria textil global vigila los riesgos locales.",
       "keywords": [
         "Bangladesh",
-        "Textil",
-        "Sheikh Hasina",
-        "India",
-        "Comercio"
+        "Hasina",
+        "Disturbios",
+        "Asia"
       ]
     },
     {
       "storyline_id": "portada-02-ukraine-truce-strikes",
       "title": "Ofensivas energéticas y treguas de invierno en Europa del Este",
-      "chapter_count": 3,
-      "last_updated": "2027-01-01",
-      "recap_3_lines": "Una tregua temporal de cuarenta y ocho horas se desdibuja entre ataques mortales y reproches mutuos. Moscú y Kiev realizan un nuevo canje masivo de prisioneros mientras persiste el desgaste militar.",
+      "chapter_count": 4,
+      "last_updated": "2027-01-02",
+      "recap_3_lines": "La tregua de Año Nuevo fracasa con víctimas civiles en Ucrania. Moscú alienta a sus tropas mientras continúa el desgaste energético. El frente oriental no frena su actividad bélica.",
       "keywords": [
-        "ucrania",
-        "rusia",
-        "tregua",
-        "guerra"
+        "Ucrania",
+        "Rusia",
+        "Tregua",
+        "Guerra"
+      ]
+    },
+    {
+      "storyline_id": "portada-04-kashmir-avalanche",
+      "title": "El colapso invernal y aludes extremos en el Himalaya",
+      "chapter_count": 3,
+      "last_updated": "2027-01-02",
+      "recap_3_lines": "Las nevadas más fuertes en medio siglo elevan a 72 los muertos en Cachemira. Los cortes de comunicación aíslan a las comunidades locales. Los vecinos lideran los rescates ante la lentitud estatal.",
+      "keywords": [
+        "Cachemira",
+        "Himalaya",
+        "Aludes",
+        "Clima"
+      ]
+    },
+    {
+      "storyline_id": "middle_east_iran_us_2027",
+      "title": "Tensión nuclear y petrolera entre EE. UU. e Irán",
+      "chapter_count": 2,
+      "last_updated": "2027-01-02",
+      "recap_3_lines": "EE. UU. e Israel dinamitan la tregua diplomática con una campaña masiva de bombardeos sobre instalaciones nucleares y el liderazgo supremo iraní. Teherán responde con misiles balísticos y amenazas directas contra el tráfico energético en el Golfo. Los mercados energéticos reaccionan con pánico alcista inmediato en las plataformas de negociación offshore.",
+      "keywords": [
+        "Iran",
+        "EEUU",
+        "Israel",
+        "Mojtaba Khamenei",
+        "petroleo",
+        "energia_nuclear"
+      ]
+    },
+    {
+      "storyline_id": "pakistan_afghanistan_border_clashes_2027",
+      "title": "Escalada militar entre Pakistán y Afganistán",
+      "chapter_count": 2,
+      "last_updated": "2027-01-02",
+      "recap_3_lines": "Islamabad intensifica operaciones antiterroristas en el noroeste. Los combates dejan decenas de insurgentes abatidos. La tensión con los países vecinos escala por acusaciones de refugio cruzado.",
+      "keywords": [
+        "Pakistán",
+        "TTP",
+        "Afganistán",
+        "Seguridad"
+      ]
+    },
+    {
+      "storyline_id": "cluster_uganda_drones_healthcare",
+      "title": "Innovación tecnológica y logística sanitaria en África Oriental",
+      "chapter_count": 1,
+      "last_updated": "2027-01-02",
+      "recap_3_lines": "Uganda implanta flotas de drones médicos en el lago Victoria. El sistema recorta drásticamente los tiempos de transporte de muestras. La innovación salta las barreras de la infraestructura física tradicional.",
+      "keywords": [
+        "Uganda",
+        "Drones",
+        "Sanidad",
+        "Logística"
+      ]
+    },
+    {
+      "storyline_id": "cluster_taiwan_diplomacy_austria",
+      "title": "Diplomacia internacional de Taiwán y fricciones con Pekín",
+      "chapter_count": 1,
+      "last_updated": "2027-01-02",
+      "recap_3_lines": "La vicepresidenta de Taiwán visita Austria bajo el paraguas cultural. Pekín reacciona con su habitual condena a los contactos oficiales. Europa equilibra comercio y diplomacia democrática.",
+      "keywords": [
+        "Taiwán",
+        "Austria",
+        "China",
+        "Diplomacia"
       ]
     },
     {
@@ -54,32 +118,6 @@
         "Mahamid",
         "Argelia",
         "Derechos Humanos"
-      ]
-    },
-    {
-      "storyline_id": "portada-04-kashmir-avalanche",
-      "title": "El colapso invernal y aludes extremos en el Himalaya",
-      "chapter_count": 2,
-      "last_updated": "2027-01-01",
-      "recap_3_lines": "Las mayores nevadas en medio siglo sepultan una aldea en la Cachemira india dejando sesenta y five muertos. El corte de comunicaciones retrasó la respuesta del ejército durante varios días.",
-      "keywords": [
-        "cachemira",
-        "india",
-        "alud",
-        "himalaya"
-      ]
-    },
-    {
-      "storyline_id": "middle_east_iran_us_2027",
-      "title": "Tensión nuclear y petrolera entre EE. UU. e Irán",
-      "chapter_count": 1,
-      "last_updated": "2027-01-01",
-      "recap_3_lines": "Teherán desafía a Washington con preparativos militares y una cumbre diplomática regional urgente. La administración Trump sopesa nuevas operaciones mientras los mercados disparan el precio del crudo.",
-      "keywords": [
-        "iran",
-        "eeuu",
-        "petroleo",
-        "oriente_medio"
       ]
     },
     {
@@ -119,20 +157,6 @@
         "gas ruso",
         "energía",
         "Unión Europea"
-      ]
-    },
-    {
-      "storyline_id": "pakistan_afghanistan_border_clashes_2027",
-      "title": "Escalada militar entre Pakistán y Afganistán",
-      "chapter_count": 1,
-      "last_updated": "2027-01-01",
-      "recap_3_lines": "Islamabad intensifica bombardeos transfronterizos contra milicias tras atentados internos.\nKabul rechaza las acusaciones de albergar terroristas y aumenta la tensión militar.\nLa frontera noroccidental vive su peor crisis de seguridad en años.",
-      "keywords": [
-        "Pakistán",
-        "Afganistán",
-        "Baluchistán",
-        "Terrorismo",
-        "Frontera"
       ]
     },
     {
@@ -312,33 +336,6 @@
         "Bruselas",
         "energía",
         "industria"
-      ]
-    },
-    {
-      "storyline_id": "central-bank-divergence-2026",
-      "title": "El desajuste de tipos entre Fed, BCE y Banco de Japón",
-      "chapter_count": 1,
-      "last_updated": "2026-12-29",
-      "recap_3_lines": "La asincronía monetaria entre recortes cautos en Europa, cautela fiscal en EE. UU. y normalización gradual en Tokio vuelve a tensionar el carry trade en yenes y las subastas de deuda soberana.",
-      "keywords": [
-        "Fed",
-        "BCE",
-        "Banco de Japón",
-        "carry trade",
-        "bonos"
-      ]
-    },
-    {
-      "storyline_id": "c_putin_finland_missile",
-      "title": "Incursiones y fricciones militares en el flanco oriental de la OTAN",
-      "chapter_count": 1,
-      "last_updated": "2026-12-29",
-      "recap_3_lines": "Vladimir Putin admite un fallo técnico tras la incursión de un misil en Finlandia. La OTAN refuerza su vigilancia en el flanco norte. Se busca evitar una escalada mayor mediante canales diplomáticos directos.",
-      "keywords": [
-        "Finlandia",
-        "OTAN",
-        "misil",
-        "Putin"
       ]
     }
   ]

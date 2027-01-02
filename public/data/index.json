@@ -1,6 +1,15 @@
 {
-  "latest_date": "2027-01-01",
+  "latest_date": "2027-01-02",
   "editions": [
+    {
+      "edition_date": "2027-01-02",
+      "issue_number": 5,
+      "edition_title": "Brújula Edición #5: Fuego cruzado en el Golfo y la economía global al límite",
+      "total_word_count": 9564,
+      "reading_time_quick_min": 4,
+      "reading_time_deep_min": 52,
+      "path": "data/archive/2027-01-02.json"
+    },
     {
       "edition_date": "2027-01-01",
       "issue_number": 4,
